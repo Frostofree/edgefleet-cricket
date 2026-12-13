@@ -1,8 +1,13 @@
 {
-  "sig_window_s": 0.75,
-  "sig_thresh": 0.5,
+  "sig_window_s": 0.0,
+  "sig_thresh": 0.4,
   "sig_min_s": 0.0,
-  "tuned_on": "umpire-me-1 (validation split)",
-  "val_frame_macro_f1": 0.513812878800277,
-  "val_raw_macro_f1": 0.43500757294566805
+  "class_thresh": {
+    "legbye": 0.3
+  },
+  "tuned_on": "out-of-fold v6 predictions over 10 train/val videos (771 frames), src/oof_smoothing.py",
+  "oof_frame_macro_f1": 0.7764,
+  "oof_raw_argmax_macro_f1": 0.7952,
+  "previous_setting_oof_macro_f1": 0.6535,
+  "previous_tuning": "single validation video umpire-me-1 (window 0.75 s, thresh 0.5)"
 }

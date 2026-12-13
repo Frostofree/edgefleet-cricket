@@ -14,7 +14,8 @@ import numpy as np
 
 
 class SignalSmoother:
-    def __init__(self, classes, window=9, thresh=0.55, min_frames=4):
+    def __init__(self, classes, window=9, thresh=0.55, min_frames=4, class_thresh=None):
+        self.class_thresh = dict(class_thresh or {})
         self.classes = list(classes)
         self.none_i = self.classes.index("none")
         self.hist = deque(maxlen=max(1, int(window)))
@@ -30,19 +31,28 @@ class SignalSmoother:
                 self.run[k] = 0
             return "none", 0.0, False
         mean = np.mean(valid, 0)
-        masked = mean.copy()
-        masked[self.none_i] = -1
-        k = int(np.argmax(masked))
-        cls, c = self.classes[k], float(mean[k])
-        for other in list(self.run):
-            if other != cls:
-                self.run[other] = 0
-        self.run[cls] = self.run[cls] + 1 if c >= self.thresh else 0
-        confirmed = self.run[cls] >= self.min
-        return (cls if confirmed else "none"), c, confirmed
+        best, margin_best = None, -1.0
+        for k, c in enumerate(self.classes):
+            if k == self.none_i:
+                continue
+            margin = mean[k] - self.class_thresh.get(c, self.thresh)
+            if margin >= 0 and margin > margin_best:
+                best, margin_best = c, margin
+        if best is None:
+            for o in list(self.run):
+                self.run[o] = 0
+            masked = mean.copy()
+            masked[self.none_i] = -1
+            return "none", float(masked.max()), False
+        for o in list(self.run):
+            if o != best:
+                self.run[o] = 0
+        self.run[best] += 1
+        confirmed = self.run[best] >= self.min
+        return (best if confirmed else "none"), float(mean[self.classes.index(best)]), confirmed
 
 
-def replay(probs, classes, window, thresh, min_frames):
+def replay(probs, classes, window, thresh, min_frames, class_thresh=None):
     """Offline replay over a list of per-frame probability vectors (or None)."""
-    s = SignalSmoother(classes, window, thresh, min_frames)
+    s = SignalSmoother(classes, window, thresh, min_frames, class_thresh)
     return [s.step(p)[0] for p in probs]

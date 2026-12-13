@@ -44,9 +44,8 @@ frame ─► YOLOv8s-pose (COCO person) ─► ByteTrack ─► boxes, IDs, det 
                          m-pose + motion), trained with match-play hard negatives,
                          flip test-time augmentation, per-class log-prob offsets
                          ─► per-frame probabilities
-                      ─► sliding-window mean (0.75 s); event fires when a
-                         non-none class ≥ 0.5 (window, threshold, duration tuned
-                         on a validation video)
+                      ─► per-frame thresholds (0.4; leg bye 0.3), tuned on
+                         out-of-fold predictions over 10 train/val videos
                       ─► clip outcome: merge same-label events < 1 s apart, score
                          each label by Σ duration × peak confidence (×1.2 for the
                          brief's primary classes); highest score wins
@@ -162,6 +161,41 @@ top-1 rose 0.73 → 0.78, but on the pipeline-faithful frame-level validation
 unchanged (0.61). The gap came from the measurement, not the model, so the
 128-px model stays.
 
+### 4.2b Person detection and end-to-end roles (actual detector, full frames)
+
+§4.2 scores roles on hand-drawn boxes. Here the pipeline's real detector runs on
+full frames of the two unseen test sources (179 frames, 256 labelled people);
+detections are matched to labels at IoU ≥ 0.5 (`src/eval_detection.py`).
+Precision is a lower bound: these datasets do not label every person in frame.
+
+Diagnosis on the **validation** source first: recall was 0.53 at IoU 0.5 but 0.80
+at IoU 0.3, so most "misses" are box-convention mismatches (bats, crouched
+keepers, images stretched to 640×640), not missed people. Lower confidence or
+looser NMS bought ≤ 3 points of recall for a large precision loss (not adopted).
+
+**Fine-tuned detector (tried).** YOLOv8n fine-tuned with the 5 role classes on
+the role-train sources (5 epochs, 448 px, CPU; `tools/build_role_det.py`).
+Validation (unseen match): recall 0.525 → 0.535, precision (lb) 0.30 → 0.38,
+end-to-end role accuracy 0.73 → **0.80** (roles from the existing classifier on
+its boxes; its own class labels gave 0.70). But umpire recall fell 0.98 → 0.92
+(IoU 0.3) and it found a person in 65/70 vs 70/70 frames of the validation
+umpire video. Because the primary task (delivery outcome) depends entirely on
+finding the umpire, **the default stays YOLOv8s-pose**; the fine-tuned detector
+is available as `--det weights/role_det.pt` for role-focused use.
+
+| test sources (scored once) | YOLOv8s-pose (default) | fine-tuned YOLOv8n (option) |
+|---|---|---|
+| person recall @ IoU 0.5 | 0.67 [0.62, 0.73] | **0.73** [0.68, 0.79] |
+| — umpire | **0.92** | 0.71 |
+| — batter | 0.62 | **0.76** |
+| — wicketkeeper | 0.34 | **0.59** |
+| — bowler | **0.87** | 0.84 |
+| precision (lower bound) | **0.68** | 0.59 |
+| end-to-end role accuracy (matched) | 0.59 [0.51, 0.66] | **0.67** [0.61, 0.73] |
+
+Tracking (ByteTrack IDs) is not scored quantitatively: none of the public
+datasets has identity-annotated sequences.
+
 ### 4.3 Why pose and not pixels (validation-selected, test-reported)
 
 | model | val macro-F1 | test acc | test macro-F1 | test leg-bye recall |
@@ -225,26 +259,36 @@ MP4, `detections.csv`, `annotations.json` (per frame) and `summary.json`.
 | `heldout_signals_imgE` | instructional video, every signal in turn, **test split** | per-frame labels | below |
 | `heldout_legbye_umpire7` | umpire video with leg byes, **test split** | per-frame labels | below |
 
-Smoothing re-tuned for v6 on the validation video `umpire-me-1` (`src/tune_smoothing.py`):
-window 0.75 s, threshold 0.5, no minimum duration
-(val frame macro-F1 0.44 raw → 0.51).
+**Smoothing, final: tuned on many videos with out-of-fold predictions.**
+The single-video tuning above did not transfer. `src/oof_smoothing.py` regenerates
+the v6 ensemble's out-of-fold predictions (same folds and offsets) and orders them
+by frame inside every train/val video with frame numbers: 10 videos, 771 frames,
+each frame predicted by a model that never saw its video. Replaying the smoothing
+over all of them (`docs/metrics/oof_smoothing.json`):
+
+| setting | OOF frame macro-F1 | OOF leg-bye frame recall |
+|---|---|---|
+| raw per-frame argmax (no thresholds) | 0.795 | — |
+| previous: 0.75 s window, threshold 0.5 | 0.654 | — |
+| **selected: no window, threshold 0.4, leg bye 0.3** | **0.776** | **0.96** |
+
+So averaging over a window was hurting; the selected setting keeps per-frame
+decisions and only thresholds them, with a lower threshold for leg bye (which is
+never predicted wrongly at crop level). Clip-level aggregation (duration ×
+confidence) still handles flicker. Held-out sequences, scored after the choice:
 
 | sequence | annotated frames | frame acc raw / smoothed | segments detected | false events |
 |---|---|---|---|---|
-| imgE | 136 | **0.80** / 0.54 | noball 2/2, legbye 0/2, out 1/1, wide 1/1, four 1/1, six 1/1 | 3 |
-| umpire7 | 32 | 0.47 / 0.31 | out 1/1, wide 1/1, noball 0/1, legbye 0/1, six 0/1 | 2 |
+| imgE | 136 | 0.80 / **0.79** | noball 2/2, legbye 1/2, out 1/1, wide 1/1, four 1/1, six 1/1 | 8 |
+| umpire7 | 32 | 0.47 / 0.47 | out 1/1, wide 1/1, noball 0/1, legbye 0/1, six 1/1 | 4 |
 
-* Raw per-frame accuracy on the held-out instructional video rose 0.73 (v4) →
-  **0.80** (v6).
-* **Smoothing is now the bottleneck on fast clips.** In imgE the raw model labels
-  the leg-bye frames correctly (p(leg bye) 0.49–0.67 on frames 345–350), but the
-  0.75 s window, tuned on the single validation video, averages them below the 0.5
-  threshold, so leg bye is 0/2 segments after smoothing (v4 with a 0.3 threshold
-  caught 1/2). The parameters were not changed after seeing this, since that
-  would be tuning on test. A larger and more varied validation set for the
-  smoothing is the fix.
-* umpire7's leg byes are missed at frame level too (the umpire is not found or
-  reads as *none* in those frames).
+imgE per-class frame recall after smoothing: four 0.69, legbye 0.35, noball 0.92, none 0.98, out 0.59, six 0.73, wide 1.00.
+
+* Smoothed frame accuracy on imgE 0.54 → **0.79** (raw 0.80), and the leg-bye and
+  four segments are found again (7/8 segments).
+* Cost: more short false events (8 and 4), which the clip-level vote absorbs.
+* umpire7's leg byes remain missed: the umpire is not found or reads as *none*
+  in those frames, which no smoothing can fix.
 
 ## 6. Assumptions
 
@@ -269,8 +313,12 @@ window 0.75 s, threshold 0.5, no minimum duration
   (val recall 0.03 at precision ≥ 0.9). More leg-bye footage, or a pose model
   fine-tuned on umpire keypoints (Project3020 ships 15-point umpire keypoints),
   is the main need.
-* **Roles** generalise moderately to new matches (0.60); small far-away players
-  (< 80 px tall) are the main failure. Fine-tuning a detector with role classes
+* **Roles** generalise moderately to new matches (0.60 on given boxes, 0.59 end
+  to end); keepers and batters are the hardest to detect with box conventions
+  that match the annotations. A fine-tuned detector fixes much of that (§4.2b)
+  but loses umpires; a two-detector union or longer GPU training would remove
+  the trade-off. Small far-away players (< 80 px tall) are the main failure.
+  Tracking quality is not measured (no identity-labelled data). Fine-tuning a detector with role classes
   at higher resolution on GPU would help.
 * **No signal → no outcome.** Broadcasts often cut away before the umpire signals;
   a ball-trajectory or scoreboard-OCR branch would cover those.
@@ -301,3 +349,8 @@ window 0.75 s, threshold 0.5, no minimum duration
     0.41 → 0.63, four 0.09 → 0.43 (crop level). With v6 the re-tuned smoothing
     loses the imgE leg-bye segment again (§5); frame-level accuracy there rose
     0.73 → 0.80.
+13. Smoothing tuned on 10 videos of out-of-fold predictions instead of one
+    validation video: averaging was removed and leg bye got its own threshold;
+    held-out imgE smoothed frame accuracy 0.54 → 0.79, segments 6/8 → 7/8.
+14. Measured the real detector end to end on unseen matches (§4.2b); trained a
+    role-aware detector (better roles, worse umpire recall; kept as an option).

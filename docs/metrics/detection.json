@@ -1,0 +1,40 @@
+{
+  "frames": 179,
+  "labelled_people": 256,
+  "detections": 255,
+  "recall_iou50": 0.671875,
+  "recall_ci95": [
+    0.6171875,
+    0.73046875
+  ],
+  "recall_by_role": {
+    "wicketkeeper": {
+      "n": 41,
+      "recall": 0.34146341463414637
+    },
+    "batter": {
+      "n": 126,
+      "recall": 0.6190476190476191
+    },
+    "bowler": {
+      "n": 38,
+      "recall": 0.868421052631579
+    },
+    "umpire": {
+      "n": 51,
+      "recall": 0.9215686274509803
+    }
+  },
+  "recall_people_under_80px": {
+    "n": 6,
+    "recall": 0.0
+  },
+  "precision_lower_bound": 0.6745098039215687,
+  "end_to_end_role_accuracy_on_matched": 0.5872093023255814,
+  "end_to_end_role_ci95": [
+    0.5116279069767442,
+    0.6569767441860465
+  ],
+  "matched": 172,
+  "note": "precision is a lower bound: not every person in these frames is labelled"
+}

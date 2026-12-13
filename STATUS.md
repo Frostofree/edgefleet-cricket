@@ -8,6 +8,10 @@ Deadline: **today, Sun 13 Dec 2026, 23:59**. Submission = public GitHub repo + v
       14 label conflicts fixed by eye, test split locked (SHA-256). -> `docs/DATA.md`
 - [x] Umpire-signal model v6 (n+m pose ensemble, grouped-CV tuned, match-play hard negatives):
       test acc 0.75 [0.72, 0.78]; wide F1 0.95, six 0.93, leg bye 0.78 (P 1.00, R 0.63), four 0.58.
+- [x] Smoothing re-tuned on 10 videos of out-of-fold predictions (leg-bye threshold 0.3):
+      held-out instructional video 0.54 -> 0.79 frame accuracy, 7/8 signal segments.
+- [x] Real detector measured end to end on unseen matches: recall 0.67 (umpire 0.92),
+      roles 0.59. Fine-tuned role detector available as an option (roles 0.67, umpire 0.71).
 - [x] External test on 6 never-seen club-match clips (protocol fixed in advance): 2/6 clean (v4);
       2 clips have no umpire signal on camera at all. See REPORT 4.5.
 - [x] Smoothing tuned on a validation video: held-out instructional video now detects

@@ -34,6 +34,8 @@ Data sources and annotation method: [`docs/DATA.md`](docs/DATA.md).
 | — Four | 201 | F1 0.58 (P 0.91, R 0.43): a sweep; see limitations |
 | Player role, 4 classes | 256 crops from 2 unseen source datasets | accuracy 0.60 [0.54, 0.66] |
 | Striker rule given correct roles | 35 frames | 35 / 35 (end to end with pipeline role assignment: 0.57) |
+| Person detection (real detector, full frames) | 256 people, 2 unseen sources | recall 0.67 (umpire 0.92); roles end to end 0.59 |
+| Optional fine-tuned role detector (`--det weights/role_det.pt`) | same | recall 0.73, roles end to end 0.67, but umpire recall 0.71 |
 
 Video-level results on the demo clips are in `outputs/*/summary.json` and in
 REPORT §5.
@@ -47,6 +49,7 @@ pip install -r requirements.txt
 Weights in `weights/` (all needed for inference):
 `yolov8s-pose.pt` (detector + tracker input), `yolov8n-pose.pt` (umpire keypoints),
 `yolov8m-pose.pt` (umpire keypoints), `role_cls.pt` (trained here),
+`role_det.pt` (optional role-aware detector, trained here),
 `umpire_signal_v6.joblib` (final signal ensemble, trained here).
 `umpire_pose_clf.joblib` is the v1 single model, kept for the record (it used
 the earlier hip-anchored features, so the current pipeline does not load it).
@@ -95,10 +98,16 @@ python src/train_umpire_signal_cv.py --manifest data/hn/manifest_hn.csv \
 #    smoothing: tuned on the validation video umpire-me-1 -> configs/smoothing.json
 python src/pipeline.py --source data/sequences/umpire-me-1 --fps 12 --out work/val_umpire-me-1
 python src/tune_smoothing.py work/val_umpire-me-1/annotations.json
+#    final smoothing: tuned on out-of-fold predictions over 10 train/val videos
+python src/oof_smoothing.py data/hn/manifest_hn.csv data/hn/pose_hn_n.npz data/hn/pose_hn_m.npz \
+    weights/umpire_signal_v6.joblib docs/metrics/oof_smoothing.json
 # 4. roles
 python tools/build_role_crops.py --players data/raw/players --out data/role_crops
 yolo classify train model=yolov8n-cls.pt data=data/role_crops imgsz=128 epochs=10 batch=64
 python src/eval_roles.py --crops data/role_crops --model weights/role_cls.pt --out docs/metrics/roles.json
+python src/eval_detection.py --frames data/role_crops/test_frames.json          # real detector, full frames
+python tools/build_role_det.py --players data/raw/players --out data/role_det    # optional role detector
+yolo detect train model=yolov8n.pt data=data/role_det/data.yaml imgsz=448 epochs=5
 # 5. video-level evaluation on the held-out sequences
 python src/eval_sequences.py
 ```

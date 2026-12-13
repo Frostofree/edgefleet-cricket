@@ -56,9 +56,12 @@ _SMOOTH = json.loads((ROOT / "configs" / "smoothing.json").read_text()) \
 class Pipeline:
     def __init__(self, det_w=W / "yolov8s-pose.pt", role_w=W / "role_cls.pt",
                  pose_w=None, sig_w=W / "umpire_signal_v6.joblib",
-                 imgsz=960, conf=0.25, sig_window_s=_SMOOTH.get("sig_window_s", 0.75),
+                 imgsz=960, conf=0.25, role_source="classifier", sig_window_s=_SMOOTH.get("sig_window_s", 0.75),
                  sig_thresh=_SMOOTH.get("sig_thresh", 0.55), sig_min_s=_SMOOTH.get("sig_min_s", 0.33)):
         self.det = YOLO(str(det_w))
+        # a role-trained detector (names: batter, bowler, umpire, wicketkeeper, other) also gives roles
+        self.role_det = self.det.names[0] != "person"
+        self.role_source = role_source
         self.role = YOLO(str(role_w))
         s = joblib.load(sig_w)
         self.sig_classes = list(s["classes"])
@@ -304,8 +307,9 @@ class Pipeline:
                     i += 1
             frames_iter = gen()
         out_fps = fps / stride
-        self.smoother = SignalSmoother(self.sig_classes, window=round(self.sig_window_s * out_fps),
-                                       thresh=self.sig_thresh, min_frames=round(self.sig_min_s * out_fps))
+        self.smoother = SignalSmoother(self.sig_classes, window=max(1, round(self.sig_window_s * out_fps)),
+                                       thresh=self.sig_thresh, min_frames=max(1, round(self.sig_min_s * out_fps)),
+                                       class_thresh=_SMOOTH.get("class_thresh"))
         tmp = out_dir / "_raw.mp4"
         writer, rows, per_frame = None, [], []
         n = 0
@@ -317,7 +321,8 @@ class Pipeline:
             n += 1
             # never upscale small frames: it costs recall on 640-px sources (REPORT 4.4)
             sz = min(self.imgsz, int(np.ceil(max(frame.shape[:2]) / 32) * 32))
-            r = self.det.track(frame, persist=True, tracker="bytetrack.yaml", classes=[0],
+            r = self.det.track(frame, persist=True, tracker="bytetrack.yaml",
+                               classes=None if self.role_det else [0], agnostic_nms=self.role_det,
                                conf=self.conf, imgsz=sz, verbose=False)[0]
             if r.boxes.id is not None:
                 boxes = r.boxes.xyxy.cpu().numpy()
@@ -326,6 +331,12 @@ class Pipeline:
             else:
                 boxes, ids, dconf = np.zeros((0, 4)), [], []
             probs = self.classify_roles(frame, boxes)
+            if self.role_det and self.role_source != "classifier" and len(boxes):
+                Pd = np.zeros_like(probs)
+                for i, (c, cf) in enumerate(zip(r.boxes.cls.int().tolist(), r.boxes.conf.tolist())):
+                    Pd[i] = (1 - cf) / (Pd.shape[1] - 1)
+                    Pd[i, self.role_names.index(self.det.names[c])] = cf
+                probs = Pd if self.role_source == "detector" else 0.5 * (probs + Pd)
             roles, rconf = self.assign_roles(ids, boxes, probs) if ids else ([], [])
             p, ui = self.umpire_signal(frame, boxes, roles, ids, fidx / fps)
             cls, c = self.update_events(fidx, p)
@@ -391,13 +402,17 @@ def main():
     ap.add_argument("--stride", type=int, default=1)
     ap.add_argument("--max-frames", type=int)
     ap.add_argument("--imgsz", type=int, default=960)
+    ap.add_argument("--det", help="detector weights (default: weights/yolov8s-pose.pt)")
+    ap.add_argument("--role-source", default="classifier", choices=["classifier", "detector", "average"])
     ap.add_argument("--sig-thresh", type=float)
     ap.add_argument("--sig-window-s", type=float)
     ap.add_argument("--sig-min-s", type=float)
     a = ap.parse_args()
     kw = {k: v for k, v in (("sig_thresh", a.sig_thresh), ("sig_window_s", a.sig_window_s),
                             ("sig_min_s", a.sig_min_s)) if v is not None}
-    s = Pipeline(imgsz=a.imgsz, **kw).run(a.source, a.out, a.fps, a.stride, a.max_frames)
+    if a.det:
+        kw["det_w"] = a.det
+    s = Pipeline(imgsz=a.imgsz, role_source=a.role_source, **kw).run(a.source, a.out, a.fps, a.stride, a.max_frames)
     print(json.dumps(s, indent=2))
 
 
