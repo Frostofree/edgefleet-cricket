@@ -1,0 +1,70 @@
+{
+  "n_items": 5221,
+  "unreadable": 0,
+  "leaking_clusters": 0,
+  "leaking_items": 0,
+  "near_dup_pairs": 5750,
+  "near_dup_label_conflicts": 1,
+  "class_counts": {
+    "test": {
+      "four": 201,
+      "legbye": 63,
+      "noball": 64,
+      "none": 117,
+      "out": 157,
+      "six": 116,
+      "wide": 114
+    },
+    "train": {
+      "four": 625,
+      "legbye": 118,
+      "noball": 296,
+      "none": 930,
+      "out": 404,
+      "six": 458,
+      "wide": 530
+    },
+    "val": {
+      "four": 297,
+      "legbye": 76,
+      "noball": 129,
+      "none": 117,
+      "out": 145,
+      "six": 138,
+      "wide": 126
+    }
+  },
+  "imbalance_ratio": 4.529182879377432,
+  "test_power": {
+    "four": {
+      "n": 201,
+      "halfwidth": 0.05506627490380102
+    },
+    "legbye": {
+      "n": 63,
+      "halfwidth": 0.09743200470358535
+    },
+    "noball": {
+      "n": 64,
+      "halfwidth": 0.09668893038172832
+    },
+    "none": {
+      "n": 117,
+      "halfwidth": 0.07195426892891339
+    },
+    "out": {
+      "n": 157,
+      "halfwidth": 0.062232150772660075
+    },
+    "six": {
+      "n": 116,
+      "halfwidth": 0.07225914675748157
+    },
+    "wide": {
+      "n": 114,
+      "halfwidth": 0.07288070734414775
+    }
+  },
+  "small_items": 547,
+  "status": "WARN"
+}

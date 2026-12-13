@@ -1,0 +1,8 @@
+{
+  "sig_window_s": 0.75,
+  "sig_thresh": 0.3,
+  "sig_min_s": 0.0,
+  "tuned_on": "umpire-me-1 (validation split)",
+  "val_frame_macro_f1": 0.5122912175041797,
+  "val_raw_macro_f1": 0.4291981109389316
+}

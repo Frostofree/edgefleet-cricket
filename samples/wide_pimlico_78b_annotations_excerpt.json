@@ -1,0 +1,732 @@
+{
+ "summary": {
+  "source": "/home/claude/data/video/wide_pimlico_78b.webm",
+  "fps": 59.94006309148265,
+  "frames_processed": 402,
+  "delivery_outcome": {
+   "label": "WIDE",
+   "confidence": 1.0,
+   "share_of_signal_evidence": 0.994,
+   "frames": [
+    160,
+    774
+   ],
+   "label_scores": {
+    "WIDE": 11.691,
+    "BOUNDARY - FOUR": 0.076
+   }
+  },
+  "events": [
+   {
+    "label": "WIDE",
+    "confidence": 1.0,
+    "start_frame": 160,
+    "end_frame": 286,
+    "start_s": 2.67,
+    "end_s": 4.77
+   },
+   {
+    "label": "WIDE",
+    "confidence": 0.9999,
+    "start_frame": 314,
+    "end_frame": 386,
+    "start_s": 5.24,
+    "end_s": 6.44
+   },
+   {
+    "label": "BOUNDARY - FOUR",
+    "confidence": 0.3446,
+    "start_frame": 388,
+    "end_frame": 398,
+    "start_s": 6.47,
+    "end_s": 6.64
+   },
+   {
+    "label": "WIDE",
+    "confidence": 0.9999,
+    "start_frame": 418,
+    "end_frame": 774,
+    "start_s": 6.97,
+    "end_s": 12.91
+   }
+  ]
+ },
+ "frames": [
+  {
+   "frame": 300,
+   "time_s": 5.005,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Umpire",
+     "role_conf": 0.0742,
+     "det_conf": 0.4522,
+     "bbox_xyxy": [
+      451.6,
+      307.3,
+      530.9,
+      463.2
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Non-Striker",
+     "role_conf": 0.714,
+     "det_conf": 0.8641,
+     "bbox_xyxy": [
+      187.0,
+      264.3,
+      266.4,
+      525.2
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Umpire",
+     "role_conf": 0.4842,
+     "det_conf": 0.8727,
+     "bbox_xyxy": [
+      9.9,
+      281.1,
+      181.1,
+      457.8
+     ]
+    },
+    {
+     "track_id": 7,
+     "role": "Bowler",
+     "role_conf": 0.4399,
+     "det_conf": 0.2539,
+     "bbox_xyxy": [
+      432.7,
+      293.7,
+      495.6,
+      455.5
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Striker",
+     "role_conf": 0.7306,
+     "det_conf": 0.6083,
+     "bbox_xyxy": [
+      1379.4,
+      375.5,
+      1480.8,
+      501.6
+     ]
+    }
+   ],
+   "umpire_signal_probs": {
+    "four": 0.0,
+    "legbye": 0.0,
+    "noball": 0.0,
+    "none": 0.0,
+    "out": 0.0,
+    "six": 0.0,
+    "wide": 1.0
+   },
+   "live_signal": "no signal",
+   "live_conf": 0.189,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 302,
+   "time_s": 5.038,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Bowler",
+     "role_conf": 0.2804,
+     "det_conf": 0.523,
+     "bbox_xyxy": [
+      444.3,
+      310.5,
+      523.4,
+      463.7
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Non-Striker",
+     "role_conf": 0.6895,
+     "det_conf": 0.8561,
+     "bbox_xyxy": [
+      188.5,
+      264.4,
+      267.4,
+      524.9
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Umpire",
+     "role_conf": 0.4806,
+     "det_conf": 0.8762,
+     "bbox_xyxy": [
+      9.7,
+      281.1,
+      181.1,
+      457.9
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Striker",
+     "role_conf": 0.6713,
+     "det_conf": 0.6332,
+     "bbox_xyxy": [
+      1377.5,
+      378.5,
+      1479.0,
+      501.7
+     ]
+    }
+   ],
+   "umpire_signal_probs": {
+    "four": 0.0,
+    "legbye": 0.0,
+    "noball": 0.0,
+    "none": 0.0,
+    "out": 0.0,
+    "six": 0.0,
+    "wide": 1.0
+   },
+   "live_signal": "no signal",
+   "live_conf": 0.231,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 304,
+   "time_s": 5.072,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Umpire",
+     "role_conf": 0.1545,
+     "det_conf": 0.8371,
+     "bbox_xyxy": [
+      433.2,
+      300.5,
+      517.3,
+      462.5
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Non-Striker",
+     "role_conf": 0.6279,
+     "det_conf": 0.861,
+     "bbox_xyxy": [
+      190.8,
+      264.2,
+      269.8,
+      524.6
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Bowler",
+     "role_conf": 0.4822,
+     "det_conf": 0.8798,
+     "bbox_xyxy": [
+      9.5,
+      281.0,
+      181.0,
+      457.9
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Striker",
+     "role_conf": 0.5737,
+     "det_conf": 0.7487,
+     "bbox_xyxy": [
+      1372.1,
+      378.2,
+      1476.3,
+      501.1
+     ]
+    }
+   ],
+   "umpire_signal_probs": {
+    "four": 0.0356,
+    "legbye": 0.465,
+    "noball": 0.0038,
+    "none": 0.4864,
+    "out": 0.0044,
+    "six": 0.0004,
+    "wide": 0.0043
+   },
+   "live_signal": "no signal",
+   "live_conf": 0.2297,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 306,
+   "time_s": 5.105,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.5891,
+     "det_conf": 0.8083,
+     "bbox_xyxy": [
+      423.3,
+      296.4,
+      509.6,
+      461.8
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.6573,
+     "det_conf": 0.8665,
+     "bbox_xyxy": [
+      194.7,
+      263.4,
+      274.9,
+      524.6
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Bowler",
+     "role_conf": 0.4935,
+     "det_conf": 0.8824,
+     "bbox_xyxy": [
+      9.2,
+      280.8,
+      180.9,
+      457.9
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.406,
+     "det_conf": 0.791,
+     "bbox_xyxy": [
+      1371.1,
+      376.8,
+      1480.0,
+      501.1
+     ]
+    }
+   ],
+   "umpire_signal_probs": null,
+   "live_signal": "no signal",
+   "live_conf": 0.2394,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 308,
+   "time_s": 5.138,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.6456,
+     "det_conf": 0.8457,
+     "bbox_xyxy": [
+      413.5,
+      295.1,
+      501.9,
+      463.2
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.6747,
+     "det_conf": 0.8745,
+     "bbox_xyxy": [
+      197.9,
+      263.0,
+      279.6,
+      524.8
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Bowler",
+     "role_conf": 0.485,
+     "det_conf": 0.8798,
+     "bbox_xyxy": [
+      9.2,
+      281.0,
+      180.7,
+      458.0
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.4782,
+     "det_conf": 0.8202,
+     "bbox_xyxy": [
+      1367.1,
+      375.1,
+      1481.5,
+      500.9
+     ]
+    }
+   ],
+   "umpire_signal_probs": null,
+   "live_signal": "no signal",
+   "live_conf": 0.2492,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 310,
+   "time_s": 5.172,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.6965,
+     "det_conf": 0.8629,
+     "bbox_xyxy": [
+      407.1,
+      294.4,
+      496.6,
+      463.6
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.703,
+     "det_conf": 0.875,
+     "bbox_xyxy": [
+      200.7,
+      263.0,
+      284.1,
+      524.9
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Bowler",
+     "role_conf": 0.4879,
+     "det_conf": 0.8822,
+     "bbox_xyxy": [
+      9.0,
+      281.1,
+      180.3,
+      457.9
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.5096,
+     "det_conf": 0.6631,
+     "bbox_xyxy": [
+      1360.3,
+      373.4,
+      1478.0,
+      499.4
+     ]
+    }
+   ],
+   "umpire_signal_probs": null,
+   "live_signal": "no signal",
+   "live_conf": 0.2596,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 312,
+   "time_s": 5.205,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.7322,
+     "det_conf": 0.7633,
+     "bbox_xyxy": [
+      407.3,
+      308.4,
+      490.1,
+      463.0
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.662,
+     "det_conf": 0.8753,
+     "bbox_xyxy": [
+      202.3,
+      263.9,
+      287.1,
+      524.7
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Bowler",
+     "role_conf": 0.4951,
+     "det_conf": 0.8827,
+     "bbox_xyxy": [
+      9.0,
+      280.9,
+      180.3,
+      457.8
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.5132,
+     "det_conf": 0.8027,
+     "bbox_xyxy": [
+      1350.8,
+      369.3,
+      1475.5,
+      500.0
+     ]
+    }
+   ],
+   "umpire_signal_probs": null,
+   "live_signal": "no signal",
+   "live_conf": 0.271,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 314,
+   "time_s": 5.239,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.6723,
+     "det_conf": 0.6732,
+     "bbox_xyxy": [
+      405.6,
+      303.2,
+      491.5,
+      463.1
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.7039,
+     "det_conf": 0.8707,
+     "bbox_xyxy": [
+      203.7,
+      264.1,
+      290.4,
+      525.0
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Umpire",
+     "role_conf": 0.4502,
+     "det_conf": 0.8833,
+     "bbox_xyxy": [
+      9.0,
+      281.0,
+      180.1,
+      457.8
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.5103,
+     "det_conf": 0.8362,
+     "bbox_xyxy": [
+      1337.2,
+      361.9,
+      1469.7,
+      499.5
+     ]
+    },
+    {
+     "track_id": 13,
+     "role": "Bowler",
+     "role_conf": 0.5254,
+     "det_conf": 0.3623,
+     "bbox_xyxy": [
+      1426.5,
+      319.9,
+      1480.7,
+      477.6
+     ]
+    }
+   ],
+   "umpire_signal_probs": {
+    "four": 0.0,
+    "legbye": 0.0,
+    "noball": 0.0,
+    "none": 0.0,
+    "out": 0.0,
+    "six": 0.0,
+    "wide": 1.0
+   },
+   "live_signal": "WIDE",
+   "live_conf": 0.3221,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 316,
+   "time_s": 5.272,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.6699,
+     "det_conf": 0.4528,
+     "bbox_xyxy": [
+      403.5,
+      304.2,
+      488.3,
+      462.3
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.7456,
+     "det_conf": 0.8742,
+     "bbox_xyxy": [
+      203.6,
+      264.1,
+      292.0,
+      525.0
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Umpire",
+     "role_conf": 0.4498,
+     "det_conf": 0.8808,
+     "bbox_xyxy": [
+      9.0,
+      281.2,
+      179.8,
+      457.6
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.4581,
+     "det_conf": 0.8257,
+     "bbox_xyxy": [
+      1326.0,
+      356.1,
+      1463.2,
+      498.4
+     ]
+    },
+    {
+     "track_id": 13,
+     "role": "Bowler",
+     "role_conf": 0.4978,
+     "det_conf": 0.5026,
+     "bbox_xyxy": [
+      1426.3,
+      320.6,
+      1480.5,
+      478.4
+     ]
+    }
+   ],
+   "umpire_signal_probs": {
+    "four": 0.0,
+    "legbye": 0.0,
+    "noball": 0.0,
+    "none": 0.0,
+    "out": 0.0,
+    "six": 0.0,
+    "wide": 0.9999
+   },
+   "live_signal": "WIDE",
+   "live_conf": 0.3722,
+   "active_event": "WIDE"
+  },
+  {
+   "frame": 318,
+   "time_s": 5.305,
+   "persons": [
+    {
+     "track_id": 1,
+     "role": "Non-Striker",
+     "role_conf": 0.7144,
+     "det_conf": 0.4634,
+     "bbox_xyxy": [
+      396.8,
+      304.2,
+      483.2,
+      461.7
+     ]
+    },
+    {
+     "track_id": 2,
+     "role": "Striker",
+     "role_conf": 0.7579,
+     "det_conf": 0.8809,
+     "bbox_xyxy": [
+      203.0,
+      263.9,
+      293.2,
+      525.0
+     ]
+    },
+    {
+     "track_id": 3,
+     "role": "Umpire",
+     "role_conf": 0.4509,
+     "det_conf": 0.8824,
+     "bbox_xyxy": [
+      8.9,
+      281.6,
+      179.1,
+      457.6
+     ]
+    },
+    {
+     "track_id": 5,
+     "role": "Wicketkeeper",
+     "role_conf": 0.3968,
+     "det_conf": 0.8548,
+     "bbox_xyxy": [
+      1311.2,
+      349.0,
+      1453.1,
+      497.5
+     ]
+    },
+    {
+     "track_id": 13,
+     "role": "Bowler",
+     "role_conf": 0.5018,
+     "det_conf": 0.5356,
+     "bbox_xyxy": [
+      1427.0,
+      320.6,
+      1479.9,
+      474.3
+     ]
+    }
+   ],
+   "umpire_signal_probs": {
+    "four": 0.0,
+    "legbye": 0.0,
+    "noball": 0.0,
+    "none": 0.0,
+    "out": 0.0,
+    "six": 0.0,
+    "wide": 0.9999
+   },
+   "live_signal": "WIDE",
+   "live_conf": 0.4229,
+   "active_event": "WIDE"
+  }
+ ]
+}

@@ -1,0 +1,3334 @@
+{
+ "manifest": "umpire_signals/manifest_split.csv",
+ "n": 832,
+ "files": {
+  "test/none/rf_project3020_cricket_umpire__imgE_111_jpg.rf.1ebff8ec9fd4727d0ba1b24098cd812f__0.jpg": {
+   "sha256": "cfa180173784ddaf5c395c1c671fd46afc6f1fe4528f662cc363610f786dc46c",
+   "label": "none"
+  },
+  "test/four/rf_project3020_cricket_umpire__imgE_124_jpg.rf.4ac96b7b970e5eb5aba06cb7626dbe52__0.jpg": {
+   "sha256": "887528c9453d3bb1447f90f39ae8763c20e3a9c02060ad66c479b8f45cf5887e",
+   "label": "four"
+  },
+  "test/four/rf_project3020_cricket_umpire__imgE_134_jpg.rf.c2c46cde6e535f8396668aaf6657d1b4__0.jpg": {
+   "sha256": "76a527e7f0c955a4775f8461f6eea36a0e2f70bbe768191b7b992d8fed0e3ab5",
+   "label": "four"
+  },
+  "test/none/rf_project3020_cricket_umpire__imgE_142_jpg.rf.a2784695636dbd759a2bb969e7bd7f16__0.jpg": {
+   "sha256": "c9fa5cad265d9e754a3b75f18a2afdae10ad137ae34866b506b313bbc7bf9af1",
+   "label": "none"
+  },
+  "test/six/rf_project3020_cricket_umpire__imgE_152_jpg.rf.1b5413f106d7489ed75766d5acf6cdc6__0.jpg": {
+   "sha256": "2434fef8c4918b3ebf755279873edde2330a060c366dcf1c970068da3f490ac5",
+   "label": "six"
+  },
+  "test/six/rf_project3020_cricket_umpire__imgE_161_jpg.rf.9c7628dda6051ce1abf550b5279c32d0__0.jpg": {
+   "sha256": "b6f35025607b030f9b2ffe9bd6888031e9d201972e5649f6dedf1f8e4e1f467f",
+   "label": "six"
+  },
+  "test/none/rf_project3020_cricket_umpire__imgE_169_jpg.rf.f0edba642f8b5ff8ff287e0e0a980020__0.jpg": {
+   "sha256": "436e60814e5afec44ec83f877542cfe20e965152e943146ea5d50ede5e4a3e12",
+   "label": "none"
+  },
+  "test/none/rf_project3020_cricket_umpire__imgE_170_jpg.rf.1e1b6d9a86637041e857ac295e0ab543__0.jpg": {
+   "sha256": "920d9cc7a52fb77f1c76b076fdd82f05f7779c3d9cba2f2b5673eb631dfef6d3",
+   "label": "none"
+  },
+  "test/none/rf_project3020_cricket_umpire__imgE_171_jpg.rf.bb5c1c60574798a0ef8a883d358d6b78__0.jpg": {
+   "sha256": "1786ffac115a59059ea6c86e54e10d2ebd0c1a38bffc5a8a230f4aa2392b8b7d",
+   "label": "none"
+  },
+  "test/none/rf_project3020_cricket_umpire__imgE_279_jpg.rf.c72baa10365a22cad21ff65d6df6f460__0.jpg": {
+   "sha256": "83ca2deaefb01465722ec51509b32e2583990953a62fc31056b43df58711cbce",
+   "label": "none"
+  },
+  "test/legbye/rf_project3020_cricket_umpire__imgE_336_jpg.rf.cff75c77cd1eeb4ac017ef5a29d476de__0.jpg": {
+   "sha256": "4ca66b0f6f41a481ea16752cf91fd64227b50ec78b7ee45ae367ad5b527a19c2",
+   "label": "legbye"
+  },
+  "test/noball/rf_project3020_cricket_umpire__imgE_43_jpg.rf.8c404a6bbce123659cf340ec6c9645c4__1.jpg": {
+   "sha256": "a181896650acdf4e03b00c4f64e6143fdd81a631e6ff983f28b11850f975f8bc",
+   "label": "noball"
+  },
+  "test/out/rf_project3020_cricket_umpire__imgE_66_jpg.rf.0ac7225af2a26d2542e165cf76797285__1.jpg": {
+   "sha256": "a6c1fdf7e0457cc947d5fe945588a611b2fa41520cd42ff988f3f0f369084970",
+   "label": "out"
+  },
+  "test/wide/rf_project3020_cricket_umpire__imgE_99_jpg.rf.702b5da9ea5f12a9bba9c75643a7d632__0.jpg": {
+   "sha256": "f458cc5f79ce5dc4443be70e6be807f6d543b8008270ba5d9205dbab82f62d90",
+   "label": "wide"
+  },
+  "test/out/rf_project3020_cricket_umpire__umpire7_mp4-0010_jpg.rf.61ace9520449191cb8c32ec9f75f3470__1.jpg": {
+   "sha256": "e3e16f3f8be659358200c23b5869aac3726f575d5282e3c9a405f719a5512b32",
+   "label": "out"
+  },
+  "test/wide/rf_project3020_cricket_umpire__umpire7_mp4-0022_jpg.rf.bd63d519a39b4a743be326e88902a43f__0.jpg": {
+   "sha256": "7c329dde6956a01ae8bc75a070897814131cdde2aa0468474dc35e54ed0be648",
+   "label": "wide"
+  },
+  "test/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0101_jpg.rf.78138e4ec5dd1f08ff1351ee1cae73a1__0.jpg": {
+   "sha256": "fa0dd5d1c2e0f52a12d3a9cb61263979fb287da32e22d990ee9820508bd16515",
+   "label": "legbye"
+  },
+  "test/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0105_jpg.rf.bbea9bc31dfbab6436d855a29c17c3dc__0.jpg": {
+   "sha256": "e15c0afbe89faf47d31dd137c7027e899b42e4291a3ed46741c4040c68bb8882",
+   "label": "legbye"
+  },
+  "test/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0111_jpg.rf.999059d15b3e02a6a5c33e5c766749ce__0.jpg": {
+   "sha256": "0672392a64f9091f1b335fc0e334d2d6e821c31f615085fa74fc3562392bfc38",
+   "label": "legbye"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_100_jpg.rf.51ed3160793ca50554a2699f68e870ca__0.jpg": {
+   "sha256": "0b7636cdc1ce5c36d213c3a350e55cefc0cc285743c26ddc9981c199966549b4",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_100_jpg.rf.88785ca20f5efe44ad696c80fc555cfe__0.jpg": {
+   "sha256": "311cfa45c7f9e514504d4b0a26162cee03de3addd19397433be5798acbdcb987",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_101_jpg.rf.a2be08329d9e015266dbdff40bde9e9e__0.jpg": {
+   "sha256": "f483fadc48b68fd0c03cdc13b7bbd96d1c606077de3869151460abbe74899cc8",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_101_jpg.rf.e24aa9dad4ba81781ba5c8bf708c6eec__0.jpg": {
+   "sha256": "72e45724013b1a691b695433caa664ef7e21e15ad769995f7c0a2bca5d38969d",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_102_jpg.rf.8ad542d1bd34d495c4b898947d302e1b__0.jpg": {
+   "sha256": "a8ae904625b3f60b2e4154b2e14a437219c62bf25d4b8ff65773259494641432",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_102_jpg.rf.c87dc366bd34cd7cbb06a6fcb98bb075__0.jpg": {
+   "sha256": "f5ea06faa34c6f78e06c7acd48c1a94c79ed02c3cd9b051a24423a1b69f9780d",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_103_jpg.rf.5ae8c6c481b3b3df8cba154b2e60b1f8__0.jpg": {
+   "sha256": "afdc7da35691afe79fc03d96a538d6ae1211cb466f48eaaae1633c5bce9e7c73",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_103_jpg.rf.ea543d9c73a86bb0f796143c5911c74f__0.jpg": {
+   "sha256": "c7ca3d06a58da7096976a25c4c8d2b271093f2688c28c57457aad20276db16a0",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_104_jpg.rf.8c6b10e3b7bdfbb48540587235a5905e__0.jpg": {
+   "sha256": "acc2be3c4803465221cdbb330354f6028a318444059a904956714fac484deaaa",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_104_jpg.rf.b1869ab9c9d841be526cda29e7556b2d__0.jpg": {
+   "sha256": "4e42f0f84792f4f960d73fd407a09bb0f4206fbd9004a4771abc5d260e9e824e",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_106_jpg.rf.0e8ecfc6ea3e816661d0205554de1773__0.jpg": {
+   "sha256": "650bb566d892b0fcb77f45c88732a6b6339b45cf82b5c42eeb8f804ade21b665",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_106_jpg.rf.d8af75657c0bbdd9421e7a10802127f2__0.jpg": {
+   "sha256": "0d1aee362038c4f628b9a89d436e32eb497a70f7264b749feab0fdd636378a2d",
+   "label": "wide"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_109_jpg.rf.57534a6a0221af922dc220b128f6fd62__0.jpg": {
+   "sha256": "d70c9b5e515e1d3df7dd84ceb67bd087a627576eaa2ee34e933811a81a37a59b",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_109_jpg.rf.e023ce004366b58551f90689c9f50a0f__0.jpg": {
+   "sha256": "f1c5e9ba01dd91ac1dfb315b4b250741e3d29c9a2d4d32bc8c3e1394a24778ca",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_110_jpg.rf.63fe3d56d6e45f91be8be6d5fc115948__0.jpg": {
+   "sha256": "b4a85d2dc250396cd409087e08a8aa5327e11489e6efc2caa021967014feed97",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_110_jpg.rf.f0db9e6cd474c072e34b3a28e68b0335__0.jpg": {
+   "sha256": "596fd0f1f5bd23969c91c70820387811395df14229d67209f40dacea70b828ae",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_112_jpg.rf.7df61050c9808ffba183628c0add1962__0.jpg": {
+   "sha256": "8d48f5434c1fe2da311bc734dc3e21d1a568752aad529ab1f06a33707c3b3176",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_112_jpg.rf.e78ab73a5c3fa288866aa4988f3e376c__0.jpg": {
+   "sha256": "fd702af083ae7604ef69ead8f373b56b587855ffe121edd05048e79f1e280327",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_113_jpg.rf.0bfabcefc048351ed6848467ad4f9ef4__0.jpg": {
+   "sha256": "396af67161f1db16f64c4fe58e9930c64a7e6c4737043cf3aa81ba377fcb9e35",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_113_jpg.rf.35665b289f48f7953223b2cdc6d5eb7e__0.jpg": {
+   "sha256": "68d595a84f4dccdbecf1d6319a0f40685869b553731fe9690d5ee74577b10631",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_114_jpg.rf.7bcb951b335c3f48230364f637d9ad91__0.jpg": {
+   "sha256": "52f815d3ef744614560e18f152a4f7f9d8a5e2a755f80ee2f660e4944572e5a7",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_114_jpg.rf.c411794a0196b501be5e01b87cccd602__0.jpg": {
+   "sha256": "9e470445c242e8d27bf561005bc364d604c9f65a7873a42fd42b0819f1cf5914",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_115_jpg.rf.1040c3ba8c15590c04675260d0f06b04__0.jpg": {
+   "sha256": "ca6e7649d48dd68e075cdec2dd99f55aa25c08879137fac6dab0bfc59cf7b20d",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_115_jpg.rf.108cd16cd4f55201ff3f602cdc35e54d__0.jpg": {
+   "sha256": "5a49e29c7e4227b48bc64748d229bfd2525e2bb9151dd07ca2af6c0d9e1eb21f",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_116_jpg.rf.427cc4d9e03735373cfe9ca09c528866__0.jpg": {
+   "sha256": "e079e26eb4220e2ab0962469c858572dc929ce91666432727824f3618166178d",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_116_jpg.rf.e1dab08e3de94c31e3486d9d187101fc__0.jpg": {
+   "sha256": "f82e17925031fb977de19a1ab642341aaaa4ed1cddb17f1ee066e56af4db57ac",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_117_jpg.rf.47f5b09c4168f81fd1942525a9586363__0.jpg": {
+   "sha256": "65ffae75da3fe78884f91c8cb71878fc45b308e12c0c483ec7af4b9f61d9f4d5",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_117_jpg.rf.95c7f07422f9741410c8fa3a8893eab3__0.jpg": {
+   "sha256": "e4091f608e7f6289c72053b5d591f6838f6c0e606cc814c3eb1ba148e5573d31",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_118_jpg.rf.65acaa1dc0ea36f5e6545ec8186dc0b5__0.jpg": {
+   "sha256": "9de121f022aa4ed7408afa4ec3775f08ac121437b2c5de5295c3ea446fe1b715",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_118_jpg.rf.f49ad6fdf0847ca2ea874cbae373d4fd__0.jpg": {
+   "sha256": "8efecc610d7c89a31c7316ebce6b6f8853d68d456bdd418282e4a03dc4a18d86",
+   "label": "none"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_119_jpg.rf.364dec2951c98903c14b51d338282206__0.jpg": {
+   "sha256": "c7d8c2135c657e115a368a246c5139e039b0984390bbc5e800f1ea99f92912cc",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_119_jpg.rf.99caabaf414774dc5a0d71b67cd812ad__0.jpg": {
+   "sha256": "3d4ea518c40aa706e9c2bd533b95b0c4a6fc6d3d9c6294426364e79d8b6d68ce",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_120_jpg.rf.106f3685c7087a276618c30761c69394__0.jpg": {
+   "sha256": "b6fe1cdf514ef81ac8a288b0d28e5d9c7c8f840944019e2f60dbf6125377612f",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_120_jpg.rf.83f4e5c25d06fbe7c376d01112396eaf__0.jpg": {
+   "sha256": "4ad1e3da7d4861d1b16a0934150b9adf8a920d478e0b2137ae89cd668ca59644",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_122_jpg.rf.03ce1770680495c3982068f10051e9a8__0.jpg": {
+   "sha256": "a7b5939a2f22724b61373f124ba0af201a69e5ff4a92a1989beeac8e48776748",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_122_jpg.rf.4d01b89bd3ec8b8d6a17bb037765f8f0__0.jpg": {
+   "sha256": "0a1a275a4a6e6b585aa5847fc76966e09caba6ca2cc65348213af0e9896033d1",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_123_jpg.rf.9ca5d80b66b8db8d8664aea70048a0a2__0.jpg": {
+   "sha256": "0ae86f643edf3561d32b8934c7cbe480ed1fa49f65b5a16de353f08f3975817d",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_123_jpg.rf.d2b40ad74a7a77f88fc713bbdfbc523f__0.jpg": {
+   "sha256": "8138acbd325e4048c92ca751eedeb72b6e9878fee2367e3c99d2b522ca6a85b6",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_125_jpg.rf.ddfa96d905b3a4c6ef0a15468bcf2a51__0.jpg": {
+   "sha256": "67b544ba73f28c2c6e6edbfcd09a025658dfc26011ac52a18d14992585d3edce",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_125_jpg.rf.e4d046c898db244a04d25c99eeaf49a1__0.jpg": {
+   "sha256": "b90664e15821a10ebd7ff7e03848589b48ab41ff0a948535d07bd584ccc6135b",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_129_jpg.rf.bfe80817c0254be5096ae3a29970bdb6__0.jpg": {
+   "sha256": "32678d98a3c75a075fa1b7c298eae6e2a5ac9d3f7c18434043b8ef2d15269df9",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_129_jpg.rf.f20d286ef36c3fbd32b5f74b1bab5809__0.jpg": {
+   "sha256": "457584e3f4f77cf4af8d3cfe4103ff75c2b6450d70524cf717472ca49143f8c0",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_130_jpg.rf.85c51d8d266424bc4afe254ca3dcd519__0.jpg": {
+   "sha256": "d5a34b9ec7ec404f29aaceb6ad0c97a06b466e4a83e57b11802381b67cc80319",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_130_jpg.rf.8faf26cdbce679ae2673e283a385883b__0.jpg": {
+   "sha256": "f6adb3a772ffa02bc76a31f6023cc6a6f680f264617525ee2fa9d7692f494ad9",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_133_jpg.rf.7b23fb097933611bffde368ab5259bad__0.jpg": {
+   "sha256": "2b3c72e052b340cb9f56de2cc2cec7feaafc0a3b30244dbeb666938951530dfc",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_133_jpg.rf.84484c7e21200c154f3c954304631de6__0.jpg": {
+   "sha256": "a2fb0583ceb3ff7e1e398e3204fa8536dd495e5c0fd24748385228dab708d455",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_136_jpg.rf.01cac1d0087f20406d6e9a4af0bd0361__0.jpg": {
+   "sha256": "8bb323c7ef7ea61f64534fa3d7ef37ad2cebe38f2183d2f76891fc8d3f0bc28c",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_136_jpg.rf.7cd8159202d0d4523780fc25ae6c1667__0.jpg": {
+   "sha256": "b504c2a1629a4f7ca012d72ce0db6b207723beec217129644bcee76a2b213507",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_137_jpg.rf.02614af2632ad9fd03ae8445fdb45c69__0.jpg": {
+   "sha256": "86fdef42bcf3569821993f47e5c21234271ce33dac53457c41c769d8d4888629",
+   "label": "four"
+  },
+  "train/four/rf_project3020_cricket_umpire__imgE_137_jpg.rf.383ee1019cdf6d75a3fa58ed0c1bcea3__0.jpg": {
+   "sha256": "39a182b1b617948c1713109713357df1febb733e18dfe92009bf70347a9933e7",
+   "label": "four"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_138_jpg.rf.b123c5f941c9dd331ce5194633162a27__0.jpg": {
+   "sha256": "e656bc6135777940858b3c7c281ed57f9caefd79586887d5f8242d23c651a664",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_138_jpg.rf.e5e3fd726a08051683c54b95ac7ce6a5__0.jpg": {
+   "sha256": "00b904e7fdbe97f7b38b540228e7d66d6d37435eb77a72b1a23d0b13adcd5492",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_140_jpg.rf.95eafae3c8da02438e7911cfc94e295f__0.jpg": {
+   "sha256": "f8b733fd49a6b0cf15c16982f9659dd5b8efb86d26ba47037e89bdb2d77f0902",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_140_jpg.rf.f5f2f0811ce0ea2061edae764bb42414__0.jpg": {
+   "sha256": "c4f0260610a7011b24fd1b701cd8485cd96e38bed40900fb2f4b048ca3bca301",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_141_jpg.rf.6cce8ba4924a5c9cde197a2c45be2e87__0.jpg": {
+   "sha256": "1a00328cd457909a5624c844fa75d13f75451ab1e206650eedc8f64508dd100b",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_141_jpg.rf.bf5fe4e51cec28669f06381df9682eff__0.jpg": {
+   "sha256": "43638752e7bb753631bea33cc4266da17b68ed3b2154f115cd8e8a6c91af8009",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_143_jpg.rf.24b7ff559e44e2289f6b59b595522bdc__0.jpg": {
+   "sha256": "624e666cfba883353f2e6352c98c543847443b9f0e4e05e972036b9f90dc1837",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_143_jpg.rf.560cfd9a2a84f089914b3e3b578338e0__0.jpg": {
+   "sha256": "b990dbd5572994a33cef54493e0e1a34b8b8367901a12574cc21858bc5383668",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_145_jpg.rf.0dbe801d8cafc0623c2a27cf3e12b019__0.jpg": {
+   "sha256": "288a867db6db9a836ed64779f792849d1aa9fc85a807e9e272726d47f4e215d9",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_145_jpg.rf.e69685614952ad7a63fe5011eac6d90f__0.jpg": {
+   "sha256": "08e8fb2adf0aff0da76ca89f2615d3749addb450a484c7fc4c411bdfa86cb20a",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_146_jpg.rf.37e84cd87893ef96f7adf9f64fc42682__0.jpg": {
+   "sha256": "1461091137078e75d27f6ea960abcae85624cabee6d02bc59cb14f0f452e18f8",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_146_jpg.rf.cdad50974c6411e13db5bd8bce6a64fd__0.jpg": {
+   "sha256": "d95c43d2ce9b0aa7aa201c30ea08a948f5516008fa381ef402b5ead68b7bbd42",
+   "label": "none"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_150_jpg.rf.7bf96b5eece8b2a1d67376d122fd0785__0.jpg": {
+   "sha256": "5ab48716c82fb47351779f15d6ed81a9085dc505d5bbd1b1697356ffa42ea664",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_150_jpg.rf.d0fd55e02075dc2b5c99471dac6f4a7f__0.jpg": {
+   "sha256": "907abc52119b379239adc597569a8ee074d142548528e773e401d97f6613e61f",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_151_jpg.rf.97c8760b12a84120c94fbb958a4fb44e__0.jpg": {
+   "sha256": "2ac305ff8ead013314b55c6569b5664fe710b12612b476f675215d679958f46e",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_151_jpg.rf.ad53de5635892274766797edfe8cf6cf__0.jpg": {
+   "sha256": "5622b476aa59afd174ef4a2ac91e8e32cca6ebf76ec2d7fd246bf2c869634467",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_153_jpg.rf.6f07899e917c255493ae2d93992f37dd__0.jpg": {
+   "sha256": "079e345f73836b6ea54acb3226890d6405e160f73b4da0e41e8e40927611813c",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_153_jpg.rf.a69c1d5b8415512d14f42d63482b741d__0.jpg": {
+   "sha256": "745a57963720d090a8fda017ee2fb642731403cf638db99c41c882b414a4f0aa",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_154_jpg.rf.7a72512c9397d428cb99307b23921c4e__0.jpg": {
+   "sha256": "3636976d549d6bc3c76185cf6675bb3bd6ef530d92b71db83544106f22fbd86c",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_154_jpg.rf.8b22dad020baeeaa9b721144f9a7d80a__0.jpg": {
+   "sha256": "8b53fae3b14a484c27bbff3ad7162b83c33a507ce6dbdda6db4c610c10623c83",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_155_jpg.rf.196950e65fd43ef48156a80f4382fccc__0.jpg": {
+   "sha256": "e1b8efc860f55af2c4f39595a2a0c1df083d8742890738ea36a1613d7841c556",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_155_jpg.rf.6b5cf18ef0066a2565fcad421bea9cbc__0.jpg": {
+   "sha256": "e244e49cdfc946cd0f5c50ce1bbc24493d08c7f1adaede6a0718aa2f5896b595",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_156_jpg.rf.5b565dfdb257d63c718ccec2101451a0__0.jpg": {
+   "sha256": "1309920aecc2e91bb4f0e33e3b7adbcb40cbab86eda0adbca775909e7a0a0a26",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_156_jpg.rf.ade3d2a17e0773865606d642b33c4e8d__0.jpg": {
+   "sha256": "27f5b2d6f42867462c770e11d16c6d55b1cc31f2c53ba313472ee738f3833f05",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_158_jpg.rf.a6cdac3a7a8ac62ba1993e8167956982__0.jpg": {
+   "sha256": "1867cd3908694946bf386a8d7332d53aa0a31270ef9be88267f6a67b74367752",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_158_jpg.rf.a6cdac3a7a8ac62ba1993e8167956982__1.jpg": {
+   "sha256": "95387c63946d62103ee5ce6b1bdbb74cae9f1a794c75237bfd2ccc550a0b3584",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_158_jpg.rf.b695c46545c7043a1812e2e7c3ba8397__0.jpg": {
+   "sha256": "dd32b2f2af522482b1c3ed2f9bb22c168849f5596c7aa5ca400068fd39037ce4",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_158_jpg.rf.b695c46545c7043a1812e2e7c3ba8397__1.jpg": {
+   "sha256": "b36ce436c343126d1195e3ab41586bb3da4a03a959a576a40ef1629a1c7ce8fe",
+   "label": "six"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_159_jpg.rf.852519829d4c1004679b8164bb0fdf54__0.jpg": {
+   "sha256": "ebb4eab18ed3c9b34d4f784b99813c1879c310cfffde48959761e157d10ff387",
+   "label": "six"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_159_jpg.rf.aa7e36a13972b601d1c78ed2608078d4__0.jpg": {
+   "sha256": "b76537ba3439aa26ae10c0a71f9dea47f5e0ee0cb16cdcd20dd64abdf0d42986",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_160_jpg.rf.5c813ffebdc7e7fe5787bfd7f106726e__0.jpg": {
+   "sha256": "0d9a63c7ed31302b7487cc54dff0451934b6dc4798e759963273c5c015de22de",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_160_jpg.rf.9178db7d291b89c9e6127b95280a4949__0.jpg": {
+   "sha256": "784a57f523bf6b2edbd5dd00e423e2fd8a25757385965c168b36dd835d0c350f",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_162_jpg.rf.2551726a2b69cc2ef122200fdb44d950__0.jpg": {
+   "sha256": "817496a5a88bbaf71819ae9ef5eed43d301651106c78ff9e91ee0d8f4f6f6940",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_162_jpg.rf.ae37d66ed4994c32079ae122a184ce55__0.jpg": {
+   "sha256": "90a020cf24f7080b7337ebf356533eb285f59fd57ff7014b20305ab3e0e38cc3",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_164_jpg.rf.08a160f683ff2f5d83e28981a851f30f__0.jpg": {
+   "sha256": "c3ab2050526609cea1e42cb8d92503e890e552ae4c181f80ffb475d58b4fb88b",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__imgE_164_jpg.rf.23e6254a7bf0c9155e296e4ee49ac8bc__0.jpg": {
+   "sha256": "7d3612bbd7ab0f3ce6108f9d583909131cbe155751f5b0ae0b42f1ab6aa25826",
+   "label": "six"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_167_jpg.rf.4d4555ccd6e0f75d895216dcbe420542__0.jpg": {
+   "sha256": "4f7770ae9d935f01c43250faa8a93b330af934a74945199c9ef9f5f6002e6d69",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_167_jpg.rf.be71cba114887713f9e5b28532acef75__0.jpg": {
+   "sha256": "22d3c6992d97fa1e31fa243e1f40c4961565c84e5b6cb2344384f152fe3137ac",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_168_jpg.rf.0f7be4705a905bd52ecebdbc8fba1c50__0.jpg": {
+   "sha256": "4a7b2b5acfecd05f53e4541ca933665f3681068bc3e9a25496a37468bb33afc5",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_168_jpg.rf.f295d09f4d830034bb5d508b57ac2bf9__0.jpg": {
+   "sha256": "5c7fd8f4b1a8fd4c20493d858b8b1fd524ecb00b9e9baf79ab28941244d7eae2",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_173_jpg.rf.c688bb0109217e31834c9ccc5f73bada__0.jpg": {
+   "sha256": "42fe8e5639c2ee59b8ed24a1934adfea97d9b17065d8c20a689651cc06139c9c",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_173_jpg.rf.da3dec296c3d08bf407fcdcac3b37ecf__0.jpg": {
+   "sha256": "d3ef4be1365ca9edee5962d09f318dbc0760f359ab029354a6f681e17c6de880",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_174_jpg.rf.633e8c672f744e5dd91141062d01c96e__0.jpg": {
+   "sha256": "9e9548708b68748724f3c96d927ff0ccec6fe23f2edfb03c450ebe676b750cca",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_174_jpg.rf.e66368bd0ed0fdc2bf01638d64e9122d__0.jpg": {
+   "sha256": "1ceabc61a0c88771fa656d484b61e6de64fe8e2ac22de2fa915a41465c84fe43",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_199_jpg.rf.0a4487edb27399b04fb3719cf61f9b0c__0.jpg": {
+   "sha256": "9d8da49e16974c0d64271d07e2606758fe830bbaafdc247184e50b7fc6fab525",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_199_jpg.rf.aa9fd5dd9b93bdd52bb67c7dfab1ca9d__0.jpg": {
+   "sha256": "61f67cfa2e55000c2065d07890761b18a0a22a07b628f66da41aab132c5e5a88",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_201_jpg.rf.6d41614a4fe462f50e1c42565355242f__0.jpg": {
+   "sha256": "c3bbb0a4ab617ce2549270599c0aedf71c25d844cd5e5ba38b820f2d7cbe69dc",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_201_jpg.rf.6fca73250c20926d2c62d9be10cbe223__0.jpg": {
+   "sha256": "5edfc4156b5dc9c6391404873723594a2ab61f0025c457326f86e7f995194ef9",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_241_jpg.rf.2a1466cebd6dfad001623dda3868eaca__0.jpg": {
+   "sha256": "8ff5a7333f3106f0f7d9d2e26e120c6f6acf629f9861174523256078f1a192d1",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_241_jpg.rf.b8cf1cdb5292de92ce77bcbb8d6941cb__0.jpg": {
+   "sha256": "0abe1a3a3de87a5f3cb50c6a96f6d819484b51c6514ccbaf1052f95cb18025b2",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_242_jpg.rf.2567a02e6c06bd40358c6c9fe089fa2b__0.jpg": {
+   "sha256": "88520f9d97d3ef4b767bd0c1be459a98028399404bf8d5d1ce26bd9f01d17d20",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_242_jpg.rf.bb1c890a1d1ee6c8167f71d7ef999aad__0.jpg": {
+   "sha256": "e60abf56e29bd35bee11c107c4a918334fc252678f959ba8bae5df93619a855c",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_244_jpg.rf.7e665b31d136c36e1d5356a14d6a6bb6__0.jpg": {
+   "sha256": "99abfb3d473d71324810738ac33f1ba03816b94ece5a973e5cf2bee8e8832163",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_244_jpg.rf.e2914411d8e5b3538a611b62be40a0ff__0.jpg": {
+   "sha256": "b3420c3a5220c6c0acf6f6010d0da857bea5c837f4a85d416176cb276bdfe58c",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_280_jpg.rf.1847883be0b343d028a5a20e564afc2c__0.jpg": {
+   "sha256": "5021b0147155573341dc98c9ca03a5407f34c182fa0f1a0a8d375d650cdb8ba4",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_280_jpg.rf.cf1bfbaf2a5f9f02140e6edcfa477d42__0.jpg": {
+   "sha256": "9aa92f7e43996407694e9de052df3c33d928e4f582f44e1eb1121e324db92dfd",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_283_jpg.rf.39ab755a449c6ebafca6bb0b3f2dffb0__0.jpg": {
+   "sha256": "b21ecbf8f5cdc8e3e6308895ef407fdc375725b39734062a93a0f7473c53e268",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_283_jpg.rf.bdd1e924512f3555bbba43aa363c2bfa__0.jpg": {
+   "sha256": "78de4a4b8ca316fd2756bc1a6416802c53aa0b3ace246346a83d6cec9483ebaf",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_292_jpg.rf.b131eb5196237cd25e8bf9e5892f74b0__0.jpg": {
+   "sha256": "ace476904c31ed174b4d88cc3c9e3bc6bc30ff832f4a27acfbec5dda5956c162",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_292_jpg.rf.cac1469c1af963ba03e28218096f8b39__0.jpg": {
+   "sha256": "c8e6ebe11270f79b5cc22dc1c52882fa72db4d7bb87802526610d7cd33d2fd72",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_294_jpg.rf.00ff6f9ed4822609e7773aed13bdc261__0.jpg": {
+   "sha256": "3e996ece971af15e3c6b77e198078b11a0bafa5875f7084df41b27db87047da1",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_294_jpg.rf.07d946cf56e227eaee6fe6f93ef7cefb__0.jpg": {
+   "sha256": "bc9bd840143087679f1f8d71bcf9e5f9b327152c7bea7d5a30dab8d4c63a6194",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_296_jpg.rf.072d12b11f80c4c26f8d6fb4ce77cc85__0.jpg": {
+   "sha256": "22f452df9702fbd09199348b7dc15cf05fb0c02fd3490a174508b09aba2fa226",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_296_jpg.rf.c3e5286251fdbc817439da5f2b2500da__0.jpg": {
+   "sha256": "5c7fb7af850e179e798c5af4cc1c4db6fc1b1607f001d9003705c3c4c76d1bb3",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_314_jpg.rf.1273668dad1152d4179a3e334583bc9a__0.jpg": {
+   "sha256": "5db95da2d22c099403c2339446124b7ebce39a159c0c2226dd7e884d0dd76fcb",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_314_jpg.rf.5facdf9495d101b2b72b7348ed9b0f4e__0.jpg": {
+   "sha256": "d8bf032adb803b8bc546d24844016b53ffeb1863403d97a2155cfcd9247316b5",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_316_jpg.rf.8584af032c03d4a41eb34c8af7f8ae5f__0.jpg": {
+   "sha256": "d0a6b5bcc5ab0468110bb86a6fc12f700b63db356b9512758eb16334a94d4d1a",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_316_jpg.rf.ff1c80293755935b2962f7504e826297__0.jpg": {
+   "sha256": "9750cc053f6a58b64eaeeff8fc32393ab93052ad338f20e024eb76f929a9b062",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_321_jpg.rf.b250204b0a798f3a1957d18da3101e5b__0.jpg": {
+   "sha256": "5f599ac6a4f41c46c72efe5cb4d6c7eea5bc5b5f28cd79ff4cb4a9c81c21dd54",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_321_jpg.rf.d6ae4e2cff896049f2034d4741f33e69__0.jpg": {
+   "sha256": "c57ac03e2c1eaea42e0368423319df71f2591949408a3db577fa1e29821f148a",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_322_jpg.rf.0cd09ce597ac291b3a80b5ff099d2076__0.jpg": {
+   "sha256": "143ed44de3288bf5de743b1d5989044d6e9467373dd569c00f025fa54e52778b",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_322_jpg.rf.f1e2c2353120b08fd63b99b339b68cdc__0.jpg": {
+   "sha256": "6d6e0967225be00f0df08f5ae2bcd2b09a3d39d6f297770b7cabdd6673a133bd",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_325_jpg.rf.6ce3d999a4becd5dc4c3553d203cd85c__0.jpg": {
+   "sha256": "999eec1a9a29d06bf0d4ad6cace4a72e3879c764cb0d567e88797820c4cc51ca",
+   "label": "none"
+  },
+  "train/none/rf_project3020_cricket_umpire__imgE_325_jpg.rf.bd79637ede06bd84db6b42cc1f28eeb0__0.jpg": {
+   "sha256": "9fd8e016e1731ef30f556bf68957c347679057d18c6dcbe9f2d2ee301173f80a",
+   "label": "none"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_335_jpg.rf.b2393aba98c9831fc48d24486c3dbb49__0.jpg": {
+   "sha256": "e7d9c4c10ad40bdf630bdfd4132d77792abf75f949c046bf1f883a2e281f5a82",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_335_jpg.rf.ee4684642be79baec8cfdca39d0c6066__0.jpg": {
+   "sha256": "53d748da7ef104068b201ae49c4640a5806297fd7cad49f4a3a45a9bc1676075",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_338_jpg.rf.37d671d8d5d78eaf09d55fc35002dc78__0.jpg": {
+   "sha256": "f40bddfd3b6bb969b4ac343dccc270ddf499127a7c04f5716252b3321d141151",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_338_jpg.rf.7a926bf103dc71a8e2bcc9d88cac0e23__0.jpg": {
+   "sha256": "df9f8fc3f67f0d86aba932190a42c978276b688f5faa812a8464db9c743563df",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_339_jpg.rf.68a395c7c946c3663fdeae7396f28ed9__0.jpg": {
+   "sha256": "cb559418ca0640244061bf6c738dbfad8bf85b8c95f570b282e77ce63f1f7264",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_339_jpg.rf.6df9cdb2e69204e0514a0e3ff6f98564__0.jpg": {
+   "sha256": "b1a07fa65999f2ea6c4cebaa2e8fdd305c2e9bf7dd12ccfd78b730f9813c15aa",
+   "label": "legbye"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_33_jpg.rf.6a665d58bb8b92bb93e4085eb531cf93__1.jpg": {
+   "sha256": "bf376dafbca46ff59a9f321e4166613922470bb620652a8a4fb323ed8530b5f0",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_33_jpg.rf.b591622e5311170aa5e5df8d6b20c1b6__1.jpg": {
+   "sha256": "fecc65536a9b0ea83464d78594476b41dba919974673fb07573b686d9f0dbd27",
+   "label": "noball"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_340_jpg.rf.98063dae04095ee8802b938d22957bdb__0.jpg": {
+   "sha256": "8bcac7e71d8e56eed3e01a71d75e9ef97170e73f8433e70d3831f2f49e30687a",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_340_jpg.rf.f431035ea27fd8e6c6354ebaede279f4__0.jpg": {
+   "sha256": "bc44395b1a4a3ecba122b8617b6b9ebf2d9b14475e25aded2d4e9fe40c94923d",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_342_jpg.rf.babd385ed84dc6abe8a601a27db40896__0.jpg": {
+   "sha256": "c87c4306534741c4d1d08c84c2d6e0473bd19e434444cb4dbdcd66e43a4cfeb6",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_342_jpg.rf.f10a41faeab798003bfcf8ce636cbeee__0.jpg": {
+   "sha256": "1327fd50ddead5c95e3f461593236e009b93e71597e6a3104fd8cad6c9e46df3",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_343_jpg.rf.0a805042ec6fea052941fb94fdede0e6__0.jpg": {
+   "sha256": "25a61f77434487749ffc19f2a1e9744b109835710c0030c04b9169c36e10f280",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_343_jpg.rf.bb7073378bcddb1805f634777b2ba671__0.jpg": {
+   "sha256": "5a5be9b1636da9ab90206a13b6eeeabede638c43df1aea036691762ab54cf431",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_344_jpg.rf.48ccfa7365189c056dae05c52578150b__0.jpg": {
+   "sha256": "a506ca1a33e7773cc4f9bf3dad482a8a6f18c345a3d0dee7afa7d57376a1da35",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_344_jpg.rf.7118c920d1677e1caddd6a8058c66564__0.jpg": {
+   "sha256": "b7fcfe1d473b449037549048ed98f404ead71fcb3aa949b640c42127803090e8",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_345_jpg.rf.5fe27766c76b5c3f516ebf93df57abfe__0.jpg": {
+   "sha256": "2fd810980b3797fe5c3bb281343f11d4fc64925b8433e09cdb7b7cd5aab429d2",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_345_jpg.rf.d1c26c91d4bb0ad2c228362be30064fc__0.jpg": {
+   "sha256": "8ede62f760ab9197fbd8d59e8b20c2189aee2a3f41d098d0d38081e6800f8a0f",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_346_jpg.rf.064b7ac8ed989430ba42f1640bf471ea__0.jpg": {
+   "sha256": "175d059c3f2cd22f87b86c7b0062c0cf0be4e8a2e12c62f65bd038e1b955f1a9",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_346_jpg.rf.e4399b5b8d6fe3041b10ba4d702d2259__0.jpg": {
+   "sha256": "d47385804be5761979da50bee0f6d2972f33fede813d93327ee7e222967e542b",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_348_jpg.rf.3a7178b27c47e5175a30cb0a73a821b0__0.jpg": {
+   "sha256": "6cb3f1f39c05bbce3aaf6f6bf6382d515f0a1b235bfdf544e0856c6f3f4b3e0a",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_348_jpg.rf.e144624b6cb4dba8b55dd981f6798d55__0.jpg": {
+   "sha256": "1831a000d836ceb4de19d0a3825d1bd5cc08614426f54107f84ca20a64ebcd3a",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_349_jpg.rf.82ef6af5396cb1ede46f431493d57ddc__0.jpg": {
+   "sha256": "b673fc5d001d0f154d2dc9b221fe67e48b7a2101d3cfde41957b8effc7bac3e0",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_349_jpg.rf.9c85289cc62f155f480813ce06c7a39d__0.jpg": {
+   "sha256": "684c85cbe878a63a4381222d5a5378639000cdbd366462c3ca04a18cf8d61805",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_34_jpg.rf.3c675d9866f95bc5b4a221a74d4f88e3__0.jpg": {
+   "sha256": "e01990ec3a310e678bffefec22e25e352b6201348929a5e304c867acb5c3cc64",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_34_jpg.rf.5de5294f050da8a3e286ac0db9e8a64d__0.jpg": {
+   "sha256": "4979111cda87b834e3801fd5e116f71f970372288a19c5da50f459a6ed539e24",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_350_jpg.rf.570b44b1ca23f5c5def0d6e19e26de88__0.jpg": {
+   "sha256": "36089d934d510e60f48620bbbac7f2600ac180a81288eeb050c63256903e9993",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__imgE_350_jpg.rf.9d6ca030e0b4c6792deaf727a5480f7a__0.jpg": {
+   "sha256": "04b6b9bc9d5462bc1cbcaf21245d63c4193212772cf715e2f3fec874363bce29",
+   "label": "legbye"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_35_jpg.rf.9ad580bb2b1def52e3de36f26f659683__1.jpg": {
+   "sha256": "b3c555f0140a713e3ddbd8bf91c5f8e9c0adbd552da3ca8c374bd87e3afceeca",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_35_jpg.rf.d79a2ee7fa912caced5cc30b850db34f__1.jpg": {
+   "sha256": "74740ebbd89d4e42470a210f1cdec14e027e51120626d45193e72c6d656af503",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_39_jpg.rf.bb064d1db38bd42ff6562a14bb7d1bbe__1.jpg": {
+   "sha256": "57ff65b500d0285fb24df867b16520379fed40c082272fc95fa9da9a95d3d2c7",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_39_jpg.rf.d34ad52edf17f805e22296e5ba6eeefc__1.jpg": {
+   "sha256": "1c721398f5a6b59d8f934c85d99d22feb7b0df64f1ee80a85a01bcfb4ea016f1",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_40_jpg.rf.a10f652bedce3b4c48800c691d88ee43__1.jpg": {
+   "sha256": "f4b0536daecad8d5c6cfbe12cad43a40a783d5718259f54e6556c04ef34e6a01",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_40_jpg.rf.f9151920071249a58c1da5d53f59c27e__1.jpg": {
+   "sha256": "5d578ac2c2bd2ade941cf2fced97b6738d1135947620aeeb77c7ae24677faa96",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_41_jpg.rf.0e0839c28fab7ddcbe8ebc52b4089b85__1.jpg": {
+   "sha256": "ae9cc2101d5fe275870c517e7a2a8d7c8bde5759acebd00a51806450491f0e10",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_41_jpg.rf.6fc52a513b24eb3b8c53bec74b945a92__1.jpg": {
+   "sha256": "218692bef86383b4da42294636782670ef9849bcdc1b24829dcd2f625ac7431d",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_42_jpg.rf.d6f741ffb70114f46164ed89a9c40ad6__1.jpg": {
+   "sha256": "6eca68da9b6e6347f912acb14b47eb9cb5e76882c09e404d8f620dcf9c2be423",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_42_jpg.rf.fc750bb0ad806ffde54b8ade24fc2b00__1.jpg": {
+   "sha256": "2c598c9a034551eb2bfe6d88fbd67567a080cf87de18aa2e8d35ab187319a11e",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_44_jpg.rf.8b193dfc24470782c67166ff208fc9cc__1.jpg": {
+   "sha256": "51e3f02c02d2f083b408dca785cdfc7d820b8725a2d72401fb41520690734bbb",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_44_jpg.rf.c4dcb50f431a5e06c60c1295978e47ba__1.jpg": {
+   "sha256": "23ccb3edadcd095066fef272a348319a0e7353bfc0a714b1dac348fd64b3c6ae",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_45_jpg.rf.2182b96d024bffee18496564e4ddc7e2__1.jpg": {
+   "sha256": "c265f31b9f75cfbf662f3a47317f58be0bedd27a5e847b32f9fd3837f4b9392e",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__imgE_45_jpg.rf.6736f182022aef8f9bd43e84f410b1dc__1.jpg": {
+   "sha256": "d0401215b39f7310f966aa3674cff5a52d8e336a51363b55b3aedd9e1075c400",
+   "label": "noball"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_65_jpg.rf.2370c68310fed46071a3801b24c2d3bf__1.jpg": {
+   "sha256": "e575ed5ccf5b3ba63b61b48d84b47c46828dc0aa311dea41f4bd9e348399e6fd",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_65_jpg.rf.4f53167981d9986c110d062648a9c1a7__1.jpg": {
+   "sha256": "37b992b0fad396975d9d31d2e6a3cf3421d2e09454837f83c6f64f4f7b3c4bce",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_67_jpg.rf.34bd685349a11eb76db484cb4fd8510b__1.jpg": {
+   "sha256": "6a2e16556212bf73c8ff7139b03430afe238719590d6b007a8b6e74329c47393",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_67_jpg.rf.39eb6949dd35059dd631433680bc4f7b__1.jpg": {
+   "sha256": "f9c1d97691498cc86682c96adb7d4bcc641140155dbf98a91193b754bae814ac",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_68_jpg.rf.82f520b608f73c9302ef63ae651e69e1__1.jpg": {
+   "sha256": "be522a5334e9c34c52e2e0c79eca150f91bd7fd8fb442a88208d6d4b567fbecd",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_68_jpg.rf.eeadef023e7aced98b3ae82dca5d8f20__1.jpg": {
+   "sha256": "69949b0d8f94370620c8c750a538b45e13ba884139266a53b9ba32dd0cd6ae0b",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_69_jpg.rf.b43eb4282d7545e9f7d006309ac7bda4__1.jpg": {
+   "sha256": "058445a8197181531e9cf634428fe8f5bdcf1ec70407dc7c45481ef4c65cf95e",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_69_jpg.rf.ece4bdaae18fb45367bf2e2d6aefeae2__1.jpg": {
+   "sha256": "276e5080372341bc4c0984833aeac90dfd49919427490c0450f70288a17c70a8",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_70_jpg.rf.a352dc862b8ef21c6560adf28687dd0c__1.jpg": {
+   "sha256": "5631955ac8d35b023a9ebd9af390ae94eaab4b2f07d40611c62ba42060ec040b",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_70_jpg.rf.c04d78e447f76a27df90015154676dc2__1.jpg": {
+   "sha256": "e2537e646b2426f6f4c5513a55d6c13bd2c47652b0369b7d5ae81ae0506dbdb0",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_71_jpg.rf.433bdbff8a5c4c7cae526cec3e36b1db__1.jpg": {
+   "sha256": "4cce72b3f705d50856d589cd0cd73c2357aa2ba3c3ffe37f88aac3c3d11a6a2a",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_71_jpg.rf.62591c2f8f7a45297050fdd0219385cb__1.jpg": {
+   "sha256": "c9011eb693dd8735a1bb6ade06949e98b85826b420a6457d548ebf31106732f8",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_74_jpg.rf.9f40f7413442c822d55e3d3b7b5ef680__1.jpg": {
+   "sha256": "e778b48ad5d72d4fb273d856eb11829fe417eb3fb091bde2d4e0245638215361",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_74_jpg.rf.a66ed78f828a1b267d05744b148ab5f3__1.jpg": {
+   "sha256": "e3c77b02e2e3cc4d26966da1404b151ef14b7eb13db94efc23a693f4b11573f7",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_75_jpg.rf.3a8934a99fc543f490da14891898f8ba__1.jpg": {
+   "sha256": "785db1efa4364344242bb354cd10a3ff0fd1bcf87a00d2a2ef14ee9c0e4bb327",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_75_jpg.rf.a9a456ca1e802fdfa3d694a9ec31bdb6__1.jpg": {
+   "sha256": "624f66a701bf1bfb27c8565516b2ec7134238871ff0fa5a9240f47a70e1616c0",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_80_jpg.rf.4f19f49a3f04a1d1941d942bd2f83500__1.jpg": {
+   "sha256": "6487f7527b7debde52e8b7ac443caea5769113cfe1901d0cd3932be698da4f11",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__imgE_80_jpg.rf.5a17f3dd2361247dbe8b248d53b32308__1.jpg": {
+   "sha256": "d0119740fa9a62ac38c85f48bbdf592ef78f122eb4b450cc8c51fa4b79939eb2",
+   "label": "out"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_94_jpg.rf.1a62f765681e28d684c163dc1bfb9c89__0.jpg": {
+   "sha256": "f0f60f18fd07fd80095131ccdbf154efa8ac88ce1592458cb936640281259777",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_94_jpg.rf.66933169eb46c8078b3314cfcc3b50a8__0.jpg": {
+   "sha256": "817dd34ea22bb37a39ce26338bd10aa6b644b6dc503700cfe8b312178256e6b7",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_95_jpg.rf.66c62c699ec8a5a7e3d0aa2e0b0fa5b3__0.jpg": {
+   "sha256": "3313e44fc2a7339660ee4d5c8856f787d5fceb5b67c6042c7a520e1a63c1fc03",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_95_jpg.rf.a274911ef35e568f763454e243430d49__0.jpg": {
+   "sha256": "b967038bb2f663390f2d3c5a011343737afb19f76ba3dae1aa12bc7b514020e1",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_97_jpg.rf.9edb2ca55c0e880f394a287ff40c1879__0.jpg": {
+   "sha256": "f9c7e06fff4ce970a74c15fb61ad6ed2e51989c042b8098b16037b8132c3e947",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__imgE_97_jpg.rf.fc80065d1df8af0eb2e6a47729c616aa__0.jpg": {
+   "sha256": "8374c9db09990fa07f57d54e66e71d52682a77af03a909c3dac2e9c664fd9d7f",
+   "label": "wide"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0004_jpg.rf.5f91283d2dc70a134bb188ff3ced2102__1.jpg": {
+   "sha256": "35de69ff06d0b51f94d845826ae7ab5c263fe1b410e78dff55f61daed36a7001",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0004_jpg.rf.b6396a9a6ee759ab7343ed4b0d51fa07__1.jpg": {
+   "sha256": "8640fa3593748f3d4cf2904b3a4a2a500bf988e3c34c93aa01e5fc3457455f26",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0005_jpg.rf.512033fb83c0d093ebae932e56d0b94b__1.jpg": {
+   "sha256": "c4293fb192c8504fab1a30fc41cd736c18456109ba6a25cabd2c25a24f85b3a7",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0005_jpg.rf.6a0b426d33d14159e23c627558a4b010__1.jpg": {
+   "sha256": "c813f1f2dc0da3472e228aad37bca594f7daf8bfa8d493e43b4c2706d04cb55f",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0006_jpg.rf.58ed4b550d6530d457247aa2051556c5__1.jpg": {
+   "sha256": "42c7bd6031e8f56ff95f1206ef42e0730b599fb8c1b64f8191c3e741d047fa18",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0006_jpg.rf.b049f0d8a476f2978fd92970212564de__1.jpg": {
+   "sha256": "8b9671d173cc5c23b2b0ee16e058509ff36c566bab8c3b8ba2ad79ff4e5cd738",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0007_jpg.rf.9d7b46ca7041ad9cf3e6ca64b33a329a__1.jpg": {
+   "sha256": "3fbd308b9a2a7010f6092016788952873a2d60dcac27997595227f56f139b3c5",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0007_jpg.rf.df6e0b3a81985ed84982c1fb92d703ba__1.jpg": {
+   "sha256": "8b3623f2e31ee6f0e5b5acd48cd0fcf01d9ca1c80cc4132267d3b76d1a07a478",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0008_jpg.rf.7cbc1b7a659c5879c923fdb3b2b92d2c__1.jpg": {
+   "sha256": "497c5c9824aaef839282df163c70e272e1dfb32e22bba0c76cbc51f857ea1344",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0008_jpg.rf.aaaea4645f371b0437b2896f6381c933__1.jpg": {
+   "sha256": "b4af5ec751cdd914f782372d198a4a3430464915022cf6ab69131bba07cfeaf2",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0009_jpg.rf.5368b44dd82762af9e133805f21958ef__1.jpg": {
+   "sha256": "c2e8e95e3aee93f9e063a470d24778f4a79946a5a3cbe71f2f049218e11e775b",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0009_jpg.rf.9c15dfdc951383b54f677c86192c4d05__1.jpg": {
+   "sha256": "e9bbb795c0173611a52639b12845448f4b82b61569d2d753584ad1721912d631",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0011_jpg.rf.eee7f80985a5b58d8de88161be4e3253__1.jpg": {
+   "sha256": "77af7cc6c076ee6ec1a7500374a09f7ece31b0387b98814cf261c910660bca36",
+   "label": "out"
+  },
+  "train/out/rf_project3020_cricket_umpire__umpire7_mp4-0011_jpg.rf.f6b3363ca1bfbfc6f4186c4f25ccc8d1__1.jpg": {
+   "sha256": "a73f43d1ccaf2fdf472294d0220cbffb24ae83be7691de5990cfecc53d3e47fe",
+   "label": "out"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0020_jpg.rf.16fe719b5499b9e874b441d5fdefde87__0.jpg": {
+   "sha256": "790855805a2bfe84f0f8284c95b25212acb4dfb32d16186375d7b918a5b8a357",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0020_jpg.rf.c946b6a430c3f6e76cf6b2ec2c654d6b__0.jpg": {
+   "sha256": "c01380c06bdda151f0f4275fae4c45fafefeeafada6b42344df04983c9382bde",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0021_jpg.rf.792aaa7d74866fb6b2817e78c499cf8f__0.jpg": {
+   "sha256": "4adf8df911adcdf97436323853110446cf21560c7cfe941c94d1fca2b2a6563e",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0021_jpg.rf.d5fd1ed0d5ef8b6703edf7f338625a6c__0.jpg": {
+   "sha256": "2341264882f1e05bcfffc3f4ca87e98451f46a1cf5ce5d6d58020e73f98138c0",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0023_jpg.rf.37dbd42369300f1cd17c1e0b82caa83f__0.jpg": {
+   "sha256": "cd2ea516229e129eeec97ee9e5119ae2cc10c31d6c13bb4af0ae51104a1145cf",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0023_jpg.rf.ee05549edbb17058d2ce0b884744c5ba__0.jpg": {
+   "sha256": "468cb1394020ebafe56c4c5cbecdfeb01b9ef0cbc54c20e08b335703224020d9",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0024_jpg.rf.8a1a8d96159cb15f008966688bbae2f0__0.jpg": {
+   "sha256": "2938f0316ed4e86d544538b07a44a77018f0a0692142900ff96f1947ebb7be96",
+   "label": "wide"
+  },
+  "train/wide/rf_project3020_cricket_umpire__umpire7_mp4-0024_jpg.rf.cb6e07768ec89b1581e936167124c852__0.jpg": {
+   "sha256": "8e9f57716e9d6d99b5a3881993627b05b2c00d6adfc7e633f316df36b082f0a9",
+   "label": "wide"
+  },
+  "train/noball/rf_project3020_cricket_umpire__umpire7_mp4-0036_jpg.rf.3773e7c811bde5090fc9bb2149ba7b74__1.jpg": {
+   "sha256": "e0f985729ad67925ad2f27771d5639b0ab7ef3a36ba46536e8fd23ebe930cc45",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__umpire7_mp4-0036_jpg.rf.5ce0e2946dcb6ab87b3f3e092e7dff5f__1.jpg": {
+   "sha256": "60fcbac0aba985796469fab2f55dafba273c15e5e07162075cf73549a342e144",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__umpire7_mp4-0037_jpg.rf.1d1487b7ea66cabca189d7d2e467c8af__1.jpg": {
+   "sha256": "0f70be49a670e63c54d855e89f848a9e03aa63e4c1a398893c04122e44ac26f1",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__umpire7_mp4-0037_jpg.rf.d7e8150ce8cd6f15dca7c8b08bf7f6a7__1.jpg": {
+   "sha256": "e6ba709ee20f29ee7cd376b9dba57d1c71a4fbe9185fe953e0cde0c7d0a237c5",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__umpire7_mp4-0038_jpg.rf.10b477b1b59f13508a01005356648431__1.jpg": {
+   "sha256": "07a9f2099bc021669e19fac47788ee3830546a6da1e00b4f5d09404dff0a5469",
+   "label": "noball"
+  },
+  "train/noball/rf_project3020_cricket_umpire__umpire7_mp4-0038_jpg.rf.a052da5b3f7a069ee86958c5d3246119__1.jpg": {
+   "sha256": "8b643537a16047b507dce2f690cf02f1b4c374b3633b424aae67bda9771459c9",
+   "label": "noball"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0099_jpg.rf.0343313707ecb10caf02f41e56724ebf__0.jpg": {
+   "sha256": "c1fc87c1a814c408e4512eccff12ffcdb9d9ee44a7a1a5f5fcb5ab651c36d809",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0099_jpg.rf.3fb0913253b3401782da41d710832100__0.jpg": {
+   "sha256": "26cdae465a3a5f8802f1b6ef34e3afa4107814537509988b1c81af16e99b756a",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0102_jpg.rf.6053c894f8859c70c6c5069b24592d76__0.jpg": {
+   "sha256": "f1758921a10aabf026ee1ed7c1af7c02c90dcc3573a0b2fd77b52801f436c2c7",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0102_jpg.rf.7fed08ad1cbb621ece5d47e9dada5927__0.jpg": {
+   "sha256": "ee821aef70634bb0ac001c16ff1bc87b532a5e6aea55890a97865e3aa2863cdc",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0103_jpg.rf.ef8f57523bbf5df65f220bcf2865c12a__0.jpg": {
+   "sha256": "6bd2b845d3a01d1f2fa80f3c5b6a76452d145af0e219933ac2ad74eb0968f7db",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0103_jpg.rf.f329869d0b3ac21c6073603e42b3f8e2__0.jpg": {
+   "sha256": "3a8eaa225e5fd738a55aa9a3e1359337173a5957b657a3f7cee35cffc4d1b3a7",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0106_jpg.rf.06f92d23fcebbf1944f54254f4b0d349__0.jpg": {
+   "sha256": "5d413269067b99f10db975297f19e680ea8c76838dd14a854e3434c1870087f2",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0106_jpg.rf.f74e1acc43f9fa90512fe78f25586676__0.jpg": {
+   "sha256": "5300f3bb9bc1532fe27b8a8f2ad529c556c46217c2b01b6a2bf5e02f8b9ecc1b",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0107_jpg.rf.259c5bbb50bde35d947fc2b63c6045ee__0.jpg": {
+   "sha256": "7f0e9804303a2443d155034c7faea114139002051ad2229316d3601e7805104b",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0107_jpg.rf.fc79d90c35ce175c202d986565c7fa3e__0.jpg": {
+   "sha256": "d31f17e244f06b4d97da3b21d284eab31a6361a4e98855e6d891815a3d0d7ead",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0108_jpg.rf.34f6f82252990a5867ab52e77b0a5cc8__0.jpg": {
+   "sha256": "e89c64fd8ab32e6dc871b35d1b51cce58a0573b1f69fa8cc60891f9855d3ebef",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0108_jpg.rf.6989543302066ffb3489b2f69fa3ca7d__0.jpg": {
+   "sha256": "b762701c85214f11b1043d182bf0660417147adbf1cbe5ddca842dec8e44c332",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0109_jpg.rf.0645f7784dbe38fa75585da263befd4d__0.jpg": {
+   "sha256": "e4ce4c6eea4be1286654aeefd8b6eb13a255c9ff2c4bafe958d7284ff8d8102b",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0109_jpg.rf.eeb1aa072a6ec5a7f52d6a31dd282c95__0.jpg": {
+   "sha256": "d1fa10a07d389a168215c63cac4e6d714f216c10cae9e9692d5e9e1d363b5a5f",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0110_jpg.rf.059f31a2d98f5374fea1744e23a937db__0.jpg": {
+   "sha256": "d8be5776554185d3a5801d2b8185b1b77fe0559f93930c2200abd91b0ec04639",
+   "label": "legbye"
+  },
+  "train/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0110_jpg.rf.86816b116401af6c3dba2a6cd122ec5f__0.jpg": {
+   "sha256": "32e4beb268cf8bb0e8e163d6e4e48f6cc6a1c4f8cbdfc50dae875be6e66c35e3",
+   "label": "legbye"
+  },
+  "train/six/rf_project3020_cricket_umpire__umpire7_mp4-0188_jpg.rf.ec31db459641ee92706675b38275d642__0.jpg": {
+   "sha256": "1bebb044bf04cc5e17dea13e47a45aace8f6cc7e8f5337935351cb491dff708c",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__umpire7_mp4-0188_jpg.rf.f857e0d5f0c6454001cd215789625312__0.jpg": {
+   "sha256": "6ebcb48332efe7d47c9806c1069a602e4b70e3ab5f7d1d894af8d8314a63c516",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__umpire7_mp4-0191_jpg.rf.246ce0d63500ce590920001740bac1a1__0.jpg": {
+   "sha256": "0bd97d4f2cd333d395026138f3345507e6ce67f49fd99a380de51d403c96cf46",
+   "label": "six"
+  },
+  "train/six/rf_project3020_cricket_umpire__umpire7_mp4-0191_jpg.rf.f6ec51260f72a0cb91ef15f63b75709e__0.jpg": {
+   "sha256": "b7571910f170b322c69f0e342139c747a95fd30be0c1ad738708318087bde87c",
+   "label": "six"
+  },
+  "val/wide/rf_project3020_cricket_umpire__imgE_105_jpg.rf.f91cd1066bce13bebb46587524228676__0.jpg": {
+   "sha256": "9bd1570a1a07eadb1b60dfcb1f5175c291cca446a6c797391ba7ff5130e0f4b5",
+   "label": "wide"
+  },
+  "val/four/rf_project3020_cricket_umpire__imgE_126_jpg.rf.276ef60c1689a1b4ea69c8d3e20e33f7__0.jpg": {
+   "sha256": "9a66b58c0da4a85bf566b3537b88017db9370fbadbdea3198e649766d291da89",
+   "label": "four"
+  },
+  "val/four/rf_project3020_cricket_umpire__imgE_131_jpg.rf.31d9809e887433cfc36f052b9a7ae548__0.jpg": {
+   "sha256": "edcd3b11873c00741c8cf043be9818b9d06bfd73874ccb2930713fdf0ccb5d22",
+   "label": "four"
+  },
+  "val/four/rf_project3020_cricket_umpire__imgE_132_jpg.rf.50e0ed7fcb9c057d8878afd1ec2c563c__0.jpg": {
+   "sha256": "1efdd6b2a80d66a31da883903138a46148108e031c63d79cfd9a728fed1babe4",
+   "label": "four"
+  },
+  "val/four/rf_project3020_cricket_umpire__imgE_135_jpg.rf.9d137833e69c947a731283519b1948b4__0.jpg": {
+   "sha256": "2dfc61fa5ac07ea06e823d0143cf58e499e9f2a8c5160d3f4a85c6158bd92d5b",
+   "label": "four"
+  },
+  "val/none/rf_project3020_cricket_umpire__imgE_139_jpg.rf.852ea99ecf02e9ab2a9b8ac419264026__0.jpg": {
+   "sha256": "11d7fd53c352cfdab77bce4f40a0ef9a22b0e59aaf5ec7d5491797fb658cf665",
+   "label": "none"
+  },
+  "val/none/rf_project3020_cricket_umpire__imgE_144_jpg.rf.e80f6e4d80cb9871f292d9d13caf5c57__0.jpg": {
+   "sha256": "deaf2dc606cae7787b085fc3b0d495b0447f46c6025ff53d4e6df63e6dab7c96",
+   "label": "none"
+  },
+  "val/six/rf_project3020_cricket_umpire__imgE_157_jpg.rf.e13b116ebb3decf45de416049837684e__0.jpg": {
+   "sha256": "4042926acf1d8c43f2f40701ad496848102d2aa2413b277d5a31d7ca5b0bd758",
+   "label": "six"
+  },
+  "val/six/rf_project3020_cricket_umpire__imgE_163_jpg.rf.93b22cf48dc38602c015f94f445b5856__0.jpg": {
+   "sha256": "fd0b59b0ee3ae02137e5f94711db3fa4ca7b652c6fa049f83041d3116731037b",
+   "label": "six"
+  },
+  "val/none/rf_project3020_cricket_umpire__imgE_172_jpg.rf.fa15609d5be9eeb6871a2801ec1ba80f__0.jpg": {
+   "sha256": "5eb78c5d1ae05f084e6dd45c8c8afcf64a51ff397c02e18bcd518cd0b1974ba8",
+   "label": "none"
+  },
+  "val/none/rf_project3020_cricket_umpire__imgE_175_jpg.rf.2f360ada23d76e82955ee323f48b1903__0.jpg": {
+   "sha256": "5a1ea616156b720e5ef29a8b214b382183b102aa744030ee28c6795da7d24590",
+   "label": "none"
+  },
+  "val/none/rf_project3020_cricket_umpire__imgE_284_jpg.rf.88ef2947163a46ab6f99f28ab07d7683__0.jpg": {
+   "sha256": "43baf2b732526c7b2d6fba974c8e96a8971e56ab96a56ecc948eecf74172629b",
+   "label": "none"
+  },
+  "val/none/rf_project3020_cricket_umpire__imgE_293_jpg.rf.40686120bd9fa60f7298ba686b34fcc0__0.jpg": {
+   "sha256": "207f687ad0869cc306977fc0dba84bfb34bb3fb50d7e5637210bea5d3dbe3fd3",
+   "label": "none"
+  },
+  "val/legbye/rf_project3020_cricket_umpire__imgE_337_jpg.rf.f88b02bd29b0815b62d9e5a3f255135c__0.jpg": {
+   "sha256": "a8878df8f604c19b6247b7e8d9b5535fa18fb12b160220737bfdd5aabe87a9c2",
+   "label": "legbye"
+  },
+  "val/legbye/rf_project3020_cricket_umpire__imgE_341_jpg.rf.0e492a420af3a6fc2a17f72fece9602c__0.jpg": {
+   "sha256": "45f11f485da7587e0009f73e6fec551585b91e5bd544e4a6535821cf8772ccbf",
+   "label": "legbye"
+  },
+  "val/legbye/rf_project3020_cricket_umpire__imgE_347_jpg.rf.f9282575e816987639f9c139d9fe95df__0.jpg": {
+   "sha256": "fe304af55019d3eafe6ace7edaa2fe0533b32c5dd5caa15b0c1880ec6c38d00a",
+   "label": "legbye"
+  },
+  "val/noball/rf_project3020_cricket_umpire__imgE_36_jpg.rf.faa6ba63fea67473dd2e9a9cd7f0466f__1.jpg": {
+   "sha256": "d47aa80f8d2425c4f054f1b17cb73b6a8f3bc9d6cf338a5bad67bf707217e89d",
+   "label": "noball"
+  },
+  "val/noball/rf_project3020_cricket_umpire__imgE_37_jpg.rf.eb019342765b2d391315532a3569611c__1.jpg": {
+   "sha256": "da79033e7f6120196b09e806458ac52c9cf846c6bb0c9825199f2ce95c68c65a",
+   "label": "noball"
+  },
+  "val/noball/rf_project3020_cricket_umpire__imgE_38_jpg.rf.866ffaef78a9b65eb46a5554213ecacc__1.jpg": {
+   "sha256": "2fd1baf43d2eb349badc6cf3b962ddbf9483e38687272867c3835b0cbc3b0036",
+   "label": "noball"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_64_jpg.rf.c52a7d55fe0fd9dd0476e6d42bc34e09__1.jpg": {
+   "sha256": "a910ea5ce3a5b806d08c443227360d04c4bab6f00ce98d6a2d696960ef8fd12f",
+   "label": "out"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_72_jpg.rf.21d8aca6892141cb34a98b0dd1cc3d3e__1.jpg": {
+   "sha256": "28948ae909143b844279672fd56647d38309733623f54a911e921c13aeb7a904",
+   "label": "out"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_73_jpg.rf.ac698709e1b3ae9e5bb125fe525e121e__1.jpg": {
+   "sha256": "938ed4204469e25b4b7a184c09eb4e5edbe1fe9956bdc663ea42ca159f18c2ec",
+   "label": "out"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_76_jpg.rf.f9239cae9d61a45d4f08a83f358786e5__1.jpg": {
+   "sha256": "fd42286c5279210e7110fa33e017c2fb27bb46b17136b51d4b5e1b54a2144d30",
+   "label": "out"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_77_jpg.rf.f6b9c6914f875e35ac676853c8b32586__1.jpg": {
+   "sha256": "7e7504cfbf69729db77158859b8c42e685e93aed62382d5d0757eb9fbd84ad8e",
+   "label": "out"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_78_jpg.rf.fc780c2a6c92d014a49f6472e5e1bf30__1.jpg": {
+   "sha256": "b7d7260a54f32e5273784d270239bbc4de69089425c831e8afa39cfa938356ec",
+   "label": "out"
+  },
+  "val/out/rf_project3020_cricket_umpire__imgE_79_jpg.rf.529b1328c540df63d8c00a0d2fdd772b__1.jpg": {
+   "sha256": "084d6ba58a5316c8d87f3590bd28df1ec98b2007823a9f321263e2519732f5e9",
+   "label": "out"
+  },
+  "val/wide/rf_project3020_cricket_umpire__imgE_96_jpg.rf.28662ab75a74cc57d1549fd365847bfe__0.jpg": {
+   "sha256": "34aeed3225769e21f267fd057e8ce975f596e5703ea5c61a7e9742c74784fa56",
+   "label": "wide"
+  },
+  "val/wide/rf_project3020_cricket_umpire__imgE_98_jpg.rf.53e1105bed4fdd25e4771362943bb83d__0.jpg": {
+   "sha256": "b624a592f1209c1285c42a2dfcfb9ba76a38f416ca4fcad04e68f3abed739335",
+   "label": "wide"
+  },
+  "val/wide/rf_project3020_cricket_umpire__umpire7_mp4-0019_jpg.rf.2fb8ab17220164dba3c73a13993ad983__0.jpg": {
+   "sha256": "7f2a18a12c1d7f70cf1dd313b96abcb1736f298399693c14be0be3d0a9a1c77c",
+   "label": "wide"
+  },
+  "val/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0100_jpg.rf.201951e20c55a39f400a695bac505f6e__0.jpg": {
+   "sha256": "47e63eff975288f2b36568661b0956d762760e080ceed4e0a7d5c3830bea8683",
+   "label": "legbye"
+  },
+  "val/legbye/rf_project3020_cricket_umpire__umpire7_mp4-0104_jpg.rf.3365a5637061fdc25c29f5a622128faa__0.jpg": {
+   "sha256": "6e99216761f6d1cdc33c660aca29951c4eb5692c769035cbf05d87f213f56f06",
+   "label": "legbye"
+  },
+  "test/none/rf_umpire_wide_2k5__frame_0457_jpg.rf.312c0a88a54081f7b4fda565a36b2620__0.jpg": {
+   "sha256": "ebdc37c100c6f39be06eab235bf03e82bdda0749a97a5f0cb543d770367ed3ca",
+   "label": "none"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0460_jpg.rf.2908822e0cef1ad4da371ac68bf9ceb6__0.jpg": {
+   "sha256": "7d70c21adbf810b7291fae28e741be44520129ada360c9bb40583ab50c20113d",
+   "label": "out"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0467_jpg.rf.f439ec10950c4828bcb01ebca7fcae43__0.jpg": {
+   "sha256": "a6a82fc07e8619e9f057ccea5e9882e6711ac164eae173920d0aa997edf1998c",
+   "label": "six"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0478_jpg.rf.2846b0d3479ce946a4f6548254da6f27__0.jpg": {
+   "sha256": "aeb9d1a2897e7d4f10ae0d5c1dbecee2c750eacf897e9766e289328497d0883c",
+   "label": "six"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0490_jpg.rf.94e0f2e8d34923dfbf21d2dc8a2442b1__0.jpg": {
+   "sha256": "60037feb11d07e0e8a93d2946e293717095f0a77746a907c3e4c36a81ab07c48",
+   "label": "six"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0502_jpg.rf.78d44410e1c4d120299a350854dc9787__0.jpg": {
+   "sha256": "801968dfc6a2b4d5eeda65900858aca8387e7afba1feda0d3c1be232553dcdef",
+   "label": "six"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0504_jpg.rf.07d2c4f7a4bf70ca46926a98dfd7dcab__0.jpg": {
+   "sha256": "c300eadc7ff976812e203e606aa739cebc2220389f6384b315886f2f4fa55e3a",
+   "label": "six"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0507_jpg.rf.1e600959471703911518b2c1d579cc3f__0.jpg": {
+   "sha256": "167ced29d4902f53e79bf0b27542b95f56487b7483f1cbd24c0701f4bc0b2163",
+   "label": "four"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0517_jpg.rf.9055f19f4846436f9d66864cf820ba21__0.jpg": {
+   "sha256": "ccf5561c7b3da56aaa99580344fafd56957b4baab2ea0a01453129e36be62971",
+   "label": "six"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0528_jpg.rf.f6c54bbf9282971f4b9ea8f352fed7a1__0.jpg": {
+   "sha256": "9e194ec06c321c01f7bd0c4fed0fde1c3e0fd6040d34945ebd96b252d8b12b35",
+   "label": "six"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0529_jpg.rf.5a15d4d1fda41805b62b76a0bdf95ab7__0.jpg": {
+   "sha256": "5275deb75a38782d85d06ec6ac475a68ce45c3b24be803818a82943177119b2d",
+   "label": "out"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0529_jpg.rf.78d649d583d80f8a9e316a85049c5018__0.jpg": {
+   "sha256": "f241e0aa2f8a7aeaa91632d575ce491e52e658a8a00193aac19df154921b4e50",
+   "label": "four"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0531_jpg.rf.95dd2d1b32c4fcf67f289d45b5d843c9__0.jpg": {
+   "sha256": "58401f33fef6de8b2f6ca4762253f045cb2171fe14dd62f192a0232b02127f8e",
+   "label": "six"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0533_jpg.rf.dd354fc0e8817ff1f9038bc2158ced4d__0.jpg": {
+   "sha256": "a4e153070f3fec3e68e1b524f7ade388e3b167e6a2ffda57de012cf3e9976887",
+   "label": "six"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0534_jpg.rf.d2d6015e6414a79fab67fc32e23059fd__0.jpg": {
+   "sha256": "caa33e8f3d2f2f270622c2fff317d42d246507624d3722d3259529047ef73449",
+   "label": "four"
+  },
+  "test/six/rf_umpire_wide_2k5__frame_0535_jpg.rf.f773d9f31a07f3d2b1587b9ea89bbbdf__0.jpg": {
+   "sha256": "279767f601a54f589167a329d7a5d81df32d75b91ec6b0d96765ef99ee2d6fc1",
+   "label": "six"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0536_jpg.rf.1002c9306239ad2dcced35802dc08c82__0.jpg": {
+   "sha256": "38a61bfb1412d47a10beea3abfd053a246c46edb814d90c1f7f10b6d6f18df2b",
+   "label": "out"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0552_jpg.rf.a2ed561b18d253358da9f409c6cd38f6__0.jpg": {
+   "sha256": "6f640e8dedb4896efd24cd90d9e496e3741827d854a81098d2afdec4ebcc703c",
+   "label": "out"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0557_jpg.rf.b23c165da4da0ede8ff985fa2eeab32d__0.jpg": {
+   "sha256": "ab1cafcb67c4d8f1c11448001f4ccddc7f99b562e2d919f59d24c025a1605e18",
+   "label": "out"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0559_jpg.rf.2102503da42c850e85fce7ba72316e14__0.jpg": {
+   "sha256": "a7529c8454739fc247fcaac4d1c39d565cb551ab738d564a5b2793a4189df03b",
+   "label": "out"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0563_jpg.rf.21ae354577cdedf4f9c1a6e5d22d9689__0.jpg": {
+   "sha256": "b25559fd382b0961be0fde70e3c8b86c12ccb6844d05d6a30defe9d88c8263f9",
+   "label": "out"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0568_jpg.rf.6d8e44c9a7582f377bdb148859e7a8d3__0.jpg": {
+   "sha256": "2a492c00d3c97c8bd8b617c2b879087a681d6bfc278003a3e81764fb6ce604e7",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0573_jpg.rf.07c27c5ce051cf4d42e137c8d118ddcb__0.jpg": {
+   "sha256": "d2927822f6f7d34e88539156e1e96f73abd7b4574d1b77bd280bd7a4397882ab",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0577_jpg.rf.f0ad171afcef1a33dd05291ebcaa9b01__0.jpg": {
+   "sha256": "5f0cab2cff72fa10301098c790750f3727f13c5085b03b5196d8c151b5f6e135",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0593_jpg.rf.e4bfa4eb90747c46955dfea246746c0c__0.jpg": {
+   "sha256": "c60385b917c01bd93fd537af76e672eaee2b44aac5f96db79e07a4e06735793b",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0603_jpg.rf.48054d61e87972877ead04c5efdff7f0__0.jpg": {
+   "sha256": "b1a4791f54240d5f5c06c7a748ab415ac1369b7c58a02101bfac882ed4ce2932",
+   "label": "four"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0605_jpg.rf.060f20dbb28c79c8a04ff8475f20834d__0.jpg": {
+   "sha256": "78cd1600b55afc3f0ce72b489ed36244a8fa334f8e22145bbd28f783ee4cc382",
+   "label": "out"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0612_jpg.rf.86b113adca2f4e530b3a7514f5633ddb__0.jpg": {
+   "sha256": "fc61744db5970cfd91ca648b7e6ebdf188b707bf6bdbb358506fe51a34e045df",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0616_jpg.rf.4b2634617746960a8c40c47b185ed457__0.jpg": {
+   "sha256": "6692c8ddac6125ef8b3eba72820652f6c0868353468a2d62bee36895e5177a1f",
+   "label": "four"
+  },
+  "test/out/rf_umpire_wide_2k5__frame_0616_jpg.rf.aed38c71599fe9e99987a3334c6b5980__0.jpg": {
+   "sha256": "92c38ac604589ea065bcdcb5e2422050e0bde036fca2ef4957019e71330884a1",
+   "label": "out"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0625_jpg.rf.cf7ce02584f5175c368d9b850e7b71fc__0.jpg": {
+   "sha256": "05f84b458773fbe2cd840d23d04f619191a088820f54543c78d502b9d6635501",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0636_jpg.rf.a7857ac8527386d478a85cdc7affbba4__0.jpg": {
+   "sha256": "523878773701ce90b58ea499aa3d97b3f3d55f82dd993bc0128a906bfa0fcae3",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0646_jpg.rf.50aa3c3a18178091447e5ed42dd220eb__0.jpg": {
+   "sha256": "a259d4af4110a5ac7e208af2ea43bb895ed28ac59c8fe0a3dca8d8d2f255c287",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0657_jpg.rf.fa23789fcfe58341b1348913aaaeac01__0.jpg": {
+   "sha256": "77dede12328582aabc0b9a9b35faddc241d53447a167498bd0c1a270df897cde",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0660_jpg.rf.da2351aaef1d75f9d031d1469adb2af1__0.jpg": {
+   "sha256": "7a5f09d7352ec0522302098b2c115b6472d6ccd8a30df317dd6a4f3a726e24de",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0663_jpg.rf.92cbf249115003c618460c7c3b9f55ab__0.jpg": {
+   "sha256": "23e61f304d8ccb840252ac0f765362655ebeee6925a59cfcc1d48afc22cb1606",
+   "label": "four"
+  },
+  "test/four/rf_umpire_wide_2k5__frame_0681_jpg.rf.dfee6ce4ed88e177638debfe9da62178__0.jpg": {
+   "sha256": "0bfc8ea959e55790e3c67aea4f7d84a8f505d84d0ba532b1087929ebcf470bb8",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0451_jpg.rf.4bbfc43d47110333c31d76d0fc90a203__0.jpg": {
+   "sha256": "003d63666df7bf4f9cacebf0c7c71c2bb3cde67a91be2c788ccbeaa712adc082",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0452_jpg.rf.05c66068702f81cfa6d1041b8db1a315__0.jpg": {
+   "sha256": "8387905ea04222c15e93e3cb8d759555247a80e6974148ed4c4dc6444d83e8eb",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0453_jpg.rf.8815bbd6256ad64efd2e55a8b41180cd__0.jpg": {
+   "sha256": "5c6d4e0b4825c563939c60eef2031ec129f3240e3a8974069202f7c5d9f6d0f0",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0455_jpg.rf.425fa699f4b262febfe1a8ca7250301e__0.jpg": {
+   "sha256": "b8091de777670ce9e2cc7b2c05c82379f3df6dfd637f75429d04289ab3618288",
+   "label": "out"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0456_jpg.rf.c6abfd4cc6716c087ce08f0d805610c4__0.jpg": {
+   "sha256": "81380e2e2da1e13cad8942c37d1656af17561758b05673c74e33d34d8b825068",
+   "label": "none"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0458_jpg.rf.4c228ba78c8e5bab223f2541ebba5a0f__0.jpg": {
+   "sha256": "545f0da81fb5b4f06b19aefcd1b71c16628247a95cb9ddb75ff6bc0f4cfee874",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0459_jpg.rf.002911d54ab0433635ddc900a65f08de__0.jpg": {
+   "sha256": "d0221fe1fedfa51d924baecb7ca9d10f0ea4131ec97661a532b697d627168531",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0460_jpg.rf.fd95153172650622f19900b82b3d0869__0.jpg": {
+   "sha256": "6a7f49cb51703dcade6f37a777d816c95036c456a912e54ad4393b768b775178",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0461_jpg.rf.3d1018f3980f05e63b56b10cc3a16fc4__0.jpg": {
+   "sha256": "95669b65e1e4a1a2b4dc9f909a15e52721d8c01d98b0519d6d5e264dd65ab7b6",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0462_jpg.rf.0ac93494e0fadbcbcfae0e23876c6f09__0.jpg": {
+   "sha256": "93a42aff6ab94e7abad8070b7da12881716249b51720564bff7c926da1cddcd2",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0462_jpg.rf.4459bf32ec6fc26d3ae7cf62e628a607__0.jpg": {
+   "sha256": "5c01ab6936f6284f2aae84ad6939853df3628c501d34a67109ff826d6ab7f5ad",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0463_jpg.rf.83124c68862f5b6807041b41631dc251__0.jpg": {
+   "sha256": "fe64f6da7e09f891b7181bc86fe8fe8b1e157c01ac7a0f21bf92d1a0c262e0a1",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0464_jpg.rf.bac8b0b133c33c467ecd947561fafaba__0.jpg": {
+   "sha256": "069f6bde95c39a021756a00c4c975be7b851b0f85ec0b6b52be1faea8db65a8e",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0465_jpg.rf.158ef3c225108c3877a24b3d5d973086__0.jpg": {
+   "sha256": "eefd31eac319d323a789a009cc83bed4ae09b9daed16c3ebc8e6480ebc5321c7",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0465_jpg.rf.3fdedb51ad84ca641c51c07ed4508e27__0.jpg": {
+   "sha256": "c97549898a5997c7f197b1b4e588973a8f9303c17a2e7b653779e90ce8e9113d",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0466_jpg.rf.b30a7d188dc928206131a5445d859f62__0.jpg": {
+   "sha256": "31abb8c93b0d1740f19e33f0923e7a801028f6f340fa6b50607d9686bf59dd72",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0468_jpg.rf.416b2a15b8bb8917492999f383e82ff8__0.jpg": {
+   "sha256": "bf8684c49317074f13ad3693d87471e4ca66f0fdd566c57525a8fc21e99e6d17",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0469_jpg.rf.f51e74fab63b2bbe4a7f6c4fd8a88659__0.jpg": {
+   "sha256": "85cb3f77610e8e256aa0a478026160833df702c7cf0cef1977241478f84d07d9",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0470_jpg.rf.d5191de959b372412c84d8fd75b26634__0.jpg": {
+   "sha256": "7ed00a9dd703c5996a7661c108d9ec51e5ad9d56e867354bad4a8a077ebaa495",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0471_jpg.rf.68e6a1099826bda90c373f376541fce5__0.jpg": {
+   "sha256": "476cfe687caa3b60637cbd2778c90dec57d4aab0e900a6147d7d4bdb53b8d158",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0472_jpg.rf.c23a556208c8d38bb9172a3dfaaf4fb7__0.jpg": {
+   "sha256": "c8c399cc9db16689b078ddfc1dd26d03e03d332cecdf5498133b508583115f52",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0473_jpg.rf.34f757b30999862e51d5559f8422f3e3__0.jpg": {
+   "sha256": "0b32dc4d806571d2568f8eae26b0a7c3da8b321e56413a785661f56758e7e7eb",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0474_jpg.rf.0450eeaaa2895ad61b0131863f69c41d__0.jpg": {
+   "sha256": "9a81e630976517fa72bdf56da90cb3086d96248656647714d9cce03b18365b66",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0475_jpg.rf.83566717b81ad50ddff31d3e3c117545__0.jpg": {
+   "sha256": "0eb226b0c6d73d4d9312403d10ed04382386ece3acf5e46e24017759b8fe5494",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0476_jpg.rf.0c20bd4ca23244ea5a75d909df6eccec__0.jpg": {
+   "sha256": "ca9d23f85b41f0b96c3b236a96f5611e75ff0afd4496fa96ff8c186f8dd141d1",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0477_jpg.rf.68ec36e16ce701fae143006a4ef90e26__0.jpg": {
+   "sha256": "28afcfd66ae20b5294c16eab287cef0f7de471a2de09894fd6e78217b1b70df3",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0479_jpg.rf.e97152755998a9833fcd43ce0b7e50a2__0.jpg": {
+   "sha256": "16478dc7794f877eae45aae7ede6422a255501f45110388119cf4ebd87add350",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0482_jpg.rf.89789d9436e9e13580bc20d3f1ffd535__0.jpg": {
+   "sha256": "0fd3b3bc1ac4e998f20088d23b95e85818bc8813216a3ca97d4ef47662902698",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0485_jpg.rf.9dc62203bb3e5435bbb27e5d2a484e51__0.jpg": {
+   "sha256": "7f95b514e42752cff5196dc4135982825f6db68499dfebe391728942e601a128",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0486_jpg.rf.084100f3b93f60dd99b2d8d2bac0ca12__0.jpg": {
+   "sha256": "5301b82b7adab257cbdba635b7a1c072fea67e8eec3c8fc68e6c30f6489e0f39",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0487_jpg.rf.025141d5a2da45f66893a476b9e5397a__0.jpg": {
+   "sha256": "8ed74e40330444d20a4e5cb2199a0d10cc63978ecd4d3926d59e61f478d61349",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0488_jpg.rf.278528ae69dbaaad64f5b47cd7b51e8e__0.jpg": {
+   "sha256": "03d07240106abc302c4f9bd22cf48510e2aaa0d3f82d307c5ab98b52deb621a2",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0489_jpg.rf.eb777923b204003711c3ef181dc588be__0.jpg": {
+   "sha256": "610b80d32a408a101ef6457c225b101805a7d2ea9689d6d2a887d29750d0d607",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0491_jpg.rf.9c58047e5170760837cc847a714a6cce__0.jpg": {
+   "sha256": "bd3c047c05224a7bbeb543966d241aaf2abf9a6909fcca68d9144839a0337b05",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0492_jpg.rf.cc50da07a2c1b9cf07729459740bd69a__0.jpg": {
+   "sha256": "d58518f029e04e30ea2f2c240a992b8c8a0ff1070b3bb8ec666acf34c9dd98c5",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0494_jpg.rf.ace1eca3a4d1a9b950d1a37a3bc4fc62__0.jpg": {
+   "sha256": "4ccfd7a71f12a28d6211d3e5628a226523f258befcfa0657de9e0dc43402e31e",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0495_jpg.rf.2ec1d1d1f07915403b87fb19e7df0350__0.jpg": {
+   "sha256": "75861800c8cf5498d73185a94f78ab3ab417e4c0c3137efe56f86349e407a68d",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0496_jpg.rf.3ff719e978f6453f6c91db1ebd55b319__0.jpg": {
+   "sha256": "6c645c3c912a612ab12a5e23aef3c421975f841fdd133fed3a04bfdd7f4ff284",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0496_jpg.rf.ee2c76bc52a5b0e241d562ffdfa22e0f__0.jpg": {
+   "sha256": "19188926ec80861b77b4babf8da529090c903f7c1d9de8e3628a61191b42668b",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0497_jpg.rf.dd92ce7e876c77c2522a8b795b71442c__0.jpg": {
+   "sha256": "8d15bebda3bfcf9f776e5d146a5ed389c531d5370802248b830e5d62bc5eb38d",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0498_jpg.rf.954c417dcb095107450572afc2bb73b9__0.jpg": {
+   "sha256": "cf845977528ca7ecb5ce47b96b8b376d4cd1d3673e9804a90909760136a21774",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0499_jpg.rf.b105d543b834f6c2dd0b5aed21aa2862__0.jpg": {
+   "sha256": "cdab3c6c22170082761ec77dd99512a7a4c556fbbead54cd47aa3154dc1be8e9",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0500_jpg.rf.17dfd1899a03547104a89829dd7872b1__0.jpg": {
+   "sha256": "20d2c4bbe4bd1bfd888d865b4e0e08bd398b190e18197a8ee13db23e4a32a5f3",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0500_jpg.rf.cfc8f32b6c41ce12814e0b0957b1ce0d__0.jpg": {
+   "sha256": "fb99369afd0ce683571c8d94b820c0c24697bea589d63ad5452645c97f5c0ae8",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0501_jpg.rf.5038f4eec3515b2eb0f1f2194cac24a4__0.jpg": {
+   "sha256": "15aab4c6c1db5690a04862f4aad25d8452442b667b75e5406d66432fd808d21f",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0501_jpg.rf.bb552add46346ef6c624f234048e8130__0.jpg": {
+   "sha256": "0bec96060c3db353f6ff5cfbe02fbda506830d0b7a2f1e85701ddd7f14eae859",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0502_jpg.rf.89a3148e35039c95cd63866d21b741a1__0.jpg": {
+   "sha256": "279ca4bd35d550f32df76d627ba7b69bc60beaa4e3b85b8029d4650192507b84",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0503_jpg.rf.4a71aaab09e48e7f867c192522770422__0.jpg": {
+   "sha256": "dbfeb506512f37189e1d1bcdf68276caeb5058ee35c934dc89a700b3f937d6c4",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0504_jpg.rf.c3e429bea2d9e674f4ab4048022f68f6__0.jpg": {
+   "sha256": "7fccd9b07ea3ebf5e1995b6d25f14ba35db1d70ee9b3749e08d3843f3e1db348",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0504_jpg.rf.c3e429bea2d9e674f4ab4048022f68f6__1.jpg": {
+   "sha256": "cfb5f5bf8f98301780aedfb648a17f51e676511d4854f9f6ac529f7fb9712549",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0505_jpg.rf.38446049d0ec5f47bb7319d5587fb771__0.jpg": {
+   "sha256": "0b366e406e74a0c735f8b19d0ca800bb4f94dd780179f1cbacc21f17ca49af48",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0505_jpg.rf.b46629e6b8af7bc505cbfa6379554450__0.jpg": {
+   "sha256": "62b17aa9b9879dc52dc562edd3cb3ab0f919e6519497669469f3eebd48cff130",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0506_jpg.rf.5db16276619b952682d7d44e6ee56983__0.jpg": {
+   "sha256": "88f011890b5bd93a96b7d10f687e755084b2f6265c2f11ce462a337dbe7202f5",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0506_jpg.rf.80b42318f00471ca4361f7a6d980a79e__0.jpg": {
+   "sha256": "8f79007d72997bb4f0e2386518c3ef2486877d1679173ecdd8ae04703d2a4567",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0507_jpg.rf.685f224a96ebac2b75bdb5db5f3c94a7__0.jpg": {
+   "sha256": "404fb9601a9631fe6114ccf1dbf713f75230f942275dbe63a91847274e33aeeb",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0508_jpg.rf.a4ff47373d0fdcbdfe8f5822fcaffcfa__0.jpg": {
+   "sha256": "61687f7c973919aa30602b798fc72585d4652db309045497a83a14227041d767",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0509_jpg.rf.0403e681ffa2202d1d941662ded88eb5__0.jpg": {
+   "sha256": "6d7fbd17ccd77c3a7a5df542234a029f3eaa918773a35623809d67a425310a78",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0509_jpg.rf.f1ce8a237ca0ed4a7534958e71192d87__0.jpg": {
+   "sha256": "ca634b68d5690c21090df5d71bafe76e1899c067e4fe0afb71fcd9d9e355a26e",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0510_jpg.rf.89dcdac3dae110fb34d5d5a6a588cb6c__0.jpg": {
+   "sha256": "042c06aff4849ffd047af65151860d2b6810b0bbcc00e3573027facae90ea09b",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0511_jpg.rf.dccb4342480e99d89756859cce8a464f__0.jpg": {
+   "sha256": "2aa4270e362a3d49cc558cf6c656c15bb31704d44ce7d010f6c4b7b8aadb28b9",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0512_jpg.rf.0f796fd6108620e684ed0942870f9d14__0.jpg": {
+   "sha256": "c8495c0b43301fc24e54e7a19980d89600ace999c380206fc3bbe70385cff463",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0512_jpg.rf.c9bd2dcd912529838592aa29042ee31d__0.jpg": {
+   "sha256": "d6ab36889ee58358d49f4b5e68d709ff08e58330e6553ae6633b79f46bc241be",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0513_jpg.rf.3d3f1732c49a075196e94d0a84164a42__0.jpg": {
+   "sha256": "07d8deed0def2a6ceba43562f7cc8fea5251406080fac3ad4c1d2b6f840d0f3f",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0514_jpg.rf.396f3d0433b63634f94ba7c4672181b0__0.jpg": {
+   "sha256": "130c123138a88e5509cc900af9203d53e58ebe82a84a75bd86a09736b7a5fc97",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0514_jpg.rf.40c4b2e687630db9cf829c7afe67f730__0.jpg": {
+   "sha256": "bd284d0d611e80b966153d62317b96caa9a3d55e98999b83bb9cb7bc15e1d142",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0514_jpg.rf.54c76ceb45dbb16a68467c5495599f33__0.jpg": {
+   "sha256": "6bc310a70434fa936c2256dab30d6828cff4cc071d840a17e800a40d583cfc28",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0515_jpg.rf.4bca7c4f88daabe4286122f1c3dba540__0.jpg": {
+   "sha256": "46b68342ed5a547e149aa2767ffe4d8c875e6ddf1bf5ca53b33907b6a100b0ac",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0515_jpg.rf.957c2fbe36735f1f0bed0b4c68b8ddab__0.jpg": {
+   "sha256": "4ca103e66331cff48470da701642cead732d4f65d2f5819a45db061132536cd0",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0515_jpg.rf.9fce78f63b687bc6093aead6e554f1ea__0.jpg": {
+   "sha256": "eaba8f719ad5b5e7751719e1a8b0e5a2a6c66511f5610c7097c3d0406156f6b7",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0516_jpg.rf.01d4f71067e563d9a72b86b91f51bc94__0.jpg": {
+   "sha256": "38e73bc96872272f1a07beda5b3fe6b3d49c8b9cfd980980cd3ddaaeebc2c60c",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0516_jpg.rf.2c11b7042ac442e0d908ce083803c25d__0.jpg": {
+   "sha256": "0421dac554c17a5fa173df14b4d60c9e0f7921cae84927facad6e5539530cf8e",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0516_jpg.rf.5eafdb762298ea04a81d8f705ce5f25d__0.jpg": {
+   "sha256": "a0b1f08ef3fd48755434827caaaf4a9c598d86e30fc2bed13c2502012768b5d7",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0517_jpg.rf.7cb66b53b4a78e22b38f99a62ae132ce__0.jpg": {
+   "sha256": "4881a47c6b211a90f2901ca45f7b6e5fd84e3134090c565fe97a6440316ee743",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0517_jpg.rf.b7d73b54b71c05bca2404ebda8ee9526__0.jpg": {
+   "sha256": "c3273fbeb1b7b95b67405b622729e8bbcb9631194e26e65b29bc7bc5efca7da6",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0518_jpg.rf.47ae5870654cc1d11f5be26a6f6c4001__0.jpg": {
+   "sha256": "f118fda494de07b79fb656714a6d5f236b35596ddd33641a66fbed6dba2595f5",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0519_jpg.rf.2a513c5660f87aabc5bba22abc5622b6__0.jpg": {
+   "sha256": "4e49a680a82d033028fa6e732c421e178f9d73893e5d35de48f5afea7a6e8fd9",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0519_jpg.rf.a1c551d331db209b915dc51e22b6d6a2__0.jpg": {
+   "sha256": "4c12a1e8c08ee3223e0e1fbd4314a618db619182b9da42a055de1780efc21d69",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0520_jpg.rf.3169f94eec2a4d99f7c4fbc14ac92c24__0.jpg": {
+   "sha256": "5ab8cf9974e15d0c0f9485e53c3a50ad8768eba0de95433de88ab0b1424bd5f1",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0520_jpg.rf.6110f12c9063d9b1c5d46d0b4cd4aaad__0.jpg": {
+   "sha256": "fa07164e103f19644749d1931a85c581b92119e2887f964a750f29fd79c0c7d9",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0520_jpg.rf.a1e906c97252448f7d8bddf85ea3e771__0.jpg": {
+   "sha256": "4d0815bbe351bda4067394d3655b3ef1498ce109ac7b0b41d44a342c83fb81d5",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0521_jpg.rf.664f4a5228c70519ec19331f77138393__0.jpg": {
+   "sha256": "e7e5cb16c772f29003515538cb19f7db7746229fd6244e2c95b798c03c961b7f",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0521_jpg.rf.689849af386f90be7aaf243d9816b79d__0.jpg": {
+   "sha256": "cca0455bb91c9772b7c70f2e643dccdec7a7b28d2104f594d53af8d727f1d870",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0522_jpg.rf.0ed294b5d251c27541a462e57faf100f__0.jpg": {
+   "sha256": "63edc8121d6e975998e82a0327e83dd12f4233b1b5328295cb876bef893a7a9b",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0522_jpg.rf.a30e8619c467d81bea0836e2fb0a98c6__0.jpg": {
+   "sha256": "fa0c0c8218266f77e24f7e8500f3b42b43064abe650e689555d97e2d58b9532f",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0523_jpg.rf.732a631a125b0b28f08c48c7124a5e14__0.jpg": {
+   "sha256": "d4f5ac65d90d7d8e15c797bfcaf9e2b8905816ea08ee3ed284d3086e0ef1aff7",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0523_jpg.rf.a5d1c5059be74dd46c79323c858393dc__0.jpg": {
+   "sha256": "1260a39a0e88894b18bf9223e15d39288adf218c5f12aef2c5bd333542d2ccc0",
+   "label": "six"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0523_jpg.rf.ac478ca890e64721c0e8a2341ca02311__0.jpg": {
+   "sha256": "f34b9e320b635df8399181595901d5592bb85610cd9afcb15749c2872dcc386c",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0524_jpg.rf.1fa7da3020880199e8538252148e27d0__0.jpg": {
+   "sha256": "d4a0b67a26d1c8d2809ccfc7d1920ceaed6d6465a68592e71e464257a87a055e",
+   "label": "four"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0524_jpg.rf.6c97e0a7f9fe0b89182df7d4fd42b0a7__0.jpg": {
+   "sha256": "d8506b6228a5580a46dfc94efe61f0b710b7723ae538f519a9559113e7ccad6b",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0525_jpg.rf.1f95012543546c93db9f0a0b46ca7a02__0.jpg": {
+   "sha256": "daf69bb27f3a8ac56ce7a7b5402400a6b9e7d1846f2deb5560fc6eb684780344",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0525_jpg.rf.4ec4c0a45242b591f96956e9bc6608f8__0.jpg": {
+   "sha256": "f916f223c4104c4a743fff8d1b968d1587b34bc344707ebd011b856b523d8030",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0526_jpg.rf.40cc8ba85cd94fe192218913618d54fe__0.jpg": {
+   "sha256": "7f78593e3e23115fb49068fddd66daac55cb91a9f29f33ffc9dedba33d985f72",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0526_jpg.rf.995c67736341edf4b9069d5be5249ab4__0.jpg": {
+   "sha256": "b8b6e10a418b773c35fa73b8058fd1432fa9bed1ea2f894afcc2d4c3ddaa6a3d",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0527_jpg.rf.8143b06cfd9046f4d9d0c3a3e92103f7__0.jpg": {
+   "sha256": "8c424a3a51cfd20696463e40bc82024d2f52406b424976025d79e8587f2ca792",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0527_jpg.rf.90f91cee8aeab86405dae152685edd6d__0.jpg": {
+   "sha256": "15d8f26d3f4481e3ba046f8884e55766e224452d863a099a8ddf08050034290c",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0527_jpg.rf.9a7af6c51e8f4cbe8c226ef0126802f9__0.jpg": {
+   "sha256": "6ef882812b51538515a25decaa65fd8cb5c7f9f7b2abea4cfb8456bc163e748d",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0528_jpg.rf.6e4eb46c825f058a140c95bb425f476d__0.jpg": {
+   "sha256": "3a199d36b76d74473ed2ae36635c4032ff304ef82603cd244726d7101bc3e0bd",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0529_jpg.rf.f7a98db50c249ace5350511892b15e56__0.jpg": {
+   "sha256": "3d5d0ec113102f5dea2df0e5a99bb6d2b02bcd2f9577eafd3e3ac1aa2f5734cc",
+   "label": "six"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0530_jpg.rf.31cd052cdf7dbed9bfb754468abc76e0__0.jpg": {
+   "sha256": "512971a50a7f1608b553cca8e2535edb1e8d7d77776cf2ccaefbc9eb196d0c72",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0530_jpg.rf.79dd7ff7db16ba65d851e5adb500fed1__0.jpg": {
+   "sha256": "93bb2df8dd6992e34cca8f725f35e3decc9c8093d070ac2d138fd0030e1a5079",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0530_jpg.rf.f4ed688ba83694076040b90391503b0c__0.jpg": {
+   "sha256": "a792b744391e034b5225ab058a5d7d389fe4b3be5f66392458cd4c82da5157e0",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0531_jpg.rf.3d262a5cd4ed885054d4f86e1abd1031__0.jpg": {
+   "sha256": "209121a589c40c2b0f4f18110ea94877ac6e16cd0a4a9f43040ee3f967933cbb",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0531_jpg.rf.db78208e6d325da2ba5e03d4a8e2b2c6__0.jpg": {
+   "sha256": "b424147ba048524947b223e48225335d061d923fdf5efd72f36505b7e1ce0d44",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0532_jpg.rf.315696fd55075f1a2e6645a43c5e54a4__0.jpg": {
+   "sha256": "0c4668f0c80f5e2416b75f0012f4092db0e602e50bfa4ae2c491f578ad940154",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0532_jpg.rf.4ea04c1e67414987a10b34d38618e49f__0.jpg": {
+   "sha256": "a80c3beb41251feaa5ba210892db6352117e90e8da26b84096ed50db7e59e474",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0532_jpg.rf.b2adf5ac526d815a8fdf504f750a8bdd__0.jpg": {
+   "sha256": "8389b2c632e16b09f2e397ec8698c0289fe044955437736788b4a05e583d1ecc",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0533_jpg.rf.d24f679af2c1aa2688f698d405c21333__0.jpg": {
+   "sha256": "453b3e7def3e1995018fffd233a7b2ac82e8b189f0fafba52a8cd42e732c8bed",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0533_jpg.rf.ed60d6333f22726b4593c0daa4e62df0__0.jpg": {
+   "sha256": "3576d4ea941a776b2ad2e656affbcbaebb05c6558aeb25ffa7a6465f0819d826",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0534_jpg.rf.6acbcd3ef6ba72749c78dd17448d329c__0.jpg": {
+   "sha256": "5053abd568f763d9c016826c44190b81fd1efcb98096e9f992af9a76cb015c0d",
+   "label": "out"
+  },
+  "train/six/rf_umpire_wide_2k5__frame_0534_jpg.rf.7e57231fff1106b80dba4e50aac2fef1__0.jpg": {
+   "sha256": "c1dd38f2e2dbed59e93f2ee2cd329b1f4a4829dec2e8920d4014fd846421345a",
+   "label": "six"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0535_jpg.rf.1ee1eb36bb11a13636a38329b303d482__0.jpg": {
+   "sha256": "701b4c12848400a4fc32bad2247b2a24617705e620fddbf02881352d647b3d0c",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0537_jpg.rf.9c7ff3a322bf480abae6527675d82441__0.jpg": {
+   "sha256": "f501f42646e5b50de5d75698ee4b1a8591d216b405b2a04e1b4273782652bd6a",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0538_jpg.rf.4bf36afc52ea6c9678943456b660d05f__0.jpg": {
+   "sha256": "af322b4847fdf593ff66d45d12ddd7b3cb84bd448291787fa16abf3b0485a27b",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0539_jpg.rf.b09327862df30b29781f74451eb1f979__0.jpg": {
+   "sha256": "30d86839fe2e8c2a4f1ecb60184e044867f33fe3cfec00c9f8f3fee930cbfa4c",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0540_jpg.rf.1a9494b7a0ec7dffd0f0717af2950a66__0.jpg": {
+   "sha256": "de34b9b627ebcef2dc0a4e58a41b11aa942c54764f8e1d727529e48499b01a57",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0540_jpg.rf.fb41bf0d10f3129c8aa177d1f591b558__0.jpg": {
+   "sha256": "26933771bfd28b426bd396b814f8db185914c764d794fbfa54e0baea36601a1c",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0541_jpg.rf.b59e9ec0cd8ce9c3cddf2d39403395bc__0.jpg": {
+   "sha256": "16edefd3e1ad39bc6ba381d5cd8b917a4812d3ba9e7c8ff92cb18116ba6b0735",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0541_jpg.rf.da53f4ec7fc3ff80ecb63eb668c912d1__0.jpg": {
+   "sha256": "d4ef2f6ea6fab6dc454e9d59df65b0073cd585bcea7294b80281dee37ccc93d1",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0543_jpg.rf.d964331691721ebbdc6d4d272e721c75__0.jpg": {
+   "sha256": "e52776672906770f7690d76a918c259f4f43790ebb7443e4b5b3f56192b1f5dc",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0543_jpg.rf.e92333a350b944f36bafa8076ecd8192__0.jpg": {
+   "sha256": "166f286c4c6ea84f303e2fd4a1293dd5a99cba6c3086fb92a9e99d03997b4cd0",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0544_jpg.rf.12349ca562a8b77c943fb261257c4c7f__0.jpg": {
+   "sha256": "f28615364e977d7c217130eb16f32ab5b5c26ed8250089368d7a070f68d70546",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0544_jpg.rf.cd1fc51938d7e71c48a095fca1e9e159__0.jpg": {
+   "sha256": "eeb9b5aaeba6afc731eac9810a8e834a27553bc45fb2e93619c20fbb23a72f72",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0545_jpg.rf.5c6bc78d21cd5f873822dc76f0ea85f7__0.jpg": {
+   "sha256": "e0ff8b29d72d0db68a79473a981f29e79dc4184065df8c5f93535de4b097d0be",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0545_jpg.rf.80e95ef2d6da342801774cc43dce4ae2__0.jpg": {
+   "sha256": "de43194f2dac5a34dc6664fdc7c80bf275d7714a61cb05de8c87ebd4492b9761",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0546_jpg.rf.20cd3b3c36259f726241bd38a8658b5a__0.jpg": {
+   "sha256": "5f80afce944acf6aff0ec77b299a4225908471372dd72f765b370f15aa10b262",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0546_jpg.rf.aee45d809f9d80d46ba74084da45b636__0.jpg": {
+   "sha256": "b4923cd7adf19bea58fb6d42b468b91a97c0526b98b21bef30ef2974ec4f1cd4",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0547_jpg.rf.b4fcda83e42db16dcc94178013ea5e55__0.jpg": {
+   "sha256": "c52effb3ec24f0d60f4fe8b9e57c3bd652768f82746c27de8494683bb3bc8865",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0547_jpg.rf.c1a297794254d52cdd102697276af5dd__0.jpg": {
+   "sha256": "100fa84bff7da415630c041db6ff1a41be52a7d52c6615ca082feeb0ba7787cb",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0548_jpg.rf.00b8dd847914df47afb814314aa0c272__0.jpg": {
+   "sha256": "e215aff9213eca58df82102d50d9468b6bbddb627c4382dca180a456fdde6a1a",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0548_jpg.rf.976a7bf3c32db48b61286051ec777f18__0.jpg": {
+   "sha256": "0db615422946ea0e05907dde742c6a0cca2e15ebfb8b0ff94f0607a4c24cbec3",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0549_jpg.rf.4371719896150f37bdfcf76498adbcf6__0.jpg": {
+   "sha256": "ed87050ca17bbe2b697d6bb4f410ffcf2c1070063f601613ad774f83f984a4ce",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0550_jpg.rf.2d3213eb0cbf09433f0623c36aad7f10__0.jpg": {
+   "sha256": "497445a9093fc79aeb33e3f90fe064e4e2162d8b2d264be5b0d307829bfe4cec",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0550_jpg.rf.8854915611796bb9da5b30c3bd9e4a4f__0.jpg": {
+   "sha256": "a450deed79dd3e52ae46c3d5c9df3d76898133cab39782233288fdb3915d328a",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0551_jpg.rf.c14d6cfc27d73cc3dbae20500037518c__0.jpg": {
+   "sha256": "8b58876674c83604ed49c0c58760763094c8434c253514686232887a02ca71f7",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0553_jpg.rf.5f00c8a07104770c0bcab73b752243b2__0.jpg": {
+   "sha256": "4cb0a7423210fa6def5f5fb96fb81279d0161d63dbdde6db32f373ee7046378c",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0553_jpg.rf.9b48b6e85768f4fcee772977f49f1bee__0.jpg": {
+   "sha256": "24aa3df19ef93a2ac3c247ab9325d441c06907e5c4c55fe42cfff3cb58fc31e0",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0554_jpg.rf.ac55fdb46cd17bb221fc233dcb927d79__0.jpg": {
+   "sha256": "2b8490c82ca9ef0d6c93c462b05ef47aa89f95b6b9a94a40f3c963522691201a",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0554_jpg.rf.c45b6b44885e06825b204bb545e14947__0.jpg": {
+   "sha256": "8054c42db75b4463863dc5ca3d83b7f3b12bfbf0b212de79945a47fed579f501",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0555_jpg.rf.dee5a69bf55b807da1002c8fa23c7d9e__0.jpg": {
+   "sha256": "a8090ae36ddd9349d9f685455f74e734b2dffe091c236c95f079706a47ac42e0",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0556_jpg.rf.b7e9cb8559c14c3ff5ffd6472030cfed__0.jpg": {
+   "sha256": "970ac4d4e3024ab27a5855540074ffa5247899f79cba8f926f89cb8f15ba5354",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0556_jpg.rf.c4c719efa2734bacffc76df98ea8a0ed__0.jpg": {
+   "sha256": "5e9d8b3db9aa325030e32d1a2326c22133ccc6dd7e1d0a353eb24b209bc16611",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0558_jpg.rf.b366d10a230419ab692f0868612023af__0.jpg": {
+   "sha256": "00e133b0a27c39758ecdca79bfa3cb450dbd7ff8d498ce1f3202b3aeb0546613",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0559_jpg.rf.0a7723e68464669f738197948f0bcd98__0.jpg": {
+   "sha256": "dd48733f35ce081169269e1e1a72e3222cd176498a907667b59cdbb370de74f4",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0560_jpg.rf.4a4e29ad6188b94bdb1ab18a9237fc6b__0.jpg": {
+   "sha256": "220e9e1747e98eb1694a11a183640efaef5aab63caf034f10de3b8d445aa071c",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0560_jpg.rf.b5f41cacba301a8d7cde4b15a011c9b4__0.jpg": {
+   "sha256": "5c16d0c7bb58323b80173d8e66007db3016cd118c4f6457e4a2b7f30bb373d46",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0561_jpg.rf.83cd8d48707995c992be7efd8154fd5f__0.jpg": {
+   "sha256": "a4dcdb2bd8d720d83fe35fc85621fabc1a908f16a1eb1a3046486d8c22c6c264",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0561_jpg.rf.ced6e8f31a5bcbdbb98704d020357a2d__0.jpg": {
+   "sha256": "d7b06bebe60c1711b29e16665deb3e80cb4d85c5abcf58f7805561116b75556e",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0562_jpg.rf.9cbfe10f5a7f0752fb6145fdd1baf3f7__0.jpg": {
+   "sha256": "57ea3745af18af0e759ab2430359873d23e406ea5108c7f9d19d32f53c93ef1c",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0562_jpg.rf.dd057a2fd0595e55182d44868492680b__0.jpg": {
+   "sha256": "cdb497d0773d6b1cdf554e8a72185f29a2c84f3d759fceb92bfd9c6423bcc5bc",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0564_jpg.rf.1ae346083b73be434c6d15e80868668e__0.jpg": {
+   "sha256": "b5adcd08f9be31e0a1a5638144eaf65bb4ced5ab19fa8aed83a970f21a5a2e20",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0565_jpg.rf.975cf1fdf8f6bee1c9577fbcb6196489__0.jpg": {
+   "sha256": "e48322b8fc891382b64fa1c79d77a571e03ca4e688ba2d5312706557b31ecc31",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0566_jpg.rf.802ed6d77e8a46c9518b9a7665503b88__0.jpg": {
+   "sha256": "37a3b051e4e4fd46e29ab7d37b6858e2f6aa6ae2059a4b27efb6ccd0a2dda9ae",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0566_jpg.rf.ab4df56fc3117ce5ae4cc14a42fa9bb6__0.jpg": {
+   "sha256": "63a95502cf5bd9bfa007b89eacef115d1af31c5173f02a2766285480bb963507",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0567_jpg.rf.25dd1ea1c098d23262dfa677818a0ddf__0.jpg": {
+   "sha256": "3f82a9eda5982de48f8c2856a701598314f14c85e640c75a0c0289344dbd4869",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0567_jpg.rf.56c9d572d4936e134cd587600fdf401e__0.jpg": {
+   "sha256": "d25df08e97ac96504a8f41ff0af20ba5fe84be2ea53b958f0aea9bb720679d0f",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0568_jpg.rf.7d4d8cb4416c5805725ae2c224164983__0.jpg": {
+   "sha256": "2917ebf94e8eb2419b17d22a0462164cf8fe36587f868d594bb992d552e96505",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0569_jpg.rf.115033b65f3bdba6d104eff6fb4a82f6__0.jpg": {
+   "sha256": "3a8844ba8a7fa4d36d5c2d0fe204d0ab1924703b625ae482a90d2c0bdb121c9c",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0570_jpg.rf.eacc00be7f689a77c4d135ac40c33d4e__0.jpg": {
+   "sha256": "506ffa452dcc9fd02c9b856808569edde07cd3b2d2e96bc2cad5f4012cce11b2",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0570_jpg.rf.fc0f24645a6cf57a8be71bcdd2ae2b8f__0.jpg": {
+   "sha256": "3024db91b7ef43f94efcd213ad98dc59edf4affb569ebc1248ec3a5ebba91d5f",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0571_jpg.rf.d1ff73efe4e643717b8f3a9c164d8d30__0.jpg": {
+   "sha256": "229c0fe762298f8cf39d9531cebef9ba952d495f01b4d5209ac44c33b9c595cc",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0572_jpg.rf.1ae0692fb749914de8a7841d9095493a__0.jpg": {
+   "sha256": "e17f7d97021d27192163254ab39c14d8198d579107a2164fcd541a05b1c009bb",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0573_jpg.rf.e736bbd5699cc8a7f5d474d9eb01585d__0.jpg": {
+   "sha256": "f9fab5e85ef8da96ddc1b0cae1abe59a315dd9a07366b130d158144a591158cd",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0574_jpg.rf.ee41ff370e298f15579a06f7aa995bbc__0.jpg": {
+   "sha256": "490fb7bd8d76a6a27b1075d609a889182b69349d911a848e658febdcf915e11f",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0575_jpg.rf.0b8b9526e253638f3f89cee21d56e6b0__0.jpg": {
+   "sha256": "5652b001b437778187ff51fe1dab7f339d91f25143dbccbd7ab74337439a8d73",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0575_jpg.rf.4047fcd2e391206b4a679063b023b792__0.jpg": {
+   "sha256": "e0f92bdbcd2cb84e3b307c7f4bdba9ef8a3d03fcf508277390fb7f0cf461d985",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0577_jpg.rf.e53b5d0164be8cd355b585e1105d3135__0.jpg": {
+   "sha256": "cc2ad3707c1fc41bfeb2888511dcdc7e84fc66899216f528082f553bdb9261f9",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0578_jpg.rf.8a3f560dac6b7ee058d81a1125b05e68__0.jpg": {
+   "sha256": "16b11a91a2ee936fc3941e5e80bf4413a23414aae9ef5f495920d43450fcb45e",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0578_jpg.rf.e0be080b8b583db18bd2dc57959af45e__0.jpg": {
+   "sha256": "0807d7c7e138525888404b1e0f97f70c322f48d2ed7b728df761b0c8ce8d7cef",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0579_jpg.rf.9ddb7fdf5cbee254f18f96b1272e6720__0.jpg": {
+   "sha256": "64214591e0646ebb6548b594384ba278d72a625eef2e73dbea3793c9a4cb1b3d",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0579_jpg.rf.ad34370bc9012783837282a29e06e516__0.jpg": {
+   "sha256": "3ebbd03f9d939f4655d7765f6e6a98ee2f18216ebbe92c5899f114732c9695fd",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0580_jpg.rf.6495e1c80ca79f7113218c808e98d5e1__0.jpg": {
+   "sha256": "ccc76420e1da285f9e7ee3aecbeefb3dd4faf5a4b959e9a0edd9720413d7de00",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0580_jpg.rf.cdc617dacd3f511e3036e9686f945200__0.jpg": {
+   "sha256": "8418ca62803eb19b62290ca67eb1f471a5f85f6dd16d04773bc7b56be72ab450",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0581_jpg.rf.35ee6801dab5d8598829940e687a3623__0.jpg": {
+   "sha256": "85451d2f3954447e8269e27f17900881a54ed0e7a7c2a22d62ff6cf215b3a165",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0581_jpg.rf.fc8b40f7904a82e697dad1ef18fc2745__0.jpg": {
+   "sha256": "fbebfe622bce5f5f6a57d5dbadda312c6036c5176eb32e59fe73af8d37079b9f",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0582_jpg.rf.a20be8fbe2ffad2e4285a8cf8d07ac37__0.jpg": {
+   "sha256": "9ab1bf875b68a01ae7843c87fa68071e9c96da49cc26fb668ea480de48b9ac42",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0583_jpg.rf.8a5ecbe7ffeab1b1573497166ee18aae__0.jpg": {
+   "sha256": "4320b6db0b4651d39f210531ae32f27d6fd593ff2b42c23c5bb922f0e3fbf11a",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0583_jpg.rf.a3695e87ee702f35f5d310fc8fc4ffaa__0.jpg": {
+   "sha256": "f0eb0f7ebc891ec30dcf02d90abd341c91749cae4240a412efc90eeda07b44d2",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0584_jpg.rf.3631ae00ab3ea393b8f49b270fb3ce5f__0.jpg": {
+   "sha256": "754500c629adfd28646e203bc37e5084841f906262dab527f64385bbceeb89be",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0585_jpg.rf.3084b481c110e16ccc93db4240d5e9ae__0.jpg": {
+   "sha256": "f7a51a3a9036aa262f52abb30cf2e16ec19673404fc46b913de86a7a0ce9ad04",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0586_jpg.rf.fa79c2db210e9f38c6ef69035af59934__0.jpg": {
+   "sha256": "eb7ef673ee8dcc7fb5e68de8a7905b60d64a70dbbe1a6424d97fc4d034986c4d",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0587_jpg.rf.2e6f38208d9f144d2339a6deca7d6e23__0.jpg": {
+   "sha256": "474bfd51a7efa56566ccfe55743dca64ba915f84d3c92105acccf9846b34b320",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0587_jpg.rf.eaf77ba8782276ab46678003c4e4d8c4__0.jpg": {
+   "sha256": "6f2d288b90f60366e27e9d3b07b08421fa34b410ba7447c867d0d2cc5a07c946",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0588_jpg.rf.1f1775779abdcfbb5b37bfbd897031a3__0.jpg": {
+   "sha256": "d06d9beff71bb9f7a234022e3030db791f35fef6024c01698649839eb49bd9dd",
+   "label": "out"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0588_jpg.rf.48bebd2148f16132e6791e274bbcae1f__0.jpg": {
+   "sha256": "54c023189681d0b172fcc9a149add4c7bcc66f8fab25e3232bd6984b37c2bd70",
+   "label": "none"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0589_jpg.rf.5cc97876dfc89d7f8e6ae41488bb2ad7__0.jpg": {
+   "sha256": "014574d870c01500b8e786df259e723312c7c82004517964c28e94bb5eef3f02",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0590_jpg.rf.4642e39b5b600d84b19d82736ce63ba1__0.jpg": {
+   "sha256": "1b75f8262974673e1206dd5da331928dfe63fa3738c10f177e1231d4c1f19220",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0590_jpg.rf.d5a0eec33d94e9fa93f4c916abf60fe5__0.jpg": {
+   "sha256": "ca96eb019811335dd5280a912e8e4373bbbb4d161dc70a579d7c30444ee69bc5",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0591_jpg.rf.bbe29e404ab1e8aa9a803ff281472bf3__0.jpg": {
+   "sha256": "4eb53f1cb8baedb133e8c2882e04f4de122132923c6d4d790ba805882a8e7d4a",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0592_jpg.rf.1b6efe94081dccdfe5e40a7f46becaba__0.jpg": {
+   "sha256": "ceebc61dd93f11b7200ed39c203fbf181662c6895f990f4d49d795bf6ef425ee",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0593_jpg.rf.a7d690d66276b15248a40b65a8b878b8__0.jpg": {
+   "sha256": "975dc7cacb0283a1863c499c4ccd16a6b1dbd27c17ec0a689a3bff5f9bff726a",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0594_jpg.rf.4160e38eac76085a39fbb79649131ebd__0.jpg": {
+   "sha256": "f5189b070a9d1c9bce7593c28bc397c1d81f26b7c5fe97798d72d6a55d217b9f",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0594_jpg.rf.f3bf7bd31e1f8817370aed24cff4be23__0.jpg": {
+   "sha256": "f30fd29a745d5ed08be3da155eeb094e303d592b5837ca796adee57b6a4fc45a",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0595_jpg.rf.360453f4b138a403a38c112ef075e52f__0.jpg": {
+   "sha256": "6fb791325f6f2055e5b8707a1040b8012bd1b865a681e2705a266de538b502d3",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0596_jpg.rf.20410ef3d0474c17a42ada2dad65a73b__0.jpg": {
+   "sha256": "178946bbc78f9ae669f9152b2bec30699613c6564d4a10bf04aaf484543ab6d4",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0596_jpg.rf.94d04c3f3c23a10d582c52167737715b__0.jpg": {
+   "sha256": "9561db7be63207a42213f419aebebc28bb8653a70db92d8fd3cf4377d93d1a1a",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0598_jpg.rf.d6283cca330f8894ed742b0bab10213b__0.jpg": {
+   "sha256": "29b12bf3e92022c3667d471e4faa93ee7c5d12eb3e1bd3e11c163a51e8a78698",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0599_jpg.rf.87961e1c7d0dc989a1eb8cc6eebc19b7__0.jpg": {
+   "sha256": "f8dea4e84a20d1b62d6648d19ebdd3bf05b2bd80d7cbd69bad27699acb2feb19",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0599_jpg.rf.cb34443a4e682cee36e2d972b5a5da39__0.jpg": {
+   "sha256": "fb7c2347fa6254ba4eca274bfd3c23f074dd58f14dd8d9b048fe8ea3cc10fe3b",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0600_jpg.rf.087b71331d9d58fffce4cd5abc6ef826__0.jpg": {
+   "sha256": "d2684214d9962f0e9a756bc547bfb875965723cf58bb187ccd7cf4b9e66db99a",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0600_jpg.rf.53c71103d43e0275a7fbe8fbc4445faf__0.jpg": {
+   "sha256": "af617b23c7c95d51fbfb5d3a20f3aa7091dd7e7d0ee5284ba7c2b7ff59471120",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0601_jpg.rf.6494090da161e5736286ba67572c6ba4__0.jpg": {
+   "sha256": "9d66b40387aa4a920b75b4a5a21386685e123c0799071d953b0df76f5fbdeff5",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0602_jpg.rf.75ebea179b8e915731b55be8e0403767__0.jpg": {
+   "sha256": "d0829c85e0352130c8981450f442076dc2a0d6a470bc5a1fc9231498505981dc",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0602_jpg.rf.e0dd299247cd911d103c6b95dcd6c38f__0.jpg": {
+   "sha256": "3f677ae20f338bfd8070623b02571ce97aa5c991fbece35fef40fe6c4ac1ccac",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0603_jpg.rf.22187cce7adf4f3c39b9f1e598411cc5__0.jpg": {
+   "sha256": "b5163ea78d5a2732a3158ef6a7c73407a7ba8811d233e13fa227b2be44271a5d",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0604_jpg.rf.6440473d7ab85d7a677b7b1f3f392087__0.jpg": {
+   "sha256": "b52d851404a6e0a50b99d5f113989bfff969ee32e130ff89aa196ea709e92b6a",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0605_jpg.rf.b311f44be7949e7798ef34be968fa10e__0.jpg": {
+   "sha256": "fe85ea61fadff1185ceff3304832a9a267c193869efb34401c1c2e38b6bc9b07",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0606_jpg.rf.2c3f48992b9f76a5c4708632d758d54a__0.jpg": {
+   "sha256": "3cd0c613d0f88ab3a6ed979a39b0fcf58320ed938a02c5512d130973347a076e",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0606_jpg.rf.5f4fc45b89745eba9e58f6a110b8c677__0.jpg": {
+   "sha256": "4fae539ee0b79015451306f54be6714bf257992eb66291e598f2d7b80d6f2c04",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0607_jpg.rf.035dca0c5c2d1fa5439c763b1b200c3a__0.jpg": {
+   "sha256": "ed3adc98b3e63a4f40c8a3ad47e178cf08084610984fc03e713513c2b0cc8cfb",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0607_jpg.rf.a7d3bbccb4fbd6d1582fe62cc362dbd7__0.jpg": {
+   "sha256": "1753363371ea396e2033e53cddbe73e4fbdc92ce4739f687b4e47e2b18b8d020",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0608_jpg.rf.077e9a4f315eeeb93b580ae0f26fd6c5__0.jpg": {
+   "sha256": "49435347e4811810660998d816df60ee530137f2194f2ebc656b77a1e3faa349",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0608_jpg.rf.8cc4fc2290a1a6aaaac1ebac8747600b__0.jpg": {
+   "sha256": "960894e9fb7b28105100177216246aa3133a9aecd46429038822818dbe375fc0",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0609_jpg.rf.8a5ccc6bd65ff9b878e1d3dd33ef0ac1__0.jpg": {
+   "sha256": "4160fa513e7277bbb3dfdf73a624a40d9e9b757e09a3431147193785c01b03d0",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0609_jpg.rf.b311cf5eb5b5cfff713c9e72be5b86d8__0.jpg": {
+   "sha256": "a7404927b6d2ce046febd4f085f587e2e9ad714d1b015a3ac0e66aba5c466739",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0610_jpg.rf.0a0f0e7248b17451e2b4f0de4e894f8e__0.jpg": {
+   "sha256": "7276dcd94f02615bb8af6d3d0edb1e2d75445a3785754e5cbf246f9b77890dd1",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0610_jpg.rf.db6e9e6a4ce9fa9e374f18a3d9ba8709__0.jpg": {
+   "sha256": "2786498b3dcc7b8de6c8c0d3fffb593b43f7f0eec8038d4721de84848ab5e473",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0611_jpg.rf.9530a6a80a3bc65c5475238d3f55399b__0.jpg": {
+   "sha256": "cc32e25e3b71f7b322d8c257e1991b037c2bc020edee7b82e9178f30fff174db",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0611_jpg.rf.b6e897a57c882b664203ca44b7af075f__0.jpg": {
+   "sha256": "c8c08b64d8b18ded162c9559c59b7f7103249fea4935d01323a98d18db4799ba",
+   "label": "four"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0612_jpg.rf.266947ae942ba7d1b99e94f6ccd28d89__0.jpg": {
+   "sha256": "d264947403d9a398e36e8577e298544f877eca6f1e292e50b775d038b370b966",
+   "label": "out"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0613_jpg.rf.d6e57ec50cdb213632cfb57e74e88f9e__0.jpg": {
+   "sha256": "454a8f347157f77f2354d195630fbdff1851b56390ebe22144783fcad6b2c861",
+   "label": "out"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0614_jpg.rf.a7ca7e836b24825b5d006438ecdffb40__0.jpg": {
+   "sha256": "a35bc076ec6feaca4564d2348999b78504a7b69ce1bdc1bcf6d4b394f1e25536",
+   "label": "none"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0614_jpg.rf.fbaa4cab7b09634e7367312fc22b3ec1__0.jpg": {
+   "sha256": "17e09e417383d1053d64b859ae4a6db21ae1dec9911092fd9e88159c78a0352f",
+   "label": "out"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0615_jpg.rf.4e513e0d8d0d0e2749abb90c131bb1d7__0.jpg": {
+   "sha256": "4cb6619a1fbadc6d540ed85fc31e89b1c91ee4ede467cace8309df1d7f941394",
+   "label": "none"
+  },
+  "train/out/rf_umpire_wide_2k5__frame_0615_jpg.rf.c4700dbe1295b33fa1d97f08ba5673a4__0.jpg": {
+   "sha256": "8f5bee6158f97a6dbae9dd496690bbb4d1feae60ff71f11e61c63047e50069a7",
+   "label": "out"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0618_jpg.rf.779eb770b06d2c33e44558366e18acce__0.jpg": {
+   "sha256": "2865c94454ac9c9c4c54b84070723f65c4a7f4b31e45d9e8eef4d0b0f20dabeb",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0621_jpg.rf.2fb167738bb29fb79b250be1f8a48f8e__0.jpg": {
+   "sha256": "5b055f530dd4fe31bec7f4c3519559feeed21556c5168d3de8f18a64a34a128c",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0622_jpg.rf.9640119ffe6ea5cf0ffbb124a17a8d08__0.jpg": {
+   "sha256": "9235318177cda4e415c99339594d63fbeb3507052eba833e6d061bcc3c30b208",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0626_jpg.rf.2a39e4022b0fa71daa11b0acfdba16ea__0.jpg": {
+   "sha256": "a899082da09f9ca4a1db6a23fc12eb75483e23b9c189e8c75f813d7cc391af3b",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0627_jpg.rf.9df4928f5f2488af7ed26133a3f94c50__0.jpg": {
+   "sha256": "83b0fee7a46cce9682bd403e9560b93985acfb955de2959f22ba577a71f09b6c",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0628_jpg.rf.e21fa83169ef5af0d6660dba3807f731__0.jpg": {
+   "sha256": "167daa50af3f916f288be817a97e839a70519e3e7afae9aa4f331496d049c1e6",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0629_jpg.rf.9ef5a47abf093e253cbd5a66ce2485af__0.jpg": {
+   "sha256": "9e1fcdcdc1e7fd9777c5187d4f28f147880cfee4d2215451469c2dcaa144040d",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0630_jpg.rf.e6081198f033a6ddcb0e8807c7fa999c__0.jpg": {
+   "sha256": "6aea64e0523d84c40313146a509fdadce38f5479a5261868279f26573c051504",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0631_jpg.rf.32c9c861207f4b5a031138fc3299e8b7__0.jpg": {
+   "sha256": "5d1afa566322e40dff91ee65ea7dd1c98eb5ceb123423f9ae2418e0e7dcb1c76",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0633_jpg.rf.0207bbf947b84a5fa93ae7fd9a7013e0__0.jpg": {
+   "sha256": "814d93fe89c3fc207c23b9256972206c7bae2b1b8fd76f8f8a977ca9d2428ad0",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0634_jpg.rf.be9b03647729f8c5e49d4bd2df6b823d__0.jpg": {
+   "sha256": "284128832222d963a03541770e53421e4edb037aaf760a962fe48649a5aa7cbb",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0637_jpg.rf.5ce3d6310044f2f17faf7341da28de59__0.jpg": {
+   "sha256": "39977ceaee17949e53708bea2d94df4ce353f13d567da0ba1966118adf490cf6",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0638_jpg.rf.91dab55d70f01f8287a49457a7c082b7__0.jpg": {
+   "sha256": "f3c1ece86d6881ad2d9e22ef9463344a03ccc56b04cd98ffb834e7c767ebd025",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0639_jpg.rf.46d6f6bb76827fef9e3fea6d7d89aa68__0.jpg": {
+   "sha256": "2ab35c2767c0d986adba6ba801d940b1070936ca6cfcda4be6824afe3e2562e0",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0642_jpg.rf.260614d36d9b652836a23d137a65ae28__0.jpg": {
+   "sha256": "d7350dc8280c9233fd3303c5c210294222d05769d0c7a49d285173298120c507",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0645_jpg.rf.7af47f3c739dea2c9cfb31c8ee332f6b__0.jpg": {
+   "sha256": "f13f801c4f6959b2ee47c218956f4bbcf0b7093f672642f679c8cfe038cb9fb0",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0647_jpg.rf.e321d1436c1ddb6977883d2593bde947__0.jpg": {
+   "sha256": "58cecc230bbe0cc17073ee4e5a5aa893d7eb3f5b0e922ed57f3e6a74eaa70a5c",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0650_jpg.rf.c6505d6a86591922f028737d3991a872__0.jpg": {
+   "sha256": "a095cbbaa7143150601a13cfe3cd2f9101a19e85e4d08d75f9af3a96a8446059",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0651_jpg.rf.322d4f54631e98e893526a1dc06ad6f9__0.jpg": {
+   "sha256": "46b3d47bd081e14f42203488f07c8355ea26638110ce9befa55daa8fa15e8246",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0653_jpg.rf.409548aa6fddb8b25e3e0d4ab62c57ce__0.jpg": {
+   "sha256": "f26b975d98c421e365a5b98f09efdfe18424e96b737421628c9a68903c583f19",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0654_jpg.rf.a7fca79bb566080630bcc0fbd16f82b8__0.jpg": {
+   "sha256": "f87038fabc811f1f1fd6830a0bf57fe35a0e2579fe1b4547f7fdd5afcf5f5843",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0655_jpg.rf.2fb338cbef28e3451615ea9f494ebd1d__0.jpg": {
+   "sha256": "af3fd58084d86712fe97702bcc9c4ec528049890a27ed163100c8c4709a479d7",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0656_jpg.rf.288497c2c70676f030655b2db9ef8013__0.jpg": {
+   "sha256": "be92d7faafd71966b453a3b5395f7ad7242ed0741a36c8cee972349df00d538a",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0658_jpg.rf.253ceff4ee2afe75c3ecf184ccc33ff9__0.jpg": {
+   "sha256": "c2294c8388a368aeff5b6d62c98e554cfa5e19d245c3492cf5904d75ea152e6d",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0659_jpg.rf.89cc4f11db47a9143d24ae96028b29ab__0.jpg": {
+   "sha256": "a26c562897147059cdb136e2dfdf401885699a91132f4fd121ed853a45540ae5",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0661_jpg.rf.af424bc159fc0107552be74d1bafe761__0.jpg": {
+   "sha256": "2427b8080a94413d0ed4e4984fd49afaa208ec564d93ece9256456d6f86966f0",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0664_jpg.rf.f1a05a6851ced08433257c427c8a643f__0.jpg": {
+   "sha256": "46a736d77013e526c0f691e95fa159bc14adc65d3862e5ef5d2af2ca4c4e7930",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0666_jpg.rf.19bed30cb2583cdee65661c281273fec__0.jpg": {
+   "sha256": "722740481e95fe6df6c9b568e4ff1c09596dcce31e0f5ba7b6d3bdb43ddca007",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0667_jpg.rf.4e9c5eeead59a11fdc6c891ac971f970__0.jpg": {
+   "sha256": "6a70b8ff9fa25ee74a3ffc919748c169fac3034d423d8af3c6ed50d61ba79097",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0668_jpg.rf.28c58bc37407ac3aeba556f64ce08e0a__0.jpg": {
+   "sha256": "df5ce59d58cf49ce06ede2d94c6dc8ef1454c6f1443f6d29ed999fd49c4d5d31",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0669_jpg.rf.706c15c039de17ef587ca25ee9265f66__0.jpg": {
+   "sha256": "a5350f495e535ca6224b5946152bf3a7ecccea6b54ff82de7c47093a2dd70c92",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0670_jpg.rf.b4e517d60797b8dbdd731391ba2e2c0e__0.jpg": {
+   "sha256": "7b47fe3c8288e75fcf2d5b5279bb01b2e8ba1e71aafae35dd076a5c324393487",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0671_jpg.rf.172f69b803dbcce9ba884b0a797594f9__0.jpg": {
+   "sha256": "b48a124cfae4ba2238009c0d6076fb0d61dd899a999f51ef761828b7711725b8",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0672_jpg.rf.70d3228a65eafdc8f741825a4416cd5f__0.jpg": {
+   "sha256": "d4b8c97c30d98d8a766e8968441706bf1388b7fdd1cb65fb53c4e93d456d2c0c",
+   "label": "four"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0674_jpg.rf.5683020fdffef699e69c5b3119cf9854__0.jpg": {
+   "sha256": "8d302fdfec9e305753cdf6af02bb3cbd9cac1f01c5389ea2b8b6b1d64be8cacf",
+   "label": "four"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0676_jpg.rf.1e02f4a3470a2e19af0b8c7f18942328__0.jpg": {
+   "sha256": "c138893645acdc7b20a8c877cd91759e2dd36237cf3ff7c4f76fda18d43f081d",
+   "label": "none"
+  },
+  "train/four/rf_umpire_wide_2k5__frame_0677_jpg.rf.606f14d55e3c182cc7887902d1c29cfb__0.jpg": {
+   "sha256": "05b7d2fdf9a94db8175d71c9cc71e39141f93bd19c1087d353aa5510eb940eb4",
+   "label": "four"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0678_jpg.rf.b7491962b3e3034dbcc140af331c5229__0.jpg": {
+   "sha256": "b55987a13ad245e0e7b4e2dcc6df416b0ac417409d960bdf3051a819e5bff7a2",
+   "label": "none"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0679_jpg.rf.b768c12701d612ead7e3b6e6567c8679__0.jpg": {
+   "sha256": "28242677c153f33c1907219887cf547461efda964163dd7b1b42f98c95ce8239",
+   "label": "none"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0684_jpg.rf.37491098e5c49e1ad2ba1f69c0392814__0.jpg": {
+   "sha256": "de51248a0d4ba117cbc78fc9940452771f70bf72348c4a8415460991c16bcfdd",
+   "label": "none"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0686_jpg.rf.e880258e7303dbd67429f0ab463fda4c__0.jpg": {
+   "sha256": "b5add42793c14732b239ce7e8a649245e377da0b6fb4bd419fbfd06cb6b13c2a",
+   "label": "none"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0688_jpg.rf.01107f784783f96a0f30825aa55e56b5__0.jpg": {
+   "sha256": "48e8ce76f5a7e6ee1510fc9aeac5087c5d4436afa6824cb7d04a59ae9125f03a",
+   "label": "none"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0689_jpg.rf.eb9652f83e2d746d79e9c7334941cd47__0.jpg": {
+   "sha256": "65ab81732f0126dce758216a9a2f0eaf30d15f608a4335e302d829943357cc91",
+   "label": "none"
+  },
+  "train/none/rf_umpire_wide_2k5__frame_0690_jpg.rf.2f3396b7c44e0e1fea032da384819c71__0.jpg": {
+   "sha256": "0d3fa2d4afe97d01424e1574cc509503146b48f1f2fa0da83eac659da28b98b0",
+   "label": "none"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0450_jpg.rf.ac9a79dd3e0f10b6182c7e39d2770ed6__0.jpg": {
+   "sha256": "424e0dfeb35c4515da07c713493b594b3a990857822c8a89f4780a6f99407e3b",
+   "label": "out"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0454_jpg.rf.5218a44b0b9b8dcc5e19cd597fffdc96__0.jpg": {
+   "sha256": "53e2c323ee8c0564e4c5c1dcb8be3b90a9e63d09bddd3c2e97d2f0758586f19d",
+   "label": "out"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0461_jpg.rf.02911c593e99c8f0a0d2680207cdfc3a__0.jpg": {
+   "sha256": "7da0f9dbee7ae93b2ab8c4d81882cb675f406d566fbd816422a5fb3233226d71",
+   "label": "out"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0463_jpg.rf.875801fd61cced5e6617cda59a2f1b57__0.jpg": {
+   "sha256": "8100de0a58042891ee363c39362f4a850a620be65d52857e6b023e80a60e3d1d",
+   "label": "six"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0464_jpg.rf.a84e616a20eda72c79bf1d658439932b__0.jpg": {
+   "sha256": "247f57fe0b5e5770a560758d9469a11a43b48ba386ffbf554cae920e798622c7",
+   "label": "six"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0480_jpg.rf.9cd0bf27fb4f3eb50b1e5fddc965d991__0.jpg": {
+   "sha256": "6a48034039355423d86cc1d09d0e403b7154068cf1c06e2599b02ff15d7b401b",
+   "label": "six"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0481_jpg.rf.b1c936a7aab7661d118ee9edacc3587e__0.jpg": {
+   "sha256": "8b870b78ed003980216100946e85e13c84415066635de4913527d08b8c71bbc7",
+   "label": "six"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0483_jpg.rf.465bb0f21f02ee84ac0f6599620e2420__0.jpg": {
+   "sha256": "31aeb4ba129547a0a3f07abbfc18cf26b2c30b36022d86c96c66fd2c9c4aef4a",
+   "label": "six"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0484_jpg.rf.e9ee79d065acbf7e8a82f81e65cf6d1a__0.jpg": {
+   "sha256": "96e9204c8168d9de6c5d7a5e2bb22020712c9961355757a8ad01734fdc5aa7cd",
+   "label": "six"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0493_jpg.rf.eedbad14cadb03b5ef443e1a8c32b40f__0.jpg": {
+   "sha256": "07da1f0ee0b43e5406ac0d21d62f034e919d97709349c5001822e2efd1aaac62",
+   "label": "six"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0495_jpg.rf.4c8cf35e7887481bb324b78959ff0963__0.jpg": {
+   "sha256": "d322089c0806f5a815562dd03f5c500c08d81afa088cb09a140b79b72ccbb519",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0497_jpg.rf.272e7f77d4d25185d15e99a337121ce3__0.jpg": {
+   "sha256": "7c173ff8aa0b6e057a09b619c7e626cdf0aa9f590246ebed7ee3481f56237439",
+   "label": "four"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0498_jpg.rf.77cbcb0a93812d8925e9f185034c5f9d__0.jpg": {
+   "sha256": "448650ca0f06e7762f8eae515b637e7b2f7d214dcb5876baf2f219efb8889786",
+   "label": "six"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0499_jpg.rf.12208b896fbb3b6a4f37e24c8400a26c__0.jpg": {
+   "sha256": "288ad1b0b6c9ef6315be7b2e66330f6960c6f1f617de61d09add79b545216e7e",
+   "label": "four"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0503_jpg.rf.df7e08112d518c5d919188895669a1ed__0.jpg": {
+   "sha256": "ddc5da3146cca750ca1a4c4e4e99b2d4223c62e434aeef6a21094fd88c877f3f",
+   "label": "six"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0508_jpg.rf.6de9d53bdf3dfaad97dcd30c39c6bd4d__0.jpg": {
+   "sha256": "d966f75c63dcc499508e6829b487e9062423a5f20d070cc29e859f06bb84ec22",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0510_jpg.rf.2c1e1e405ab7f872731ee5dc6698f0d3__0.jpg": {
+   "sha256": "ce230ed84f7e174960afa2e2dbed0486c6fc84c946a5ac4f1e13cde178a0345a",
+   "label": "four"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0511_jpg.rf.41be3c6135e0a845948b9f68e854c881__0.jpg": {
+   "sha256": "2f15bdb26b36326565e48ffbe8175601dc173a3e21833cb258d9e0beb72fae4c",
+   "label": "six"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0513_jpg.rf.2a2c6c734bb88407b9baa1f76e41bbfa__0.jpg": {
+   "sha256": "8a072ed4a770193804b5a7f4321d9b2764c5829cbccacc57bb6d8fbb886adbe2",
+   "label": "four"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0518_jpg.rf.1a6c144ef1df0245bf6cf1668682be83__0.jpg": {
+   "sha256": "c61252183be618abbfcb191e19b622163c6b0d55a8653ca04a6463bb2a53fe85",
+   "label": "six"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0518_jpg.rf.451a94c22af763358e8686a64a1075d8__0.jpg": {
+   "sha256": "7fe9e4b36ba0763b3288a8c097d6252b88a39f5b233dddc9542e01f37282cf56",
+   "label": "four"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0519_jpg.rf.96d7e2c76d953ced72086b4ba39dd219__0.jpg": {
+   "sha256": "60b183a5391363ca2501c6ff64c2732b07224b9a8b2ce302335e37cf18615332",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0521_jpg.rf.98bb0eb936ab67b5bd4da7790db84dff__0.jpg": {
+   "sha256": "d1650f75e4ee9d345e54a7a7c89f8aa4d18842427b9d8256d9600d40242766a4",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0522_jpg.rf.f60fb73453014339350699add9c5e145__0.jpg": {
+   "sha256": "ba4bd0b9beb5ea4432a2f5b9c274565b41268aa892d1e400905707a1ad43ec6b",
+   "label": "four"
+  },
+  "val/six/rf_umpire_wide_2k5__frame_0524_jpg.rf.e8c67e5659e08b6a0b88d2e5315edd8f__0.jpg": {
+   "sha256": "10eb8e45772f434e64153fee91d882a49b7675e0a0daab09873f154c596f3950",
+   "label": "six"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0525_jpg.rf.fbf7834532ec57d75adef69a5b19b642__0.jpg": {
+   "sha256": "ae6d527a0e69d4144c7ef26a3e5a1ffb3c56697352457c44e9c1c2e493ee207b",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0526_jpg.rf.b38ea9013f3ccdf5452fa125e2972ba9__0.jpg": {
+   "sha256": "0e8f8e3a8b5906c0508ccc5f3104c9fde3795363f6d1912bcf8ad2eea39da3e9",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0528_jpg.rf.1fa7b741e018a66d5e39caebbb78d9dc__0.jpg": {
+   "sha256": "165772375cf92e789b3f3f8607606aa4bd9799b8dfb25e82dd4d8063d7b70a1a",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0536_jpg.rf.0dda8387ee256948954f207446611d81__0.jpg": {
+   "sha256": "88e8796a2bbb9baa91c315443ec0a3a5d3d04082e4ed113c9c259b2d57965e12",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0537_jpg.rf.ddd6b22c62ae19471c42c124c9c1af1d__0.jpg": {
+   "sha256": "5a8cad5151a33625f5f1b3de1dc60e046704c032398bfbc839748e675441319b",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0539_jpg.rf.8bd79101fee56fd80129ef70c3558744__0.jpg": {
+   "sha256": "fe4754f85f4eae54ccd65baf70eac139dc332fa81b4e1d1ad83c94d91423f9d2",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0542_jpg.rf.4dd24a05fdd2208be654b77bc195c92b__0.jpg": {
+   "sha256": "a66071129b81876ffae01ac6a794a56f64d1b75df9b11bf614c10f478e9fe864",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0542_jpg.rf.d3230001b61573826f26c484d2cda9e4__0.jpg": {
+   "sha256": "75c11d2066e193976a3afcd3f883c09eeecf5e68706b9d642d7851ecce5e1685",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0549_jpg.rf.1044ae2225eabe50b96515a3bac9c889__0.jpg": {
+   "sha256": "9087f119ccb6b8d24b6fa92045e059b450025ab9ee775b6a0d55452a052f8b71",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0551_jpg.rf.02aa83f9d90b8ebd002d3e53405f245d__0.jpg": {
+   "sha256": "77c1ae268058e8c435ef70445ccc54f5b32f2820d1c34d91316e3c72b976aa5b",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0552_jpg.rf.5fdfa6fc835d02a36ad4f6c432c5dd05__0.jpg": {
+   "sha256": "ec40beee24a6a9fb2e641dfc9fd90e665908b0a97ca2eb40f13bab999c824b0f",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0555_jpg.rf.954147d2826f5af5c06d579a7e002fca__0.jpg": {
+   "sha256": "256ea105cf4937e811a0a3920bed8062115994ad9a516003bdbed2c49e8bfacd",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0557_jpg.rf.6fb59c083fcb08cb3d1f9fde22b89880__0.jpg": {
+   "sha256": "0de0d539470fe8f272a6848c162325ea44c3cb449dc9e30f4643165975ddb355",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0558_jpg.rf.1c13216a6b6320f1ce9dfbef5d30d0cb__0.jpg": {
+   "sha256": "7e43f0b2219a4e1e44cf92825a47b00b2905e9f90cd49a7e78121415886429dc",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0563_jpg.rf.be1c5295b8a5a71e11f1bed4e9278013__0.jpg": {
+   "sha256": "3daaeb6dac4f87776cf2138c4378fc1d81be2da30f602201ce30d0cf20ead24d",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0564_jpg.rf.e2ed276a07297870cfa604d4f9a5b8a8__0.jpg": {
+   "sha256": "67d959a206f9cdc82a32d65bc2e43cb0b8e458b58d320ed992463836831d9c5c",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0565_jpg.rf.3858fd8afbe1d55a0410e7e55b411162__0.jpg": {
+   "sha256": "dcecf90baf297750b481f779b436b99fe84f9288ddb7d022518b05dd179fe536",
+   "label": "out"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0569_jpg.rf.ecff6515e57cd6f399408ed1aff49983__0.jpg": {
+   "sha256": "3480aab5c62057b7cfff670b695461fd3434ced05b87403561221ea9f23c7caf",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0571_jpg.rf.d0dca50726e050585956b905039f622d__0.jpg": {
+   "sha256": "1bae9c9957d3f14fa4fbdd515bad9a0e9fb8f8876c2b48a46c9108ac56b1f8c1",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0572_jpg.rf.b6088f490b8741f1b7ae572a94aea5b8__0.jpg": {
+   "sha256": "cd24d2f7e530e5c678ddc7fae5d3a928bb396a706f803c2a2b8894ba84d6c518",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0574_jpg.rf.104bd6311c3b80d5b02d5c4140b00551__0.jpg": {
+   "sha256": "c15003cc705760fb541419d0011b5da86e013ca94d9d53d92dd5a695b0e53cf4",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0576_jpg.rf.8dc1d7dd978fedd8ff7ee057e301799f__0.jpg": {
+   "sha256": "cd8f31bfd87b8131cdbbb2ae5ebda77310bbcf3dd45ea3939ea73abbd221fa6c",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0576_jpg.rf.ef194f140b2848336da5ce821cc29c56__0.jpg": {
+   "sha256": "88068fe752e6d474ae9a6425ed3ad9a906ff8a80ae0d1a2dd8d67c8f5d2af2bb",
+   "label": "out"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0582_jpg.rf.f8be629a3778c5df1ca17df92213fdd1__0.jpg": {
+   "sha256": "357e0a9486e73261c0dbfbcb663342a23ce05bb0c9db2cefa7ec858a3d72ba82",
+   "label": "out"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0584_jpg.rf.8858f8ab63a60c18365ab70bb4b66b74__0.jpg": {
+   "sha256": "06f49138109ed28e765ca46949af667ca4380e50c7b175c03ef2c9132171619b",
+   "label": "out"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0585_jpg.rf.b8caf3a0f2d4f3641ccb686d644cbd3a__0.jpg": {
+   "sha256": "70e35d2830a634fa25141f4f6101c797d21576240f43790bd79e0dbf8dcb19ff",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0586_jpg.rf.3991c96ff911ba77f5c4e81f7bfffcc5__0.jpg": {
+   "sha256": "f856c2d993683f7434b6c67ab526644d6d42a4bf4b691d5af9f696aa31101985",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0589_jpg.rf.074a6c2567d7d0fc5ef9633d27aa6a43__0.jpg": {
+   "sha256": "b59c23a6c3ec2024990744518b96e9ec5d8181406d5b2ba335515e6b9b2714a0",
+   "label": "four"
+  },
+  "val/none/rf_umpire_wide_2k5__frame_0591_jpg.rf.62dab24037f9ed502c1efbc35ff08346__0.jpg": {
+   "sha256": "4ee67b3fba02c134cfff03c71834a9f8e91f2144581e95db5626d78fd7de06d8",
+   "label": "none"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0592_jpg.rf.30384422d60e3fa4c164464e6b495409__0.jpg": {
+   "sha256": "ab841bc3ce86488158f39ff6a58d241f74ee25df23540449fcad9c9fdd77e810",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0595_jpg.rf.d28b77957f7d8a31f4cb3cee507ad5d0__0.jpg": {
+   "sha256": "82f52ec0b49c0033bdd23bd6ca97120e2e7e35847e14f26390478e24097ae034",
+   "label": "four"
+  },
+  "val/out/rf_umpire_wide_2k5__frame_0597_jpg.rf.0cb93af14276630c7cef25eda0a785b9__0.jpg": {
+   "sha256": "68b64087117bea19800b6ff3507edb064e4fe72c321eb68778f39d2ed174b98e",
+   "label": "out"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0597_jpg.rf.bebc341cd17bef4e0fe9d5192d80430e__0.jpg": {
+   "sha256": "04d37ed85379438eb6a0583a855e81bac03ec86c66c4a864ddf5fd47b0969ce7",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0598_jpg.rf.eec6568b846d9cadc1f3d0a99019faa7__0.jpg": {
+   "sha256": "1d4d0e4d7b685c0b2e185364501d2c84ef29e1fd3215b36076804fb5b9c3faa1",
+   "label": "four"
+  },
+  "val/none/rf_umpire_wide_2k5__frame_0601_jpg.rf.0e617f7e381655b6a3ca424f8bcaeafc__0.jpg": {
+   "sha256": "0d89f65d81866115ffe44e40aac3729a51b3d7ef3f8289d0c138b9543428175b",
+   "label": "none"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0604_jpg.rf.9a925c74eb379e75bf34673dc4f4173d__0.jpg": {
+   "sha256": "4b9f0391ff9eaadda3151703a258f34a0aeab275b81c240e6a6647756b26044e",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0613_jpg.rf.d1516dfe0958e9d6d19467f72b84d080__0.jpg": {
+   "sha256": "2a3d5ca2aa8514e7242bbeb19f60f1b083bf7ba97d13654518ca8ecccebf180a",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0617_jpg.rf.a90cd32a6551f20dace5749e73d1721d__0.jpg": {
+   "sha256": "7194430ce11aa0e69020df55d7ddc30eda739835b61b8b77232048545abb787b",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0619_jpg.rf.606a7c58a09a6482094da145b6f34cd9__0.jpg": {
+   "sha256": "7c999c455b33fd2e7829e8db15577576791d3a2233a610d93e02f1d1fcc25638",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0620_jpg.rf.5c1ae1a9d5f8ae7dd8cdd385e37db0ce__0.jpg": {
+   "sha256": "2e544baaa6946c75ad6eb3d98949c0e298d36675e32396c0636804841176bd27",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0623_jpg.rf.7e65b85febd5ad98d2f178cbdebe3333__0.jpg": {
+   "sha256": "f72affb0b2fca180d6a8e70060bfd055f76d80bc7ca5228e2fd162711ea0f271",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0624_jpg.rf.34439e95c628d28e2c936ef292cc4334__0.jpg": {
+   "sha256": "83b9c983c88b1e4bec8f67b7053de2f8884787069067540bc9b958eea1ef621c",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0632_jpg.rf.d18a7089a48239e837c9187bb3f1f1b7__0.jpg": {
+   "sha256": "08ab37d46dfa869fed01b2f950a21c3ac5d1fc258877fa5cc94c5481ed5096d2",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0635_jpg.rf.93eae96ed68af060b4dc66a07ad72f45__0.jpg": {
+   "sha256": "43b0c674054d7d06da35ae42acdeb052ec4c9b806e4b778f700782dcb8df5f46",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0640_jpg.rf.72712ae0c6315aa9242ef7c77613988e__0.jpg": {
+   "sha256": "3e67242847b85e8abca9770bbae65585e52a8d724b5c045984b599f5f1281236",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0641_jpg.rf.ab14bd43993e8de163407ba6e36869c4__0.jpg": {
+   "sha256": "829fe7051d97b67d87b404c41def156a18befb117e0393b1b8834defe4cd9149",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0643_jpg.rf.d6b54f44b5dbf08e889abb14fca19630__0.jpg": {
+   "sha256": "566a0c919deff8e76dd862d3251c0a752038ca6816617941566114262695f07c",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0644_jpg.rf.d058a632194f815318fa687627c3cc3f__0.jpg": {
+   "sha256": "3761ad3b507a79a2c8d2ab79cdc136411332a1bf82ecd6e526bc50ff3560e8dd",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0648_jpg.rf.d5f33a303bc3b5ea72046f4a833409f1__0.jpg": {
+   "sha256": "679795e7dbb1c4d71ef318cba44f50cdebb12d49bbf1398e743b627e368039af",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0652_jpg.rf.ca59687962743dd02e35079df519d61e__0.jpg": {
+   "sha256": "85d2c64e050432544f2c67f05ff129fc416f7ac7550a6164ba9dd32173830716",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0662_jpg.rf.ec269249a5d5b39297272d172f911dcd__0.jpg": {
+   "sha256": "890a165ab8d37b8c9912f393655b2ce01320e13a6f0f177a48572a02fe5e3801",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0665_jpg.rf.67ba019721c2709095679b5033b68af5__0.jpg": {
+   "sha256": "f5250d79a66c37d076b29283bc5e97ba6dc34c6675dcb1496162c9a5913cd53a",
+   "label": "four"
+  },
+  "val/four/rf_umpire_wide_2k5__frame_0680_jpg.rf.07287289654fccd87faeaf6c89b0bae6__0.jpg": {
+   "sha256": "2dc7532b554bd8f9c691273396ac6992f2217effbf31ab5389815c2e927ae9b7",
+   "label": "four"
+  },
+  "val/none/rf_umpire_wide_2k5__frame_0683_jpg.rf.14465f99146a2e09b9e1bea415b1a8b4__0.jpg": {
+   "sha256": "3eddc55c7f0cba2ce2885b95e7ce979ab6a97454b87aa13e646c3034c32b57a7",
+   "label": "none"
+  },
+  "val/none/rf_umpire_wide_2k5__frame_0685_jpg.rf.aef8a599b9ce83a7fbb897273ddee425__0.jpg": {
+   "sha256": "21a00e919498d0deaf4e08c4d62c0f8b8ebaa6cb7c0504898976ad2e5703ca9e",
+   "label": "none"
+  },
+  "val/none/rf_umpire_wide_2k5__frame_0687_jpg.rf.0b011396dadf219850f5540d3c55aa14__0.jpg": {
+   "sha256": "d762f8f794e309561d759d9cb5b522ee0d82c3ecda03ed7ffe6920db70df8b07",
+   "label": "none"
+  },
+  "val/none/rf_umpire_wide_2k5__frame_0691_jpg.rf.a89076de80cadb131442da3f028f3a44__0.jpg": {
+   "sha256": "930697cdabbf3aa724325b24b264a4c1c088379fbc545bfcac968cb3e50d0c48",
+   "label": "none"
+  },
+  "test/noball/rf_umpire_gestures_zgrrr__No_Ball-20-_jpeg.rf.ac5eaf765db942f68d08c77bc3625df4__0.jpg": {
+   "sha256": "a8e8ae04f07e3e937dc6ba910f188788b8c894375f7382ebac29a8b28e027280",
+   "label": "noball"
+  },
+  "test/noball/rf_umpire_gestures_zgrrr__No_Ball-9-_jpeg.rf.dd31df947465ea27019c4f8628e62333__0.jpg": {
+   "sha256": "b63e75342365d94db0a4a8122771e8197d462cde3c040b0791bdaf462a445022",
+   "label": "noball"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-1-_jpeg.rf.5540c21784e157e63f799a41a29abebf__0.jpg": {
+   "sha256": "ad855e1fc895174dc830951b1201c5c23700d644c97a40e1706a0ecfe0be3e49",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-13-_jpeg.rf.7c2bbbb1c01623f71f18bde0175a1802__0.jpg": {
+   "sha256": "dc2e81b89fff084102f2fbee42bd0e5f2e94082db9d3966dfe69bc7f3110a33e",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-2-_jpeg.rf.e0c53345debd39737835a31777520d38__0.jpg": {
+   "sha256": "52ed9de02c01ed654d5d215e9c211025a1c7bd12382c87c0de3b0b609bace867",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-3-_jpeg.rf.ce9dc9ae0487e5ab22d13cf87123ffd1__0.jpg": {
+   "sha256": "81a0b3a5efff04ad3201f532d175f13a9492a6008c130c81170e034f1d3ff7ca",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-4-_jpeg.rf.6f0cb0d4d7acbbdc5158fb9b5054e729__0.jpg": {
+   "sha256": "23e3ed14539fe45dec7d1e8e0831cce6278e2e47d8bb23e9929ae0ded8d7d26d",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-5-_jpeg.rf.2e4ac299dd8f0a261d44a8b104f6253b__0.jpg": {
+   "sha256": "f17603dcfe543a9f7b9d48dcef3feb36fc499071a87a2de90f0d8fdfb6370874",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-6-_jpeg.rf.1927a57ed53cc6541a5f2c8b3fb5e663__0.jpg": {
+   "sha256": "08049e5e601e3a36254ff47f3670ca2c0cb5f68cab60ee30cecb4d9480063055",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-7-_jpeg.rf.a68fce707a495a17b74dd350deadbd42__0.jpg": {
+   "sha256": "5b317d47aa6c874028e914f38724e4820a51a1bd750db8508bdb7205beaa18f4",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-8-_jpeg.rf.27e006649c1fcf6d4444dea309fdfb52__0.jpg": {
+   "sha256": "ff0198e5bc97fed4b0c1a0ac21963d8ec278fb5ba72824eb6fa2cf5f48fe2f37",
+   "label": "legbye"
+  },
+  "train/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-9-_jpeg.rf.f2286c4450fe4be7af8dd4bcaf1f502b__0.jpg": {
+   "sha256": "939fdbd7a794157df0a0eced5bb1f64703d501b03939202ff6a69810e86fa820",
+   "label": "legbye"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-10-_jpeg.rf.536a322c7450089876839249b7e58f45__0.jpg": {
+   "sha256": "d1dab6c49ece0495eb3b95306348a7e8f995ab15ebe21b5771a3e5d41d02e7ef",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-18-_jpeg.rf.aad2e2e3d7f5656016e1d3f12d891a46__0.jpg": {
+   "sha256": "c2108b41a24261b6d7945158588c5b31abb92fd8c5c3471a607259d3093c1703",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-21-_jpeg.rf.52f386e422b09fddea1efca650053cac__0.jpg": {
+   "sha256": "ccea32674b389d2ed9e90c5a03a7407fe0b137b816a92afd50af2cec538d3f19",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-3-_jpeg.rf.1fb06abefa19a71183a0d23cce3e147c__0.jpg": {
+   "sha256": "2748b22f553a24798425d5a194cb31b1521b1acdeda50e5ac404f9d16a2e3a41",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-32-_jpeg.rf.12803d07127560d521678652caf410d8__0.jpg": {
+   "sha256": "1c3d0e5c89c5ffad6dd84e16af431d0345caffdba44797987e4fbc9dbebaa2b0",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-35-_jpeg.rf.03b20ee2929d7e3b055132050734dc00__0.jpg": {
+   "sha256": "078f24ef1d2da50835d349103e4300fcc987ea938aaae60bebc062076e797356",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_zgrrr__No_Ball-8-_jpeg.rf.6f23a760aed4562812e2bbda3ff1b45b__0.jpg": {
+   "sha256": "ae86244acdb64931bce1618645a01b55b6e4ff4ed0f2326bea028f80b24bd3cf",
+   "label": "noball"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-13-_jpeg.rf.d4d69fedaab8cd09ac71bc025fcacf14__0.jpg": {
+   "sha256": "d4424a12755cc8d985bd8bde8566ef2695f1930143f93f71923724eebe149004",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-16-_jpeg.rf.a2ba1dfe05e3c6280c723be1b6a14a43__0.jpg": {
+   "sha256": "740ce205898e22472e8142e0a3a9e4e08b7dcfef01e32df3824eb7fbdb612a40",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-24-_jpeg.rf.0847e9c0e483dbb5ceaa1f142e81a5f4__0.jpg": {
+   "sha256": "7093e17e2630af90fa7fb62f9e5cf47465ce8a3df30dee6df571599772095a08",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-3-_jpeg.rf.7abab9ba8aa9622fd0969dbeab905ea9__0.jpg": {
+   "sha256": "e5226fb3c174a2c49539c803dad48aefaa972fd69b5dc4709802ed202498ca91",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-46-_jpeg.rf.32b885baf4d3843d769efb11b8e36986__0.jpg": {
+   "sha256": "e7d2259fb4d01b6880180506144cb364f2ffe5ce7da73d12d5e8b4302b060719",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-49-_jpeg.rf.936cfba57ca89db3c69c471c0f1c2c85__0.jpg": {
+   "sha256": "9bde09479b636394728a02aee2e091691fff9b59668de388f7a9e2694a3fd390",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-50-_jpeg.rf.e067817343e5dbc4e687fdbc16285e70__0.jpg": {
+   "sha256": "0345bea38a59d96072841edc17d60e0471be4b19e4c9ff0022279fed09e1ca23",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-8-_jpeg.rf.874452f0d8e93cd3d637e014f5cbe243__0.jpg": {
+   "sha256": "a1ff852a731383e836cb1fc69a776712a69d39ce45df937873614610733365e4",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_zgrrr__Wide_Ball-9-_jpeg.rf.f60a9469a8310a6af031d96bf483d131__0.jpg": {
+   "sha256": "d83af36af91f86d130b4856cbe178758b042b26f86190600b6afdd3b2c9c4b49",
+   "label": "wide"
+  },
+  "val/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-10-_jpeg.rf.722bdf2b1c273c139cae8cbb789479d2__0.jpg": {
+   "sha256": "53e0f9d0c9cd67e2bcfbdfd6fcd24b8863bb0ae34e907ce3a3071db6e0072894",
+   "label": "legbye"
+  },
+  "val/legbye/rf_umpire_gestures_zgrrr__Leg_Bye-12-_jpeg.rf.5b7e878ecd6d5eb2818e77dc65bf9b2a__0.jpg": {
+   "sha256": "0493675c7f8689fb59c541fb1f4ef723937c8160a8b3bd6381d435f747ed882e",
+   "label": "legbye"
+  },
+  "test/none/rf_umpire_gestures_6brud__no_action_60_jpg.rf.ebb0acb72930066ba181947add7b19c8__0.jpg": {
+   "sha256": "cceccbeb6b03665afb4db316802dba53ecd65fe2d1a182697f7a1e6d921f1099",
+   "label": "none"
+  },
+  "test/wide/rf_umpire_gestures_6brud__wide_26_jpg.rf.0db5b719ab80d9e496c2074dcb16cbcb__0.jpg": {
+   "sha256": "af009a373b66bdf051221641e78421d5695e35959428730fd0490a2e3c7ef764",
+   "label": "wide"
+  },
+  "test/wide/rf_umpire_gestures_6brud__wide_53_jpg.rf.d9ad1db2d1b629348b99c3391748c869__0.jpg": {
+   "sha256": "0ce56b3469e454010452735eeecfdc63b5d6036873c0dac2b766966685405862",
+   "label": "wide"
+  },
+  "train/none/rf_umpire_gestures_6brud__no_action_22_jpg.rf.f665a49f972ac569023d38328324a555__0.jpg": {
+   "sha256": "c5f3f7e80e76c32f82f6d7425ff1ac13ad726ab28c4376a190ea5dab6e8d962e",
+   "label": "none"
+  },
+  "train/none/rf_umpire_gestures_6brud__no_action_26_jpg.rf.92ead4aad44bce8d0409fbeebbcd437b__0.jpg": {
+   "sha256": "9abe69c187df1fda143e3ce8b215396bb0f3cb5e2c04b55765dab4b4b8b3284d",
+   "label": "none"
+  },
+  "train/none/rf_umpire_gestures_6brud__no_action_38_jpg.rf.121fe45f6675d41ba79a31af6ab60d30__0.jpg": {
+   "sha256": "e9d9ea45659425eef3f3b04bc4b91936475211b574fdf1618ea1db61bdee95eb",
+   "label": "none"
+  },
+  "train/none/rf_umpire_gestures_6brud__no_action_42_jpg.rf.2144c4fe87be0decd1736ae2658e7b98__0.jpg": {
+   "sha256": "da12615780e35b9c57ebd63582b4dc65cf03fbf88d099380897ebd8c60636d56",
+   "label": "none"
+  },
+  "train/none/rf_umpire_gestures_6brud__no_action_56_jpg.rf.98459cd0a574640c3862838a60d5e36c__0.jpg": {
+   "sha256": "9eccc8c3304a6b9c4138e920fca479705df21c8e5ce5b46357e17b93c38899f1",
+   "label": "none"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_29_jpg.rf.11e7c04b9ab7372aa1fec09d43e7869e__0.jpg": {
+   "sha256": "05e9adf8c36dbf1d42fcc54f599a4beddfddc89bdc66b233d74a5be49654fd64",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_29_jpg.rf.b04340791ff3a2466b5fe5a11cbad6a0__0.jpg": {
+   "sha256": "2ae287da473fdd370dec16164a16f1a4f982dffb2a33cf1597427ef23cfa2510",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_31_jpg.rf.f36ddf41865600d040a9b734863aa839__0.jpg": {
+   "sha256": "c727e7bfa968aec5af881986a82aa2e9f05fd96d2f6ffc4c6144470240a609d5",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_35_jpg.rf.2eef54f93c4130aeb746a9b9e332fd0c__0.jpg": {
+   "sha256": "51e0692ee7944c857cac6e369dc15126799e121a3795b11bf7d88dd7b50b1c31",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_35_jpg.rf.31867ed243402511b83f34e499ab125d__0.jpg": {
+   "sha256": "3f59a5e3f1d64b196afb80784232cd2ded9497fe48df4aad96facfb0df5cc383",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_44_jpg.rf.e31d6f36f9c120e0b26d55c30616344e__0.jpg": {
+   "sha256": "9619cb3b89b112e52b5b37de5ad5598288e68a6d765ff889534c8fc35efa6c34",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_4_jpg.rf.38975980a6e1d0738f6f3993f43e0330__0.jpg": {
+   "sha256": "99884659502b65becf382260fe87936fbd2e1894e9c98b8659f0df6d0b335f21",
+   "label": "noball"
+  },
+  "train/noball/rf_umpire_gestures_6brud__no_ball_4_jpg.rf.3be06659b7b42660151fc1427928442b__0.jpg": {
+   "sha256": "82462371f62f3071884bea133431437539358049e9a76063c17cfff49f9d2942",
+   "label": "noball"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_12_jpg.rf.3a079b11d3941d0a8c09dc22ba4dceb8__0.jpg": {
+   "sha256": "fdfa969a61bde11c6831c27c4cb9ad17d34cf0724c6fb1a8f24415e2a7998a48",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_12_jpg.rf.a1e8cc61290d989c50502533ca6ae475__0.jpg": {
+   "sha256": "401d07aa5a000c064d7b41cac3b0b0844a8f6435c43d9b2da3e9b150a888f522",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_21_jpg.rf.892cf15ead658c64c274f81f2bea84f7__0.jpg": {
+   "sha256": "3babc3ccf4b387343f7c5b2b1f3b938b9535427cce0a00ffc64c5610921e3418",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_23_jpg.rf.34fecc901a92785e19800ed71745de4a__0.jpg": {
+   "sha256": "e11e3c4471aaa4114a9ce89c11ceeee05b0088aa128a651c388141fb203ef93f",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_23_jpg.rf.dde74ae98b9b082b83748ee332fd054f__0.jpg": {
+   "sha256": "0f81f8c7a3fe4425d40551aa3aa2ff71a85618ba4dd29c36cd1bc13408c361e3",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_32_jpg.rf.7b7fd646ad0a866c5abdf23325d4332f__0.jpg": {
+   "sha256": "a6c9ec53493a20c4d4ee4b37bb5660538d76fc29728f20d6b1ea5ecf07be447f",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_32_jpg.rf.b7bb73b95e9686657431e88c4d052c57__0.jpg": {
+   "sha256": "49550de5a268433d59c4400af3cc05ebc65532e7c7570493c5c8949e50db3340",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_40_jpg.rf.42eaa466b642b9916400afecb16d9970__0.jpg": {
+   "sha256": "10bc1e0001b60f329a5b9e90b6f60ed49b7e2b850b01da3dd5caebd417bb320f",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_40_jpg.rf.e7dbdace729144b36ae19b244d5d53f2__0.jpg": {
+   "sha256": "c6225abd5034954b5e82e280cf2f156622bc09da1e64514150260032c261b93b",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_42_jpg.rf.4526097e9b2ed898759e29449ff3436c__0.jpg": {
+   "sha256": "d8d31d158e4adfeb43df4586bb8e8026f8f3deb9faa15262fc18abdbb21d9e76",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_42_jpg.rf.48a35dd455edc2a08d4c97bf77798f30__0.jpg": {
+   "sha256": "66a37f82b26e8cd4f321b7bdd404fdfcaf3d3c7a1362760694139484f38800e0",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_47_jpg.rf.45903713df42d21aa882d596a04724f0__0.jpg": {
+   "sha256": "f6bcc5705f245bd111a0dd45fd8be7098da77d7319db45bd9f8849bbc2e39d9c",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_47_jpg.rf.5ca4889f05a5c5cb294f01520cfde029__0.jpg": {
+   "sha256": "43b11507053aa05bc76ff5cfdf18757901bf5fcad1b305f9282703fc45b91929",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_49_jpg.rf.06596fdcb644a0013e8640bb38a22f6a__0.jpg": {
+   "sha256": "016858de3ec6bb9292436ce8225e18ff1b8973fa5b95f02857917804b4537667",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_49_jpg.rf.c6b23d52710164aa3c4af818ec7570f6__0.jpg": {
+   "sha256": "92f7b7daacd8b8cd2a1d056fcf1e9ef20811806ffbb91e80d2f91d57f787e4ff",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_54_jpg.rf.261e6cef9f29820fed5225567880cedd__0.jpg": {
+   "sha256": "d958086285eb15951f8cf92092027602ca07f3cf32ab6e96210b0ccf25f583da",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_54_jpg.rf.e8bf9c50e0073ed404d6626aff699786__0.jpg": {
+   "sha256": "e6d02d7495dc55c67ab4e0ff86b4460d1a802b5d8d01afe25fbbcdc2e2b32413",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_64_jpg.rf.21f25b7f711cdf265afc8aa4b60598d0__0.jpg": {
+   "sha256": "5da9392632ade4535174e44025375c5c611b56176be412e41a5b208e89e6feac",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_64_jpg.rf.38aa5fa4bb5b8a9de42072adeafe7953__0.jpg": {
+   "sha256": "ba7ef11ef325f821d0fd0a38aefbd481c4bdf398bf630f39f613058c447fc418",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_66_jpg.rf.0d1e51a3345446a4c030a4f30574d21a__0.jpg": {
+   "sha256": "f8cf8a5a667691307df1591110978c9b29cea6769f6a74c83245a76380eb260a",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_66_jpg.rf.fe43c16441a769db93f38d54a91921f6__0.jpg": {
+   "sha256": "bda9b57005b2db7c1794852303c7bba1993a9edd281aa3743bad433e81a4c418",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_72_jpg.rf.a057bdbea5dbac32aeb9b7f6229c2d45__0.jpg": {
+   "sha256": "59daff989e532189926c466f0f64b69d0b7e44d0da47cf5f66844b5edce8381f",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_73_jpg.rf.39a281ed0a6507e3b9439d286a723e49__0.jpg": {
+   "sha256": "89eecf706ad7f3dcd91170eb0bc6169b92af0f19093ac926bc985342b4870954",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_73_jpg.rf.aca079082c5428d4ce458b2e186b46ea__0.jpg": {
+   "sha256": "605c2de938977c103ace34324a5e6aa919634e27c5410a58f29d2c51cb752f8b",
+   "label": "wide"
+  },
+  "train/wide/rf_umpire_gestures_6brud__wide_9_jpg.rf.6ceef98e4226f0ac462902bdfe1f64ee__0.jpg": {
+   "sha256": "c39f7a140c6710a8f0214fe1c343ecb5244cd75cfabce6f8930a4b8207fdf0ef",
+   "label": "wide"
+  },
+  "val/none/rf_umpire_gestures_6brud__no_action_17_jpg.rf.89f7ab4d67e739a1b09546f220cf0d9c__0.jpg": {
+   "sha256": "184e8fbde917a69fcde1774ab58a837fa17585d3003a8039bd01118ba3500424",
+   "label": "none"
+  },
+  "val/none/rf_umpire_gestures_6brud__no_action_25_jpg.rf.d4c48a019004085149c83cae58d83436__0.jpg": {
+   "sha256": "9db7c91023aca8261837108d9fc0e4ac8857dbc8a1065133492737f3c92c199c",
+   "label": "none"
+  },
+  "val/none/rf_umpire_gestures_6brud__no_action_49_jpg.rf.7c59092318b6e96b7a356a83e60fe2f4__0.jpg": {
+   "sha256": "f54825bb7deada9cb55cb5e4d3fe2c2230517e290d33e434e893adbb3ffd5550",
+   "label": "none"
+  },
+  "val/none/rf_umpire_gestures_6brud__no_action_70_jpg.rf.1d48ea9df80595ce531f6e4800c5a44a__0.jpg": {
+   "sha256": "4cfa735fba56a91477d4a01ff735ed6ddf18f894a5eabe8364e84cdc8c550553",
+   "label": "none"
+  },
+  "val/noball/rf_umpire_gestures_6brud__no_ball_8_jpg.rf.6dc897e1a9580a950555285f0f11b5b8__0.jpg": {
+   "sha256": "c6c44275d97ee0eab4d47886b4ba9cb7e903ebd14ab7f54b5abdac99e4d3cd06",
+   "label": "noball"
+  },
+  "val/wide/rf_umpire_gestures_6brud__wide_22_jpg.rf.3002d46851246fe3d4ccef6c455a0dd1__0.jpg": {
+   "sha256": "02b4e3525ec351310a4494fac17194746720683b7352e461e38b7bec38a095f7",
+   "label": "wide"
+  },
+  "val/wide/rf_umpire_gestures_6brud__wide_60_jpg.rf.22dad20689b5594020722ef66718679e__0.jpg": {
+   "sha256": "f628f452466614c17fa6d80258d3ab772849d408db951036b915056266184397",
+   "label": "wide"
+  },
+  "val/wide/rf_umpire_gestures_6brud__wide_63_jpg.rf.526e846ef4e1c83b9c88f942a9ca1feb__0.jpg": {
+   "sha256": "7bad4a5e5f967f5b79d927f2ac8be5da70cd72bb19162fa17cec8e0d0b0bd9ae",
+   "label": "wide"
+  },
+  "test/none/rf_prabu_umpire_action__umpire_96_jpg.rf.f1fc5ba2a269ed4feb9368caa4fd8e9d__0.jpg": {
+   "sha256": "3d7f1cc53d327c18d42464a4d0e956937a5f4820b626893f3d2dade2d70976cc",
+   "label": "none"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_107_jpg.rf.0fa0ad4a805c25c4c54f8e6e18f7b786__0.jpg": {
+   "sha256": "9739c8a241e8c36e9e2bb4440483b7cd94751708ca43197f8f96933ba09082c6",
+   "label": "noball"
+  },
+  "train/none/rf_prabu_umpire_action__umpire_107_jpg.rf.0fa0ad4a805c25c4c54f8e6e18f7b786__1.jpg": {
+   "sha256": "105180bbd6e8022e8858d7cd643c2636c7de932a707c093e7bc8a173216b2d8b",
+   "label": "none"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_107_jpg.rf.0fa0ad4a805c25c4c54f8e6e18f7b786__2.jpg": {
+   "sha256": "2a9c6cda9cdbd627f491e303c32ec163782a92793c936b12f73e503925c84514",
+   "label": "noball"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_107_jpg.rf.0fa0ad4a805c25c4c54f8e6e18f7b786__3.jpg": {
+   "sha256": "7f0c2413bea548c27770b06988fa6b08c47a44c4908dad16cc5e4548692638a9",
+   "label": "noball"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_107_jpg.rf.dbb71323ac3304d4b2b8b819112f0e05__0.jpg": {
+   "sha256": "c4974b76b39cd421dd40de7fe1e60cc815a4fb4d99eef5d16d737d8a33099123",
+   "label": "noball"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_107_jpg.rf.dbb71323ac3304d4b2b8b819112f0e05__1.jpg": {
+   "sha256": "42ce701a6c8d9724ce7c9a836e6b7940b0b11714ad753b8959febd5c349938b5",
+   "label": "noball"
+  },
+  "train/none/rf_prabu_umpire_action__umpire_107_jpg.rf.dbb71323ac3304d4b2b8b819112f0e05__2.jpg": {
+   "sha256": "fd03af4db3b47bc2bde965272134f47182b3017f109d396bb0cffb9b1137a79e",
+   "label": "none"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_107_jpg.rf.e13976b0a2c0a57408657778c8da388b__0.jpg": {
+   "sha256": "bb7f71188cc65470e5699b840207167c41ebf1e01a10e3943c7b94b2de85ecbe",
+   "label": "noball"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_142_jpg.rf.8bba1502a655aac21be69c7086b280b5__0.jpg": {
+   "sha256": "4da63642066dd1e4a6ee499278ad0bfcfdf66bf80ae8ecb5dd534eb7ecc29459",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_142_jpg.rf.8bba1502a655aac21be69c7086b280b5__1.jpg": {
+   "sha256": "62edc89555a825dc76dd44cc19e9c819472edff57a315ec90f9696dc61b484a8",
+   "label": "wide"
+  },
+  "train/six/rf_prabu_umpire_action__umpire_142_jpg.rf.8bba1502a655aac21be69c7086b280b5__2.jpg": {
+   "sha256": "621098b8e2bed06e52a84233c0efe9f2ba0f0e01b846eca37e4ff9d56d918edc",
+   "label": "six"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_142_jpg.rf.8bba1502a655aac21be69c7086b280b5__3.jpg": {
+   "sha256": "b77cf7c8fcbd957bb6ff65fc533c68b2edc01e65d36a0f8fa4a705c17df9d1f2",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_142_jpg.rf.f6ff0e7fba2b47943adadd95231fc2d4__0.jpg": {
+   "sha256": "696ceb5710055d626e984aa2ebc25a737e34158b2be81798ed4ba3f1a57313ac",
+   "label": "wide"
+  },
+  "train/none/rf_prabu_umpire_action__umpire_142_jpg.rf.f6ff0e7fba2b47943adadd95231fc2d4__1.jpg": {
+   "sha256": "c6db501a8ce549c175e791ed9b829866d539e4b5d023cf98ae5d5feb72f88de6",
+   "label": "none"
+  },
+  "train/six/rf_prabu_umpire_action__umpire_142_jpg.rf.f6ff0e7fba2b47943adadd95231fc2d4__2.jpg": {
+   "sha256": "129c13ea68d55d579a2660b0820ab7fe3dbcd0e35e12dc78d17039400f19f32b",
+   "label": "six"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_142_jpg.rf.f6ff0e7fba2b47943adadd95231fc2d4__3.jpg": {
+   "sha256": "cd143b6ea9bfbfc60fb1980e11b0066eab03697d1e046159788bb758ee1c2716",
+   "label": "noball"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_142_jpg.rf.ff0425d71b0bce1f656bd341b809243c__0.jpg": {
+   "sha256": "016858de3ec6bb9292436ce8225e18ff1b8973fa5b95f02857917804b4537667",
+   "label": "wide"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_78_jpg.rf.36065abb814c24a2c621e7cfbfe06f67__0.jpg": {
+   "sha256": "b5eaa9da2988d0dcf5a0a8703c8e942dc5111a41f80a810af9842b243629ae6f",
+   "label": "noball"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_78_jpg.rf.36065abb814c24a2c621e7cfbfe06f67__1.jpg": {
+   "sha256": "48cf2344604155950465b76f2468f05e9a3eb0b000562cfac55b4f6f3be62534",
+   "label": "noball"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_78_jpg.rf.36065abb814c24a2c621e7cfbfe06f67__2.jpg": {
+   "sha256": "b3aac44a17a4ca28f8c3aacdb2f2a5aa91e0781994c88787f5572a93b043e6b7",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_78_jpg.rf.36065abb814c24a2c621e7cfbfe06f67__3.jpg": {
+   "sha256": "6778ab45b0c6525047c281c4e6f7e9a54c20ee46e0e70f4dc8837025c96cab33",
+   "label": "wide"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_78_jpg.rf.602aa7c1b3f6c090bd7c62df197e84da__0.jpg": {
+   "sha256": "73c59770ecd7c83b3e01c093d51685ed90c55569e3fb18ab609da335ef5010e3",
+   "label": "noball"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_78_jpg.rf.949aceb33a96a1958fd48065cbbf82f9__0.jpg": {
+   "sha256": "49bf6661ccb7702869209706ccf40e12329a928f927044e11f072f5206ac2744",
+   "label": "noball"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_78_jpg.rf.949aceb33a96a1958fd48065cbbf82f9__1.jpg": {
+   "sha256": "ffdd06c655f3a3d9c9d4e1c926a878129fcdf405d92fd112afd21ee42297c00b",
+   "label": "wide"
+  },
+  "train/none/rf_prabu_umpire_action__umpire_78_jpg.rf.949aceb33a96a1958fd48065cbbf82f9__2.jpg": {
+   "sha256": "94f72635d1f30189d9249a9dc1680ca818390273f6e2b8c485ff4acb60b25b21",
+   "label": "none"
+  },
+  "train/six/rf_prabu_umpire_action__umpire_78_jpg.rf.949aceb33a96a1958fd48065cbbf82f9__3.jpg": {
+   "sha256": "f405ba9e5abd7213b61715fe232adc0236a9d8f4140df35c8dd932e1a45b5589",
+   "label": "six"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_84_jpg.rf.4c208a3dc8ea665ce31d9e652f014f10__0.jpg": {
+   "sha256": "8bfbbe4b00e5641ccb2fd116432d7d099b217894528e83546c1010eebee7ecab",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_84_jpg.rf.4c208a3dc8ea665ce31d9e652f014f10__1.jpg": {
+   "sha256": "011f606bc7f54075bc6a29d4fac210377adb5c427ef45bc147d367901697afe7",
+   "label": "wide"
+  },
+  "train/none/rf_prabu_umpire_action__umpire_84_jpg.rf.4c208a3dc8ea665ce31d9e652f014f10__2.jpg": {
+   "sha256": "d09aec84e5178a048de82a7b35c4df633f5fdfa9e9f5284fc057d800f4c34f9b",
+   "label": "none"
+  },
+  "train/none/rf_prabu_umpire_action__umpire_84_jpg.rf.4c208a3dc8ea665ce31d9e652f014f10__3.jpg": {
+   "sha256": "0ff477a593f229a3b628da7bdb77d3f3a69666e14a3e7efa92072f814af8694b",
+   "label": "none"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_84_jpg.rf.4c208a3dc8ea665ce31d9e652f014f10__4.jpg": {
+   "sha256": "a8e563f70652eb1e75c439ffb6f7f4f6310db2900a1931be5225e8cd55c9c130",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_84_jpg.rf.7659a59baa39dc727db3e827bbf4a31c__0.jpg": {
+   "sha256": "bbd860efa69c14df2e3a0d1043f0b115fa35229ab1a9ce65f4af6e343dc29d8c",
+   "label": "wide"
+  },
+  "train/out/rf_prabu_umpire_action__umpire_84_jpg.rf.7659a59baa39dc727db3e827bbf4a31c__1.jpg": {
+   "sha256": "a98e81675c61f17812f025e9d2214009cf8a960fd842f02365678af06377cb59",
+   "label": "out"
+  },
+  "train/out/rf_prabu_umpire_action__umpire_84_jpg.rf.7659a59baa39dc727db3e827bbf4a31c__2.jpg": {
+   "sha256": "83c4b155baee01875e149933080cdd33a8384fd237ba39d51e190eae566023c3",
+   "label": "out"
+  },
+  "train/six/rf_prabu_umpire_action__umpire_84_jpg.rf.7659a59baa39dc727db3e827bbf4a31c__3.jpg": {
+   "sha256": "a039e1d7e89587e4950f8aa6b0f7530f9e7a41c3bad66443cf036ca56ff87c0d",
+   "label": "six"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_84_jpg.rf.8053a2e1bbc9969110ebe117e468ae70__0.jpg": {
+   "sha256": "fffa0b904be359165a44b4ec5299e80e7eea87e3093ccd7b1fae17aaaf5c8f61",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.36b0eb85ab87e9b792c9c2b29c824f45__0.jpg": {
+   "sha256": "da9c6864bfec22aea0196ad3ce74ec85c5d31f7f523c51ba3b91f162c4458900",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.36b0eb85ab87e9b792c9c2b29c824f45__1.jpg": {
+   "sha256": "4c6b5c23923b8d9c4bd684d70a4b725e8d9ef02aa07e20315c11408740e20ab0",
+   "label": "wide"
+  },
+  "train/noball/rf_prabu_umpire_action__umpire_85_jpg.rf.36b0eb85ab87e9b792c9c2b29c824f45__2.jpg": {
+   "sha256": "d81cc11d665e2865a3965264d1f5703b8e4af9912a70d7c0eea240fd9c624d24",
+   "label": "noball"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.36b0eb85ab87e9b792c9c2b29c824f45__3.jpg": {
+   "sha256": "f5c9faa96419704b14a0ef260749209f604f52c31ff61be20383ecb0c1ddc918",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.55e352afb662a8479a69d6a9f8ee864e__0.jpg": {
+   "sha256": "12248dc502cd1d212878a644762382964110da4d21ee9e67e8f282e8fe903e35",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.a504983ea590f7316d4cb7b0d1db25d3__0.jpg": {
+   "sha256": "e7dcb00f8bd3d93b57a9b7f189afef2af136a8b1b7c4e6d94d592ef7534a2ed6",
+   "label": "wide"
+  },
+  "train/out/rf_prabu_umpire_action__umpire_85_jpg.rf.a504983ea590f7316d4cb7b0d1db25d3__1.jpg": {
+   "sha256": "e8173c1052349cff793bd8ae86087c5b6eb280e89122ffd158eadcb98c54137d",
+   "label": "out"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.a504983ea590f7316d4cb7b0d1db25d3__2.jpg": {
+   "sha256": "4e7380972e718f91b3c11c05ebe2e3bfd8352ff75b4a4bc6bb66e837e5c36eb6",
+   "label": "wide"
+  },
+  "train/wide/rf_prabu_umpire_action__umpire_85_jpg.rf.a504983ea590f7316d4cb7b0d1db25d3__3.jpg": {
+   "sha256": "b5c0708e7eddb1ac4f86736e41516f1c9e2107be989b8cd19407e79c28e064a0",
+   "label": "wide"
+  },
+  "val/wide/rf_prabu_umpire_action__umpire_125_jpg.rf.e06da279c56721f70f6ae2e1d3efdeea__0.jpg": {
+   "sha256": "f0325a478dab972e37e350d84121c78e3adaa6237bb92d54bb6a224ad40acb8b",
+   "label": "wide"
+  },
+  "val/none/rf_prabu_umpire_action__umpire_160_jpg.rf.41109a34b66dcd96aed65da1188650b0__0.jpg": {
+   "sha256": "b29cbe744edde27848f359d9c2eb19385e952254653f96a321b622feba1456d6",
+   "label": "none"
+  },
+  "val/noball/rf_prabu_umpire_action__umpire_19_jpg.rf.4a063d49961ea7fbe7358c34b91a5b7a__0.jpg": {
+   "sha256": "aceb6205d0da23c95fbb5f49510cfe8069cd19fbf892e148447e7b67c78a3c3e",
+   "label": "noball"
+  },
+  "test/noball/kaggle_umpire_signal__no_ball_8.jpg": {
+   "sha256": "fc0833a5b0c4e474ea22bb037ed2f84d972d27dc94177a7e5b2192a112d92524",
+   "label": "noball"
+  },
+  "test/wide/kaggle_umpire_signal__wide_40.jpg": {
+   "sha256": "7ce5c933cb4fe4338dec52b14f9118e13572c595b6480074db4793ae6ae7bce9",
+   "label": "wide"
+  },
+  "test/wide/kaggle_umpire_signal__wide_42.jpg": {
+   "sha256": "92aaed1537c51a678ca761b9d3b7dcca5ecef3dce5439b6c5427aa595b2faf0d",
+   "label": "wide"
+  },
+  "test/wide/kaggle_umpire_signal__wide_73.jpg": {
+   "sha256": "2235cadbeb0feb66616f66024f8e33b3b3dd2744b1b0a5f34f2ca340d1849b46",
+   "label": "wide"
+  },
+  "train/noball/kaggle_umpire_signal__no_ball_29.jpg": {
+   "sha256": "aea636be8b613fd1f8ac3bae7a42c019e27010fc7b67517a1e9edea364d16194",
+   "label": "noball"
+  },
+  "train/noball/kaggle_umpire_signal__no_ball_31.jpg": {
+   "sha256": "fdf01dddd33ac8f3b358a05dd693a173458b543f4ea43ce16f3b5b2a350d2297",
+   "label": "noball"
+  },
+  "train/noball/kaggle_umpire_signal__no_ball_4.jpg": {
+   "sha256": "62bcef7a3a95ad8126b469fa10405b424ade7e1d60aa44ab1fbe4295c0b49d30",
+   "label": "noball"
+  },
+  "train/noball/kaggle_umpire_signal__no_ball_44.jpg": {
+   "sha256": "44df6ffff2adf6be4a685747e65539f7df47c3d52bc6a2ee2d3eb897b8777c64",
+   "label": "noball"
+  },
+  "train/noball/kaggle_umpire_signal__no_ball_6.jpg": {
+   "sha256": "fb8431a00639be6cc33f20181ca90cab57365bf94f2db369e063b7850034b2ab",
+   "label": "noball"
+  },
+  "train/wide/kaggle_umpire_signal__wide_12.jpg": {
+   "sha256": "b898af5ab61d4e240ad1c65a445cb7c7216caa7f5f64eca8268788cea8a8c56b",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_22.jpg": {
+   "sha256": "f3bf7b73159b08b889745cb1be9b76a42f6858818a88fb2532d8ae19298ce908",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_23.jpg": {
+   "sha256": "7fda2bfb0ab41195182d2f96c72bfe9e8ef7cf596b6a8b6cbcc0875ef8d21320",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_26.jpg": {
+   "sha256": "39d429b619f30239b49e5fdf5152df5214022c573dc1e78c4e80329018ab0066",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_47.jpg": {
+   "sha256": "29aeaa8b1560596ef7123f59ed2369092e56bccb35e0063d4e138ae8f41a08d5",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_49.jpg": {
+   "sha256": "af78f208d575aacf0601a3265bc5f18e794ba7019800342cc05c56a5d57ee5cf",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_53.jpg": {
+   "sha256": "f342e4f785acac883d24e5df6a31b93b0d4e4771803b74f9910eaefeb833e8a5",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_54.jpg": {
+   "sha256": "9332785c1802c9380abcf3baab59bef13b562d57bc3a654b3f59efc1f62648bd",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_60.jpg": {
+   "sha256": "5ef3ee720c3d15d17e5d5a3817a4b10c4dd9f05ec9184b838f85144594b3df98",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_63.jpg": {
+   "sha256": "59b7e2b85a68ea00e44046f058ba916f7dac7c412f00d4cbc1e7065f9d84c48e",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_64.jpg": {
+   "sha256": "3f1e9ba4612d7ebbaa940d4c50e468bef5a15dd6f331c4eef1f2524d8432aaa9",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_65.jpg": {
+   "sha256": "8ea04f4dfb03cf33f414657e30905e2563d8d397a968abc5b454728876634008",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_66.jpg": {
+   "sha256": "bd717d8e47588e95bdd879970eb0427d101268105f5bc364f55ed2c304623e11",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_68.jpg": {
+   "sha256": "3b223202a39fdf7af3e1f121f09a0640ec7320fcf15bf9070b4b4c6c39947b27",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_72.jpg": {
+   "sha256": "a38285823ed4102b871ad12813b855b068cfab787049df06115464c4664a7441",
+   "label": "wide"
+  },
+  "train/wide/kaggle_umpire_signal__wide_9.jpg": {
+   "sha256": "15e9062aada3ab8596e866c7a4497c593087124ab38afa72fbcfe185a79f06eb",
+   "label": "wide"
+  },
+  "val/noball/kaggle_umpire_signal__no_ball_35.jpg": {
+   "sha256": "a51e5eee27a0ee88c98333b75c12607faa6fde52729cf57714712aa6e04b720f",
+   "label": "noball"
+  },
+  "val/wide/kaggle_umpire_signal__wide_21.jpg": {
+   "sha256": "36699f0cb8ff859bc9c17d445dc39febd61cbff296823d30973910382a38c267",
+   "label": "wide"
+  },
+  "val/wide/kaggle_umpire_signal__wide_32.jpg": {
+   "sha256": "5b43a394f0b02de3b39512d36c246fee248396dc695938ca3ae01b99d3dbd66d",
+   "label": "wide"
+  },
+  "val/wide/kaggle_umpire_signal__wide_51.jpg": {
+   "sha256": "c26d5fbb59bb68b426a31062600bf810c434d3bba10c5a48ec53db2bd61ffeff",
+   "label": "wide"
+  }
+ }
+}

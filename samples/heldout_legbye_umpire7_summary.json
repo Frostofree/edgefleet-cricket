@@ -1,0 +1,61 @@
+{
+  "source": "/home/claude/data/sequences/umpire7",
+  "fps": 10.0,
+  "frames_processed": 62,
+  "delivery_outcome": {
+    "label": "BOUNDARY - FOUR",
+    "confidence": 0.944,
+    "share_of_signal_evidence": 0.492,
+    "frames": [
+      32,
+      61
+    ],
+    "label_scores": {
+      "OUT": 1.537,
+      "WIDE": 0.72,
+      "BOUNDARY - FOUR": 2.19
+    }
+  },
+  "events": [
+    {
+      "label": "OUT",
+      "confidence": 0.9741,
+      "start_frame": 0,
+      "end_frame": 10,
+      "start_s": 0.0,
+      "end_s": 1.0
+    },
+    {
+      "label": "WIDE",
+      "confidence": 0.75,
+      "start_frame": 11,
+      "end_frame": 18,
+      "start_s": 1.1,
+      "end_s": 1.8
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.3126,
+      "start_frame": 32,
+      "end_frame": 32,
+      "start_s": 3.2,
+      "end_s": 3.2
+    },
+    {
+      "label": "OUT",
+      "confidence": 0.9309,
+      "start_frame": 38,
+      "end_frame": 42,
+      "start_s": 3.8,
+      "end_s": 4.2
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.944,
+      "start_frame": 43,
+      "end_frame": 61,
+      "start_s": 4.3,
+      "end_s": 6.1
+    }
+  ]
+}

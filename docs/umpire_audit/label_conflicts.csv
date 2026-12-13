@@ -1,0 +1,2 @@
+a,label_a,b,label_b,hamming
+train/six/rf_umpire_wide_2k5__frame_0524_jpg.rf.6c97e0a7f9fe0b89182df7d4fd42b0a7__0.jpg,six,val/six/rf_umpire_wide_2k5__frame_0519_jpg.rf.96d7e2c76d953ced72086b4ba39dd219__0.jpg,out,2

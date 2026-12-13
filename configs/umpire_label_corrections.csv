@@ -1,0 +1,15 @@
+path,old_label,new_label,reason
+train/wide/rf_project3020_cricket_umpire__imgE_159_jpg.rf.852519829d4c1004679b8164bb0fdf54__0.jpg,wide,six,"arms straight up + 'Boundary 6' caption: six signal, not wide"
+train/wide/rf_project3020_cricket_umpire__imgE_159_jpg.rf.aa7e36a13972b601d1c78ed2608078d4__0.jpg,wide,six,"arms straight up + 'Boundary 6' caption: six signal, not wide"
+val/wide/rf_umpire_wide_2k5__frame_0017_jpg.rf.b9e6365b8a23dad33d13beea12c055a8__0.jpg,wide,none,"umpire facing away, no signal visible"
+train/four/rf_umpire_wide_2k5__frame_0048_jpg.rf.a7244cc01fd602ddd9bf498d5ec6fc31__0.jpg,four,DROP,transitional frame mid arm-sweep; ambiguous between four and none
+train/none/rf_umpire_wide_2k5__frame_0060_jpg.rf.de5bb232c4c2ffc64ba4804968d6c518__0.jpg,none,DROP,transitional frame mid arm-sweep; ambiguous between four and none
+train/out/rf_umpire_wide_2k5__frame_0068_jpg.rf.b5fbb1b1879444c03c68b85cf553fc2c__0.jpg,out,none,"umpire facing away, no signal visible"
+val/six/rf_umpire_wide_2k5__frame_0519_jpg.rf.96d7e2c76d953ced72086b4ba39dd219__0.jpg,six,out,"single raised index finger: out signal, not six"
+train/six/rf_umpire_wide_2k5__frame_0518_jpg.rf.47ae5870654cc1d11f5be26a6f6c4001__0.jpg,six,out,"single raised index finger: out signal, not six"
+train/six/rf_umpire_wide_2k5__frame_0528_jpg.rf.6e4eb46c825f058a140c95bb425f476d__0.jpg,six,out,"single raised index finger: out signal, not six"
+train/four/rf_umpire_wide_2k5__frame_0649_jpg.rf.ea0f0753a249eaae3ec6e58a7a3cb72d__0.jpg,four,DROP,transitional frame mid arm-sweep; ambiguous between four and none
+train/none/rf_umpire_wide_2k5__frame_0673_jpg.rf.ff494a7492adeed7bdb566ab3c937ada__0.jpg,none,DROP,transitional frame mid arm-sweep; ambiguous between four and none
+val/four/rf_umpire_wide_2k5__frame_0675_jpg.rf.2ca729678e2765021bec52e5bfa41455__0.jpg,four,DROP,transitional frame mid arm-sweep; ambiguous between four and none
+val/none/rf_umpire_wide_2k5__frame_0071_jpg.rf.d2e44bdd53a458d71c91ef45c79d4c48__0.jpg,none,DROP,transitional frame mid arm-sweep; ambiguous between four and none
+val/four/rf_umpire_wide_2k5__frame_0298_jpg.rf.c0aa58148dddc73fd03af9f0651f6139__0.jpg,four,DROP,transitional frame mid arm-sweep; ambiguous between four and none

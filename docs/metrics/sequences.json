@@ -1,0 +1,92 @@
+{
+  "heldout_signals_imgE": {
+    "annotated_frames": 136,
+    "frame_acc_raw": 0.7279411764705882,
+    "frame_acc_smoothed": 0.5882352941176471,
+    "per_class_recall_smoothed": {
+      "four": 0.5,
+      "legbye": 0.17647058823529413,
+      "noball": 0.9166666666666666,
+      "none": 0.6086956521739131,
+      "out": 0.47058823529411764,
+      "six": 0.8666666666666667,
+      "wide": 0.6923076923076923
+    },
+    "gt_counts": {
+      "none": 46,
+      "legbye": 17,
+      "out": 17,
+      "four": 16,
+      "six": 15,
+      "wide": 13,
+      "noball": 12
+    },
+    "segment_recall": {
+      "noball": "2/2",
+      "legbye": "1/2",
+      "out": "1/1",
+      "wide": "1/1",
+      "four": "1/1",
+      "six": "1/1"
+    },
+    "false_events": 5,
+    "delivery_outcome": {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.8687,
+      "share_of_signal_evidence": 0.252,
+      "frames": [
+        2,
+        178
+      ],
+      "label_scores": {
+        "BOUNDARY - FOUR": 2.356,
+        "NO BALL": 1.52,
+        "OUT": 2.199,
+        "WIDE": 1.499,
+        "BOUNDARY - SIX": 1.645,
+        "LEG BYE": 0.138
+      }
+    }
+  },
+  "heldout_legbye_umpire7": {
+    "annotated_frames": 32,
+    "frame_acc_raw": 0.5,
+    "frame_acc_smoothed": 0.34375,
+    "per_class_recall_smoothed": {
+      "legbye": 0.0,
+      "noball": 0.0,
+      "out": 1.0,
+      "six": 0.0,
+      "wide": 0.5
+    },
+    "gt_counts": {
+      "legbye": 13,
+      "out": 8,
+      "wide": 6,
+      "noball": 3,
+      "six": 2
+    },
+    "segment_recall": {
+      "out": "1/1",
+      "wide": "1/1",
+      "noball": "0/1",
+      "legbye": "0/1",
+      "six": "0/1"
+    },
+    "false_events": 3,
+    "delivery_outcome": {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.944,
+      "share_of_signal_evidence": 0.492,
+      "frames": [
+        32,
+        61
+      ],
+      "label_scores": {
+        "OUT": 1.537,
+        "WIDE": 0.72,
+        "BOUNDARY - FOUR": 2.19
+      }
+    }
+  }
+}
