@@ -55,7 +55,7 @@ _SMOOTH = json.loads((ROOT / "configs" / "smoothing.json").read_text()) \
 
 class Pipeline:
     def __init__(self, det_w=W / "yolov8s-pose.pt", role_w=W / "role_cls.pt",
-                 pose_w=None, sig_w=W / "umpire_signal_v4.joblib",
+                 pose_w=None, sig_w=W / "umpire_signal_v6.joblib",
                  imgsz=960, conf=0.25, sig_window_s=_SMOOTH.get("sig_window_s", 0.75),
                  sig_thresh=_SMOOTH.get("sig_thresh", 0.55), sig_min_s=_SMOOTH.get("sig_min_s", 0.33)):
         self.det = YOLO(str(det_w))

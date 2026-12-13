@@ -1,0 +1,27 @@
+{
+  "source": "/home/claude/data/video/four_hatfield_v2_pull.webm",
+  "fps": 25.0,
+  "frames_processed": 163,
+  "delivery_outcome": {
+    "label": "LEG BYE",
+    "confidence": 0.5253,
+    "share_of_signal_evidence": 1.0,
+    "frames": [
+      232,
+      234
+    ],
+    "label_scores": {
+      "LEG BYE": 0.076
+    }
+  },
+  "events": [
+    {
+      "label": "LEG BYE",
+      "confidence": 0.5253,
+      "start_frame": 232,
+      "end_frame": 234,
+      "start_s": 9.28,
+      "end_s": 9.36
+    }
+  ]
+}

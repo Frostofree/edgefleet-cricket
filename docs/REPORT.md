@@ -40,11 +40,13 @@ frame ─► YOLOv8s-pose (COCO person) ─► ByteTrack ─► boxes, IDs, det 
                          + 15 geometric cues (arm angles, wrist-above-shoulder,
                          wrist spread, knee-height difference, hand–knee distance …)
                          [+ 26 wrist/elbow motion stats over a causal ~0.3 s track window]
-                      ─► ensemble of 3 HistGradientBoosting models (n-static,
-                         m-static, m-motion), flip test-time augmentation,
-                         per-class log-prob offsets ─► per-frame probabilities
-                      ─► sliding-window mean (9 frames); event fires when a
-                         non-none class ≥ 0.55 for ≥ 4 consecutive frames
+                      ─► ensemble of 2 HistGradientBoosting models (n-pose static,
+                         m-pose + motion), trained with match-play hard negatives,
+                         flip test-time augmentation, per-class log-prob offsets
+                         ─► per-frame probabilities
+                      ─► sliding-window mean (0.75 s); event fires when a
+                         non-none class ≥ 0.5 (window, threshold, duration tuned
+                         on a validation video)
                       ─► clip outcome: merge same-label events < 1 s apart, score
                          each label by Σ duration × peak confidence (×1.2 for the
                          brief's primary classes); highest score wins
@@ -88,56 +90,58 @@ In short: 5,221 umpire crops from 6 public datasets in 7 classes; 6,740 + 396 +
 All test numbers are from a single scoring of locked test data after every model
 choice was made on validation. 95% CIs are percentile bootstrap (1,000 resamples).
 
-### 4.1 Umpire-signal classifier (crop level, 832 test crops from unseen videos)
+### 4.1 Umpire-signal classifier (crop level, 832 locked test crops from unseen videos)
 
-**Final model (v4).** All choices made by 5-fold *grouped* cross-validation on
-train+val (groups = source videos / duplicate clusters), compared on the
-uncorrected out-of-fold macro-F1 (the offset-tuned OOF score is fitted on the same
-predictions, so it is optimistic and was not used to choose):
+**Final model (v6).** Every choice is made by 5-fold *grouped* cross-validation
+over train+val (groups = source videos / duplicate clusters), compared on the
+uncorrected out-of-fold (OOF) macro-F1; per-class offsets are then tuned on the
+same OOF predictions and are not used for choosing.
 
-| member set (OOF macro-F1) | n-static 0.689 · m-static 0.730 · m-motion 0.718 · n+m static 0.732 · m-static+m-motion 0.739 · **all three 0.751** |
-|---|---|
+v6 = v4 + **match-play hard negatives**: 992 + 120 umpire crops from the
+player-role *train* / *val* sources (ordinary play: standing, hands clasped,
+back to camera) added to the `none` class (`tools/make_hard_negatives.py`).
+The locked test split is unchanged.
 
-Selected: ensemble of all three, flip TTA, per-class offsets tuned on OOF
-(none +1.2, noball +0.2, out 0, legbye −0.6, six −0.6, four −0.8, wide −0.8),
-refit on train+val.
+| member set | n-static | m-static | m-motion | n+m static | **n-static + m-motion** | all three |
+|---|---|---|---|---|---|---|
+| OOF macro-F1 | 0.749 | 0.739 | 0.737 | 0.783 | **0.793** | 0.785 |
+
+Selected: n-static + m-motion, flip TTA, offsets (out +0.4, wide +0.2), refit
+on train+val.
 
 | class | n | precision | recall [95% CI] | F1 |
 |---|---|---|---|---|
-| six | 116 | 0.97 | 0.93 [0.89, 0.97] | **0.95** |
-| wide | 114 | 0.99 | 0.89 [0.82, 0.94] | **0.94** |
-| out | 157 | 0.80 | 0.77 [0.70, 0.83] | 0.78 |
-| none | 117 | 0.47 | 0.98 [0.96, 1.00] | 0.63 |
-| legbye | 63 | **1.00** | 0.41 [0.29, 0.52] | 0.58 |
-| noball | 64 | 0.33 | 0.91 [0.83, 0.97] | 0.49 |
-| four | 201 | 0.95 | 0.09 [0.06, 0.13] | 0.17 |
-| **overall** | 832 | | accuracy **0.66** [0.63, 0.69] | macro-F1 **0.65** [0.62, 0.68] |
+| wide | 114 | 0.96 | 0.93 [0.89, 0.97] | **0.95** |
+| six | 116 | 0.92 | 0.94 [0.90, 0.97] | **0.93** |
+| legbye | 63 | **1.00** | 0.63 [0.52, 0.75] | **0.78** |
+| none | 117 | 0.67 | 0.90 [0.84, 0.95] | 0.77 |
+| out | 157 | 0.61 | 0.94 [0.90, 0.97] | 0.74 |
+| four | 201 | 0.91 | 0.43 [0.36, 0.50] | 0.58 |
+| noball | 64 | 0.45 | 0.50 [0.38, 0.62] | 0.47 |
+| **overall** | 832 | | accuracy **0.75** [0.72, 0.78] | macro-F1 **0.75** [0.72, 0.77] |
 
-**Improvement history** (test numbers shown for transparency; none of them was
-used to pick a variant, except where flagged):
+**Experiment history.** Test numbers are shown for transparency; the test split
+has now been scored after each version, so the final number carries some
+selection optimism even though no choice was made on it (except where flagged).
 
 | version | change | how chosen | test acc | macro-F1 | leg-bye R | four R |
 |---|---|---|---|---|---|---|
 | v1 | n-pose static HGB, refit train+val | single val split | 0.619 | 0.589 | 0.33 | 0.10 |
 | v2 | + flip TTA + per-class offsets | single val split (0.61→0.70) | 0.607 | 0.585 | 0.24 | 0.12 |
 | v3 | grouped 5-fold CV; n+m-pose ensemble with motion member | OOF | 0.641 | 0.641 | 0.44 | 0.13 |
-| **v4** | shoulder-anchored normalisation (works when hips are hidden) | OOF ⚑ | **0.659** | **0.649** | 0.41 | 0.09 |
-| v5 | link multi-person frames for motion windows | OOF: rejected (0.741 < 0.751) | 0.651 | 0.636 | 0.30 | 0.09 |
+| v4 | shoulder-anchored normalisation (hips may be hidden) | OOF ⚑ | 0.659 | 0.649 | 0.41 | 0.09 |
+| v5 | link multi-person frames for motion windows | OOF: rejected | 0.651 | 0.636 | 0.30 | 0.09 |
+| **v6** | **+ 1.1k match-play umpire crops as `none` hard negatives** | OOF ⚑⚑ | **0.752** | **0.746** | **0.63** | **0.43** |
 
-⚑ The v4 bug (hip-anchored features break on waist-up broadcast close-ups whose
-hips are hidden behind the score bar) was found by **inspecting test failures**,
-so v4's test score is not fully untouched; the fix itself is a general
-correctness fix and was selected on OOF. v2 is the cautionary result: tuning on
-a validation split of a few videos (leg bye ≈ one silhouette video) did not
-transfer; grouped CV did.
+⚑ The v4 bug was found by inspecting test failures. ⚑⚑ The hard-negative idea came
+from inspecting false *four* events on the external match clips (§4.5); the data
+used is unrelated to those clips and the variant was selected on OOF.
 
-Remaining confusions: **four → no ball / none.** The 175 test fours from the
-umpire-wide broadcast are mid-sweep frames with the arm horizontal, which is
-the no-ball pose in a single frame; the motion member could not learn this sweep
-because those broadcast frames contain several people and the training windows
-(v4) use single-person frames only (v5 tried linking and lost on OOF).
-**Leg bye → no ball** (arm pointing at the raised knee); leg bye is still never
-predicted wrongly (precision 1.00).
+Why v6 helps four and leg bye: the old `none` class came from signalling datasets
+and contained few ordinary stances, so a resting umpire with hands clasped in
+front (which resembles the start of the four sweep) had nowhere to go. With real
+match-play negatives the model can reserve *four* for the sweep itself, and the
+offsets no longer need to suppress four (v4 offset −0.8 → v6 0.0).
 
 ### 4.2 Player roles (256 crops from 2 unseen source datasets)
 
@@ -147,10 +151,16 @@ predicted wrongly (precision 1.00).
 
 Test per class: batter F1 0.76, umpire 0.58, wicketkeeper 0.55, bowler 0.39.
 **Striker rule:** given correct roles, it picks the striker in **35/35** frames
-that label both batters. End to end, using the classifier's roles, 0.49
-[0.31, 0.66], because the non-striker (standing at the bowler's end) is often
-classified as a bowler. In video, per-track smoothing and the one-bowler cap
-partly correct this.
+that label both batters. End to end with per-crop argmax roles: 0.49 [0.31, 0.66];
+with the pipeline's frame-level assignment (≤1 bowler, ≤2 batters …):
+**0.57** [0.40, 0.71] (`src/eval_roles_frames.py`). The residual error is the
+non-striker, who stands at the bowler's end and is often classified as bowler.
+
+**Tried and not adopted:** a 192-px role classifier. Ultralytics' crop-level val
+top-1 rose 0.73 → 0.78, but on the pipeline-faithful frame-level validation
+(crops cut as the pipeline cuts them) it was 0.706 → 0.711, within noise; test
+unchanged (0.61). The gap came from the measurement, not the model, so the
+128-px model stays.
 
 ### 4.3 Why pose and not pixels (validation-selected, test-reported)
 
@@ -173,55 +183,68 @@ On held-out frames, the plain COCO YOLOv8s detector found the umpire in only
 match clip (0.35 s/frame on CPU at 960 px). The pipeline therefore uses the pose
 model as its person detector.
 
+### 4.5 External test: 6 never-seen club-match clips
+
+Protocol (`configs/external_test.json`): six CC BY-SA club-match clips from
+Wikimedia Commons, labelled from their titles/descriptions *before* any output
+was inspected, code frozen by checksum (`configs/external_test_frozen_md5.txt`),
+scored once with v4. The match clip used during development (Pimlico) is excluded.
+
+| clip | expected | umpire signal visible on camera? | v4 (first, clean scoring) | v6 (re-scoring, optimistic) |
+|---|---|---|---|---|
+| `wide_northmiddx_106` | WIDE | yes (arms out, clearly) | BOUNDARY - FOUR | WIDE |
+| `wide_bohemians_153` | WIDE | unverified | BOUNDARY - FOUR | OUT |
+| `four_hatfield_v2_pull` | BOUNDARY | unverified | BOUNDARY - FOUR | LEG BYE |
+| `four_bohemians_65_hook` | BOUNDARY | unverified | BOUNDARY - FOUR | BOUNDARY - FOUR |
+| `four_hatfield_v6_drive` | BOUNDARY | **no** (camera behind batter) | NO SIGNAL DETECTED | NO SIGNAL DETECTED |
+| `six_aythorpe_v4` | BOUNDARY | **no** (bowler's-end official never signals on camera) | NO BALL | NO SIGNAL DETECTED |
+
+* **Clean result (v4): 2/6.** v6 re-scoring: 2/6 (different clips right). The v6
+  number is optimistic because the hard-negative idea came from analysing v4's
+  failures on these clips.
+* **Two clips cannot be solved by this design:** the camera never shows an umpire
+  signalling (checked by sampling frames after scoring). "No signal detected" is
+  the correct output for an umpire-signal system there; a ball-trajectory or
+  scoreboard branch would be needed.
+* On the one clip where a signal is clearly visible and verified, v6 is correct
+  (WIDE, 0.999); v4 was not (FOUR).
+* **Takeaway:** crop-level accuracy (0.75) overstates clip-level performance on
+  amateur footage with distant, often back-turned umpires. This is the most
+  important limitation to fix next (more match-play training data, a temporal
+  model over whole tracks).
+
 ## 5. Video-level results
 
-Three demo inputs were processed end to end (`outputs/`). Each folder holds the
-annotated MP4, `detections.csv`, `annotations.json` (per-frame) and `summary.json`.
+Demo inputs processed end to end (`outputs/`); each folder holds the annotated
+MP4, `detections.csv`, `annotations.json` (per frame) and `summary.json`.
 
-| clip | content | ground truth | pipeline outcome |
+| clip | content | ground truth | final pipeline (v6) |
 |---|---|---|---|
-| `wide_pimlico_78b` | club match, Wikimedia Commons, 13.4 s, 1080p, full field of players | umpire signals **wide** (source description) | **WIDE**, conf 1.00, 99.4% of signal evidence |
-| `heldout_signals_imgE` | instructional video showing every signal in turn, **test split** | per-frame labels | timeline below |
-| `heldout_legbye_umpire7` | umpire video with leg byes, **test split** | per-frame labels | see table |
+| `wide_pimlico_78b` | club match, 13.4 s, full field (dev clip) | wide | **WIDE**, conf 1.00, 100.0% of evidence |
+| `match_*` (6 clips) | external test, §4.5 | from Commons titles | see §4.5 |
+| `heldout_signals_imgE` | instructional video, every signal in turn, **test split** | per-frame labels | below |
+| `heldout_legbye_umpire7` | umpire video with leg byes, **test split** | per-frame labels | below |
 
-**Temporal smoothing tuned on a validation video.** The smoothing parameters
-(window, threshold, minimum duration; now in seconds, `src/smoothing.py`) were
-grid-searched on `umpire-me-1`, a validation-split video with 230 labelled
-frames, by replaying the pipeline's per-frame probabilities
-(`src/tune_smoothing.py`). Chosen: window 0.75 s, threshold
-0.3, no minimum duration; validation frame macro-F1
-0.43 (raw) → 0.51 (smoothed). The
-earlier hand-set values (0.75 s / 0.6 / 0.33 s) scored below raw.
+Smoothing re-tuned for v6 on the validation video `umpire-me-1` (`src/tune_smoothing.py`):
+window 0.75 s, threshold 0.5, no minimum duration
+(val frame macro-F1 0.44 raw → 0.51).
 
-Frame- and segment-level scores on the two held-out sequences
-(`src/eval_sequences.py`, `docs/metrics/sequences.json`):
-
-| sequence | annotated frames | frame acc (raw / smoothed) | signal segments detected | false events |
+| sequence | annotated frames | frame acc raw / smoothed | segments detected | false events |
 |---|---|---|---|---|
-| imgE | 136 | 0.73 / 0.59 | noball 2/2, legbye 1/2, out 1/1, wide 1/1, four 1/1, six 1/1 | 5 |
-| umpire7 | 32 | 0.50 / 0.34 | out 1/1, wide 1/1, noball 0/1, legbye 0/1, six 0/1 | 3 |
+| imgE | 136 | **0.80** / 0.54 | noball 2/2, legbye 0/2, out 1/1, wide 1/1, four 1/1, six 1/1 | 3 |
+| umpire7 | 32 | 0.47 / 0.31 | out 1/1, wide 1/1, noball 0/1, legbye 0/1, six 0/1 | 2 |
 
-Per-class frame recall after smoothing, imgE: four 0.50, legbye 0.18, noball 0.92, none 0.61, out 0.47, six 0.87, wide 0.69.
-
-imgE event timeline: BOUNDARY - FOUR 0.17–0.5 s (0.43); NO BALL 0.92–2.08 s (0.96); OUT 2.17–2.75 s (0.56); WIDE 3.58–4.75 s (1.00); BOUNDARY - FOUR 5.83–6.75 s (0.56); BOUNDARY - SIX 7.42–8.83 s (0.91); OUT 9.58–10.58 s (0.50); NO BALL 12.33–12.92 s (0.47); LEG BYE 13.0–13.25 s (0.34); BOUNDARY - FOUR 13.5–14.83 s (0.87); OUT 14.92–16.17 s (0.96).
-
-Reading these honestly:
-* **Wide**: detected in every clip that contains it (3/3), including the
-  full-field match clip.
-* **Boundary**: four 1/1 and six 1/2 held-out segments (the six in umpire7 is
-  missed).
-* **Leg bye**: detected in 1 of 3 held-out segments (imgE, at low confidence);
-  the umpire7 leg byes are read as *none* or the umpire is not found in those
-  frames. Leg bye is the weakest primary class.
-* The smoothing still produces some false events on this fast instructional
-  video, where signals change every 1–2 s; on a real delivery there is one
-  signal, and the clip-level decision (duration × confidence) is robust to
-  short blips, as on the match clip.
-
-Bugs found by this evaluation and fixed: the live label never returned *none*;
-upscaling 640-px frames to 960 px cut person recall (257/257 → 213/257 frames);
-hand-set smoothing hurt (replaced by validation-tuned, time-based smoothing);
-banners were held 2.5 s after an event (now 1 s).
+* Raw per-frame accuracy on the held-out instructional video rose 0.73 (v4) →
+  **0.80** (v6).
+* **Smoothing is now the bottleneck on fast clips.** In imgE the raw model labels
+  the leg-bye frames correctly (p(leg bye) 0.49–0.67 on frames 345–350), but the
+  0.75 s window, tuned on the single validation video, averages them below the 0.5
+  threshold, so leg bye is 0/2 segments after smoothing (v4 with a 0.3 threshold
+  caught 1/2). The parameters were not changed after seeing this, since that
+  would be tuning on test. A larger and more varied validation set for the
+  smoothing is the fix.
+* umpire7's leg byes are missed at frame level too (the umpire is not found or
+  reads as *none* in those frames).
 
 ## 6. Assumptions
 
@@ -235,11 +258,11 @@ banners were held 2.5 s after an event (now 1 s).
 
 ## 7. Limitations
 
-* **Four** is a motion; a per-frame pose model cannot separate a mid-sweep frame
-  from a held arm. A short temporal model over keypoint sequences (e.g. a 1-D
+* **Four** recall is 0.43 at crop level: it is a motion, and a mostly per-frame
+  pose model cannot always separate a mid-sweep frame from a held arm. A short temporal model over keypoint sequences (e.g. a 1-D
   conv or GRU over 1 s of poses) is the obvious next step; the sequence
   evaluation data needed for it is already set up (`src/eval_sequences.py`).
-* **Leg bye** recall is 0.41 at crop level (precision 1.00) and 1/3 segments on held-out video:
+* **Leg bye** recall is 0.63 at crop level (precision 1.00) but 0/3 segments on held-out video after smoothing:
   few independent training videos (~5), confusion with no ball, and the largest
   leg-bye source (`umpire-me-1`) is a back-lit silhouette on which keypoints are
   unreliable, so a geometric knee-lift rule fitted on validation gained nothing
@@ -274,3 +297,7 @@ banners were held 2.5 s after an event (now 1 s).
 11. Time-based smoothing tuned on a validation video (val frame macro-F1
     0.43 → 0.51); on held-out imgE, signal segments found went from 4/8 to 7/8
     (leg bye 0/2 → 1/2, four 0/1 → 1/1).
+12. Match-play hard negatives (v6): test acc 0.66 → 0.75, leg-bye recall
+    0.41 → 0.63, four 0.09 → 0.43 (crop level). With v6 the re-tuned smoothing
+    loses the imgE leg-bye segment again (§5); frame-level accuracy there rose
+    0.73 → 0.80.

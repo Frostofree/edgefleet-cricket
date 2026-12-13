@@ -1,0 +1,10 @@
+{
+  "source": "/home/claude/data/video/four_hatfield_v6_drive.webm",
+  "fps": 25.0,
+  "frames_processed": 67,
+  "delivery_outcome": {
+    "label": "NO SIGNAL DETECTED",
+    "confidence": null
+  },
+  "events": []
+}

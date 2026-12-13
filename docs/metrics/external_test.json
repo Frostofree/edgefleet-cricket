@@ -1,0 +1,152 @@
+{
+ "protocol": "see configs/external_test.json",
+ "v4_frozen_first_scoring": {
+  "clips": [
+   {
+    "clip": "wide_northmiddx_106",
+    "expected": "WIDE",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.51,
+    "expected_event_fired": true,
+    "frac_frames_with_umpire": 0.97,
+    "frac_frames_signal_read": 0.94,
+    "events": [
+     "BOUNDARY - FOUR",
+     "WIDE"
+    ]
+   },
+   {
+    "clip": "wide_bohemians_153",
+    "expected": "WIDE",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.65,
+    "expected_event_fired": false,
+    "frac_frames_with_umpire": 0.99,
+    "frac_frames_signal_read": 0.99,
+    "events": [
+     "BOUNDARY - FOUR",
+     "BOUNDARY - SIX",
+     "NO BALL",
+     "OUT"
+    ]
+   },
+   {
+    "clip": "four_hatfield_v2_pull",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.54,
+    "expected_event_fired": true,
+    "frac_frames_with_umpire": 0.83,
+    "frac_frames_signal_read": 0.78,
+    "events": [
+     "BOUNDARY - FOUR",
+     "LEG BYE"
+    ]
+   },
+   {
+    "clip": "four_bohemians_65_hook",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.51,
+    "expected_event_fired": true,
+    "frac_frames_with_umpire": 0.87,
+    "frac_frames_signal_read": 0.85,
+    "events": [
+     "BOUNDARY - FOUR",
+     "OUT"
+    ]
+   },
+   {
+    "clip": "four_hatfield_v6_drive",
+    "expected": "BOUNDARY",
+    "predicted": "NO SIGNAL DETECTED",
+    "confidence": 0,
+    "expected_event_fired": false,
+    "frac_frames_with_umpire": 0.31,
+    "frac_frames_signal_read": 0.24,
+    "events": []
+   },
+   {
+    "clip": "six_aythorpe_v4",
+    "expected": "BOUNDARY",
+    "predicted": "NO BALL",
+    "confidence": 0.48,
+    "expected_event_fired": true,
+    "frac_frames_with_umpire": 0.96,
+    "frac_frames_signal_read": 0.96,
+    "events": [
+     "BOUNDARY - SIX",
+     "NO BALL"
+    ]
+   }
+  ],
+  "clip_accuracy": "2/6",
+  "expected_event_fired": "4/6"
+ },
+ "v6_rescoring": {
+  "clips": [
+   {
+    "clip": "wide_northmiddx_106",
+    "expected": "WIDE",
+    "predicted": "WIDE",
+    "confidence": 0.9987,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR",
+     "WIDE"
+    ]
+   },
+   {
+    "clip": "wide_bohemians_153",
+    "expected": "WIDE",
+    "predicted": "OUT",
+    "confidence": 0.9619,
+    "expected_event_fired": false,
+    "events": [
+     "BOUNDARY - FOUR",
+     "BOUNDARY - SIX",
+     "OUT"
+    ]
+   },
+   {
+    "clip": "four_hatfield_v2_pull",
+    "expected": "BOUNDARY",
+    "predicted": "LEG BYE",
+    "confidence": 0.5253,
+    "expected_event_fired": false,
+    "events": [
+     "LEG BYE"
+    ]
+   },
+   {
+    "clip": "four_bohemians_65_hook",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.6217,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR"
+    ]
+   },
+   {
+    "clip": "four_hatfield_v6_drive",
+    "expected": "BOUNDARY",
+    "predicted": "NO SIGNAL DETECTED",
+    "confidence": null,
+    "expected_event_fired": false,
+    "events": []
+   },
+   {
+    "clip": "six_aythorpe_v4",
+    "expected": "BOUNDARY",
+    "predicted": "NO SIGNAL DETECTED",
+    "confidence": null,
+    "expected_event_fired": false,
+    "events": []
+   }
+  ],
+  "clip_accuracy": "2/6",
+  "expected_event_fired": "2/6",
+  "caveat": "external clips reused: v6's hard-negative idea came from analysing v4's failures on them; optimistic"
+ }
+}

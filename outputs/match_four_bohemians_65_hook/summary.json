@@ -1,0 +1,27 @@
+{
+  "source": "/home/claude/data/video/four_bohemians_65_hook.webm",
+  "fps": 30.0,
+  "frames_processed": 244,
+  "delivery_outcome": {
+    "label": "BOUNDARY - FOUR",
+    "confidence": 0.6217,
+    "share_of_signal_evidence": 1.0,
+    "frames": [
+      420,
+      432
+    ],
+    "label_scores": {
+      "BOUNDARY - FOUR": 0.323
+    }
+  },
+  "events": [
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.6217,
+      "start_frame": 420,
+      "end_frame": 432,
+      "start_s": 14.0,
+      "end_s": 14.4
+    }
+  ]
+}

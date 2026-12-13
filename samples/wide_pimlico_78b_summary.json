@@ -4,49 +4,40 @@
   "frames_processed": 402,
   "delivery_outcome": {
     "label": "WIDE",
-    "confidence": 1.0,
-    "share_of_signal_evidence": 0.994,
+    "confidence": 0.999,
+    "share_of_signal_evidence": 1.0,
     "frames": [
-      160,
-      774
+      168,
+      766
     ],
     "label_scores": {
-      "WIDE": 11.691,
-      "BOUNDARY - FOUR": 0.076
+      "WIDE": 11.981
     }
   },
   "events": [
     {
       "label": "WIDE",
-      "confidence": 1.0,
-      "start_frame": 160,
-      "end_frame": 286,
-      "start_s": 2.67,
-      "end_s": 4.77
+      "confidence": 0.999,
+      "start_frame": 168,
+      "end_frame": 276,
+      "start_s": 2.8,
+      "end_s": 4.6
     },
     {
       "label": "WIDE",
-      "confidence": 0.9999,
-      "start_frame": 314,
-      "end_frame": 386,
-      "start_s": 5.24,
-      "end_s": 6.44
-    },
-    {
-      "label": "BOUNDARY - FOUR",
-      "confidence": 0.3446,
-      "start_frame": 388,
-      "end_frame": 398,
-      "start_s": 6.47,
-      "end_s": 6.64
+      "confidence": 0.9987,
+      "start_frame": 322,
+      "end_frame": 380,
+      "start_s": 5.37,
+      "end_s": 6.34
     },
     {
       "label": "WIDE",
-      "confidence": 0.9999,
-      "start_frame": 418,
-      "end_frame": 774,
-      "start_s": 6.97,
-      "end_s": 12.91
+      "confidence": 0.9988,
+      "start_frame": 428,
+      "end_frame": 766,
+      "start_s": 7.14,
+      "end_s": 12.78
     }
   ]
 }

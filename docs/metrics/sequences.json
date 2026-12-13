@@ -1,16 +1,16 @@
 {
   "heldout_signals_imgE": {
     "annotated_frames": 136,
-    "frame_acc_raw": 0.7279411764705882,
-    "frame_acc_smoothed": 0.5882352941176471,
+    "frame_acc_raw": 0.8014705882352942,
+    "frame_acc_smoothed": 0.5367647058823529,
     "per_class_recall_smoothed": {
-      "four": 0.5,
-      "legbye": 0.17647058823529413,
-      "noball": 0.9166666666666666,
-      "none": 0.6086956521739131,
+      "four": 0.125,
+      "legbye": 0.0,
+      "noball": 0.4166666666666667,
+      "none": 0.8478260869565217,
       "out": 0.47058823529411764,
-      "six": 0.8666666666666667,
-      "wide": 0.6923076923076923
+      "six": 0.7333333333333333,
+      "wide": 0.6153846153846154
     },
     "gt_counts": {
       "none": 46,
@@ -23,41 +23,40 @@
     },
     "segment_recall": {
       "noball": "2/2",
-      "legbye": "1/2",
+      "legbye": "0/2",
       "out": "1/1",
       "wide": "1/1",
       "four": "1/1",
       "six": "1/1"
     },
-    "false_events": 5,
+    "false_events": 3,
     "delivery_outcome": {
-      "label": "BOUNDARY - FOUR",
-      "confidence": 0.8687,
-      "share_of_signal_evidence": 0.252,
+      "label": "OUT",
+      "confidence": 0.9828,
+      "share_of_signal_evidence": 0.374,
       "frames": [
-        2,
-        178
+        25,
+        194
       ],
       "label_scores": {
-        "BOUNDARY - FOUR": 2.356,
-        "NO BALL": 1.52,
-        "OUT": 2.199,
-        "WIDE": 1.499,
-        "BOUNDARY - SIX": 1.645,
-        "LEG BYE": 0.138
+        "NO BALL": 0.289,
+        "OUT": 2.074,
+        "WIDE": 1.197,
+        "BOUNDARY - FOUR": 0.86,
+        "BOUNDARY - SIX": 1.13
       }
     }
   },
   "heldout_legbye_umpire7": {
     "annotated_frames": 32,
-    "frame_acc_raw": 0.5,
-    "frame_acc_smoothed": 0.34375,
+    "frame_acc_raw": 0.46875,
+    "frame_acc_smoothed": 0.3125,
     "per_class_recall_smoothed": {
       "legbye": 0.0,
       "noball": 0.0,
       "out": 1.0,
       "six": 0.0,
-      "wide": 0.5
+      "wide": 0.3333333333333333
     },
     "gt_counts": {
       "legbye": 13,
@@ -73,19 +72,19 @@
       "legbye": "0/1",
       "six": "0/1"
     },
-    "false_events": 3,
+    "false_events": 2,
     "delivery_outcome": {
       "label": "BOUNDARY - FOUR",
-      "confidence": 0.944,
-      "share_of_signal_evidence": 0.492,
+      "confidence": 0.7958,
+      "share_of_signal_evidence": 0.469,
       "frames": [
-        32,
+        44,
         61
       ],
       "label_scores": {
-        "OUT": 1.537,
-        "WIDE": 0.72,
-        "BOUNDARY - FOUR": 2.19
+        "OUT": 1.505,
+        "WIDE": 0.438,
+        "BOUNDARY - FOUR": 1.719
       }
     }
   }

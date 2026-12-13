@@ -1,0 +1,10 @@
+{
+  "source": "/home/claude/data/video/six_aythorpe_v4.webm",
+  "fps": 25.0,
+  "frames_processed": 126,
+  "delivery_outcome": {
+    "label": "NO SIGNAL DETECTED",
+    "confidence": null
+  },
+  "events": []
+}

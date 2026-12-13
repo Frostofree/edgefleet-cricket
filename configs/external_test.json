@@ -1,0 +1,13 @@
+{
+  "protocol": "Fresh external test: 6 Wikimedia Commons club-match clips never seen during development. Labels fixed from the Commons file titles/descriptions BEFORE any pipeline output was inspected. Scored once with the pipeline frozen at the first pushed commit. wide_pimlico_78b is excluded because it informed design choices (outcome aggregation).",
+  "label_source": "Wikimedia Commons file title / description (uploader: Acabashi, CC BY-SA 4.0)",
+  "clips": {
+    "wide_northmiddx_106.webm": {"expected": "WIDE", "evidence": "description: 'An umpire indicating a wide ball (bowled)'"},
+    "wide_bohemians_153.webm": {"expected": "WIDE", "evidence": "description: 'the umpire giving a wide ball'"},
+    "four_hatfield_v2_pull.webm": {"expected": "BOUNDARY", "evidence": "title: 'pull shot four runs'"},
+    "four_bohemians_65_hook.webm": {"expected": "BOUNDARY", "evidence": "title: 'Hook shot four runs'"},
+    "four_hatfield_v6_drive.webm": {"expected": "BOUNDARY", "evidence": "title: 'straight drive for four'"},
+    "six_aythorpe_v4.webm": {"expected": "BOUNDARY", "evidence": "title: 'bowler hit for six'"}
+  },
+  "scoring": "clip correct if summary.delivery_outcome maps to the expected scenario (BOUNDARY - FOUR / BOUNDARY - SIX -> BOUNDARY). Also reported: whether any event of the expected scenario fired at all, and whether an umpire was visible/signalling (clips may cut away before a signal)."
+}

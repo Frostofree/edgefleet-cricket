@@ -14,8 +14,9 @@ frames ──► YOLOv8s-pose + ByteTrack ──► per-person boxes, track IDs,
               │     + geometric striker rule (batter nearest the keeper)
               │
               └─► umpire crops ─► YOLOv8n-pose + YOLOv8m-pose keypoints
-                     ─► pose (+ motion) features ─► 3-model gradient-boosted ensemble
-                         (chosen by grouped 5-fold CV) ─► 7 signal classes
+                     ─► pose (+ motion) features ─► 2-model gradient-boosted ensemble
+                         (chosen by grouped 5-fold CV, trained with match-play
+                         hard negatives) ─► 7 signal classes
                      ─► sliding-window smoothing ─► events ─► delivery outcome
 ```
 
@@ -26,13 +27,13 @@ Data sources and annotation method: [`docs/DATA.md`](docs/DATA.md).
 
 | Component | Test set | Metric |
 |---|---|---|
-| Umpire signal, 7 classes | 832 crops from videos never seen in training | accuracy **0.66** [0.63, 0.69], macro-F1 0.65 [0.62, 0.68] |
-| — Wide | 114 | F1 **0.94** (P 0.99, R 0.89) |
-| — Six | 116 | F1 **0.95** (P 0.97, R 0.93) |
-| — Leg bye | 63 | F1 0.58 (P **1.00**, R 0.41) |
-| — Four | 201 | F1 0.17 (R 0.09): a sweep; see limitations |
+| Umpire signal, 7 classes | 832 crops from videos never seen in training | accuracy **0.75** [0.72, 0.78], macro-F1 0.75 [0.72, 0.77] |
+| — Wide | 114 | F1 **0.95** (P 0.96, R 0.93) |
+| — Six | 116 | F1 **0.93** (P 0.92, R 0.94) |
+| — Leg bye | 63 | F1 **0.78** (P **1.00**, R 0.63) |
+| — Four | 201 | F1 0.58 (P 0.91, R 0.43): a sweep; see limitations |
 | Player role, 4 classes | 256 crops from 2 unseen source datasets | accuracy 0.60 [0.54, 0.66] |
-| Striker rule given correct roles | 35 frames | 35 / 35 |
+| Striker rule given correct roles | 35 frames | 35 / 35 (end to end with pipeline role assignment: 0.57) |
 
 Video-level results on the demo clips are in `outputs/*/summary.json` and in
 REPORT §5.
@@ -46,7 +47,7 @@ pip install -r requirements.txt
 Weights in `weights/` (all needed for inference):
 `yolov8s-pose.pt` (detector + tracker input), `yolov8n-pose.pt` (umpire keypoints),
 `yolov8m-pose.pt` (umpire keypoints), `role_cls.pt` (trained here),
-`umpire_signal_v4.joblib` (final signal ensemble, trained here).
+`umpire_signal_v6.joblib` (final signal ensemble, trained here).
 `umpire_pose_clf.joblib` is the v1 single model, kept for the record (it used
 the earlier hip-anchored features, so the current pipeline does not load it).
 `umpire_app_cls.pt` is the appearance baseline used only in the comparison.
@@ -84,9 +85,13 @@ python src/extract_pose.py --manifest configs/umpire_manifest_split.csv \
     --root data/umpire_signals --out data/umpire_pose.npz
 python src/extract_pose.py --manifest configs/umpire_manifest_split.csv \
     --root data/umpire_signals --out data/umpire_pose_m.npz --weights weights/yolov8m-pose.pt
-python src/train_umpire_signal_cv.py --manifest configs/umpire_manifest_split.csv \
-    --pose-n data/umpire_pose.npz --pose-m data/umpire_pose_m.npz \
-    --out-model weights/umpire_signal_v4.joblib --out-metrics docs/metrics/umpire_signal_v4.json
+python tools/build_role_crops.py --players data/raw/players --out data/role_crops   # (also step 4)
+python tools/make_hard_negatives.py --role-crops data/role_crops \
+    --manifest configs/umpire_manifest_split.csv \
+    --pose-n data/umpire_pose.npz --pose-m data/umpire_pose_m.npz --out data/hn
+python src/train_umpire_signal_cv.py --manifest data/hn/manifest_hn.csv \
+    --pose-n data/hn/pose_hn_n.npz --pose-m data/hn/pose_hn_m.npz \
+    --out-model weights/umpire_signal_v6.joblib --out-metrics docs/metrics/umpire_signal_v6.json
 #    smoothing: tuned on the validation video umpire-me-1 -> configs/smoothing.json
 python src/pipeline.py --source data/sequences/umpire-me-1 --fps 12 --out work/val_umpire-me-1
 python src/tune_smoothing.py work/val_umpire-me-1/annotations.json

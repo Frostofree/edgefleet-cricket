@@ -1,0 +1,45 @@
+{
+  "source": "/home/claude/data/video/wide_bohemians_153.webm",
+  "fps": 30.0,
+  "frames_processed": 763,
+  "delivery_outcome": {
+    "label": "OUT",
+    "confidence": 0.9619,
+    "share_of_signal_evidence": 0.598,
+    "frames": [
+      276,
+      296
+    ],
+    "label_scores": {
+      "OUT": 0.673,
+      "BOUNDARY - SIX": 0.168,
+      "BOUNDARY - FOUR": 0.284
+    }
+  },
+  "events": [
+    {
+      "label": "OUT",
+      "confidence": 0.9619,
+      "start_frame": 276,
+      "end_frame": 296,
+      "start_s": 9.2,
+      "end_s": 9.87
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.5996,
+      "start_frame": 438,
+      "end_frame": 444,
+      "start_s": 14.6,
+      "end_s": 14.8
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.6458,
+      "start_frame": 1466,
+      "end_frame": 1476,
+      "start_s": 48.87,
+      "end_s": 49.2
+    }
+  ]
+}

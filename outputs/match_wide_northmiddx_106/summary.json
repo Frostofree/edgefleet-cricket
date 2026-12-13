@@ -1,0 +1,36 @@
+{
+  "source": "/home/claude/data/video/wide_northmiddx_106.webm",
+  "fps": 30.0,
+  "frames_processed": 197,
+  "delivery_outcome": {
+    "label": "WIDE",
+    "confidence": 0.9987,
+    "share_of_signal_evidence": 0.929,
+    "frames": [
+      264,
+      298
+    ],
+    "label_scores": {
+      "BOUNDARY - FOUR": 0.106,
+      "WIDE": 1.398
+    }
+  },
+  "events": [
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.5314,
+      "start_frame": 250,
+      "end_frame": 254,
+      "start_s": 8.33,
+      "end_s": 8.47
+    },
+    {
+      "label": "WIDE",
+      "confidence": 0.9987,
+      "start_frame": 264,
+      "end_frame": 298,
+      "start_s": 8.8,
+      "end_s": 9.93
+    }
+  ]
+}

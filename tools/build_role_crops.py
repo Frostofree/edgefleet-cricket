@@ -106,8 +106,8 @@ def main():
                     dst.parent.mkdir(parents=True, exist_ok=True)
                     c.save(dst, quality=92)
                     rows.append([str(dst.relative_to(a.out)), split, lab, f, src, g])
-                if split == "test":
-                    frames.append({"image": str(ip), "source": src, "size": [W, H], "boxes": boxes})
+                if split in ("val", "test"):
+                    frames.append({"split": split, **{"image": str(ip), "source": src, "size": [W, H], "boxes": boxes}})
     with open(a.out / "manifest.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["path", "split", "label", "fine_label", "source", "group"])

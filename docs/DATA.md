@@ -94,6 +94,14 @@ val: richa; test: cricketdataset + Cardiff) to measure generalisation to unseen
 matches. In val/test sources only one copy per original image is kept (Roboflow
 augmentations dropped). Crops: 6,740 train / 396 val / 256 test.
 
+### Hard negatives (v6)
+The signalling datasets contain few ordinary stances, so 1,112 umpire crops from
+the player-role datasets (ordinary match play) were added as `none`: 992 from the
+role *train* sources -> umpire-signal train, 120 from the role *val* source ->
+umpire-signal val. Groups are carried over, so cross-validation folds stay
+leakage-free. The locked umpire-signal test split is unchanged. A few of these
+umpires may be signalling; that label noise was accepted.
+
 ## 3. Known data issues found by the audit
 
 * **Burned-in captions.** Instructional videos print the signal name ("Leg bye",

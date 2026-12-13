@@ -1,0 +1,83 @@
+{
+ "clips": [
+  {
+   "clip": "wide_northmiddx_106",
+   "expected": "WIDE",
+   "predicted": "BOUNDARY - FOUR",
+   "confidence": 0.51,
+   "expected_event_fired": true,
+   "frac_frames_with_umpire": 0.97,
+   "frac_frames_signal_read": 0.94,
+   "events": [
+    "BOUNDARY - FOUR",
+    "WIDE"
+   ]
+  },
+  {
+   "clip": "wide_bohemians_153",
+   "expected": "WIDE",
+   "predicted": "BOUNDARY - FOUR",
+   "confidence": 0.65,
+   "expected_event_fired": false,
+   "frac_frames_with_umpire": 0.99,
+   "frac_frames_signal_read": 0.99,
+   "events": [
+    "BOUNDARY - FOUR",
+    "BOUNDARY - SIX",
+    "NO BALL",
+    "OUT"
+   ]
+  },
+  {
+   "clip": "four_hatfield_v2_pull",
+   "expected": "BOUNDARY",
+   "predicted": "BOUNDARY - FOUR",
+   "confidence": 0.54,
+   "expected_event_fired": true,
+   "frac_frames_with_umpire": 0.83,
+   "frac_frames_signal_read": 0.78,
+   "events": [
+    "BOUNDARY - FOUR",
+    "LEG BYE"
+   ]
+  },
+  {
+   "clip": "four_bohemians_65_hook",
+   "expected": "BOUNDARY",
+   "predicted": "BOUNDARY - FOUR",
+   "confidence": 0.51,
+   "expected_event_fired": true,
+   "frac_frames_with_umpire": 0.87,
+   "frac_frames_signal_read": 0.85,
+   "events": [
+    "BOUNDARY - FOUR",
+    "OUT"
+   ]
+  },
+  {
+   "clip": "four_hatfield_v6_drive",
+   "expected": "BOUNDARY",
+   "predicted": "NO SIGNAL DETECTED",
+   "confidence": 0,
+   "expected_event_fired": false,
+   "frac_frames_with_umpire": 0.31,
+   "frac_frames_signal_read": 0.24,
+   "events": []
+  },
+  {
+   "clip": "six_aythorpe_v4",
+   "expected": "BOUNDARY",
+   "predicted": "NO BALL",
+   "confidence": 0.48,
+   "expected_event_fired": true,
+   "frac_frames_with_umpire": 0.96,
+   "frac_frames_signal_read": 0.96,
+   "events": [
+    "BOUNDARY - SIX",
+    "NO BALL"
+   ]
+  }
+ ],
+ "clip_accuracy": "2/6",
+ "expected_event_fired": "4/6"
+}

@@ -4,22 +4,22 @@
   "frames_processed": 62,
   "delivery_outcome": {
     "label": "BOUNDARY - FOUR",
-    "confidence": 0.944,
-    "share_of_signal_evidence": 0.492,
+    "confidence": 0.7958,
+    "share_of_signal_evidence": 0.469,
     "frames": [
-      32,
+      44,
       61
     ],
     "label_scores": {
-      "OUT": 1.537,
-      "WIDE": 0.72,
-      "BOUNDARY - FOUR": 2.19
+      "OUT": 1.505,
+      "WIDE": 0.438,
+      "BOUNDARY - FOUR": 1.719
     }
   },
   "events": [
     {
       "label": "OUT",
-      "confidence": 0.9741,
+      "confidence": 0.9572,
       "start_frame": 0,
       "end_frame": 10,
       "start_s": 0.0,
@@ -27,23 +27,15 @@
     },
     {
       "label": "WIDE",
-      "confidence": 0.75,
-      "start_frame": 11,
-      "end_frame": 18,
-      "start_s": 1.1,
-      "end_s": 1.8
-    },
-    {
-      "label": "BOUNDARY - FOUR",
-      "confidence": 0.3126,
-      "start_frame": 32,
-      "end_frame": 32,
-      "start_s": 3.2,
-      "end_s": 3.2
+      "confidence": 0.7307,
+      "start_frame": 12,
+      "end_frame": 16,
+      "start_s": 1.2,
+      "end_s": 1.6
     },
     {
       "label": "OUT",
-      "confidence": 0.9309,
+      "confidence": 0.9035,
       "start_frame": 38,
       "end_frame": 42,
       "start_s": 3.8,
@@ -51,10 +43,10 @@
     },
     {
       "label": "BOUNDARY - FOUR",
-      "confidence": 0.944,
-      "start_frame": 43,
+      "confidence": 0.7958,
+      "start_frame": 44,
       "end_frame": 61,
-      "start_s": 4.3,
+      "start_s": 4.4,
       "end_s": 6.1
     }
   ]
