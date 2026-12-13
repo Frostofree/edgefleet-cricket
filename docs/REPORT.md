@@ -152,7 +152,9 @@ Test per class: batter F1 0.76, umpire 0.58, wicketkeeper 0.55, bowler 0.39.
 **Striker rule:** given correct roles, it picks the striker in **35/35** frames
 that label both batters. End to end with per-crop argmax roles: 0.49 [0.31, 0.66];
 with the pipeline's frame-level assignment (≤1 bowler, ≤2 batters …):
-**0.57** [0.40, 0.71] (`src/eval_roles_frames.py`). The residual error is the
+**0.63** [0.46, 0.77] (0.57 before fixing a normalisation bug: each batter's
+distance to the keeper was divided by his own height, favouring the batter nearest
+the camera) (`src/eval_roles_frames.py`). The residual error is the
 non-striker, who stands at the bowler's end and is often classified as bowler.
 
 **Tried and not adopted:** a 192-px role classifier. Ultralytics' crop-level val
@@ -322,7 +324,10 @@ imgE per-class frame recall after smoothing: four 0.69, legbye 0.35, noball 0.92
   that match the annotations. A fine-tuned detector fixes much of that (§4.2b)
   but loses umpires; a two-detector union or longer GPU training would remove
   the trade-off. Small far-away players (< 80 px tall) are the main failure.
-  Tracking quality is not measured (no identity-labelled data). Fine-tuning a detector with role classes
+  Tracking quality is not measured (no identity-labelled data).
+* Striker/non-striker is re-decided every frame; on side-on club cameras, where
+  batters and keepers look alike (pads, helmets, gloves), labels can flip within a
+  clip. Locking the decision per track for the duration of a delivery is the next fix. Fine-tuning a detector with role classes
   at higher resolution on GPU would help.
 * **No signal → no outcome.** Broadcasts often cut away before the umpire signals;
   a ball-trajectory or scoreboard-OCR branch would cover those.
@@ -358,3 +363,5 @@ imgE per-class frame recall after smoothing: four 0.69, legbye 0.35, noball 0.92
     held-out imgE smoothed frame accuracy 0.54 → 0.79, segments 6/8 → 7/8.
 14. Measured the real detector end to end on unseen matches (§4.2b); trained a
     role-aware detector (better roles, worse umpire recall; kept as an option).
+15. Fixed the striker rule's distance normalisation (end-to-end striker accuracy
+    0.57 → 0.63 on labelled test frames; 35/35 unchanged given correct roles).

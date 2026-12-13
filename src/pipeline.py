@@ -125,7 +125,10 @@ class Pipeline:
         final = []
         if len(bat) == 2:
             if keep:
-                d = [np.linalg.norm(ctr(b) - ctr(keep[0])) / max(hgt(b), 1) for b in bat]
+                # plain image distance: both batters on the same scale. (v1 divided each
+                # batter's distance by his own height, which favoured the batter closest
+                # to the camera and swapped striker/non-striker in side-on views.)
+                d = [np.linalg.norm(ctr(b) - ctr(keep[0])) for b in bat]
                 s = bat[int(np.argmin(d))]
             else:
                 s = bat[int(np.argmin([hgt(b) for b in bat]))]

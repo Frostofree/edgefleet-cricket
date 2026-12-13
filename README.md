@@ -34,7 +34,7 @@ Data sources and annotation method: [`docs/DATA.md`](docs/DATA.md).
 | — Leg bye | 63 | F1 **0.78** (P **1.00**, R 0.63) |
 | — Four | 201 | F1 0.58 (P 0.91, R 0.43): a sweep; see limitations |
 | Player role, 4 classes | 256 crops from 2 unseen source datasets | accuracy 0.60 [0.54, 0.66] |
-| Striker rule given correct roles | 35 frames | 35 / 35 (end to end with pipeline role assignment: 0.57) |
+| Striker rule given correct roles | 35 frames | 35 / 35 (end to end with pipeline role assignment: 0.63) |
 | Person detection (real detector, full frames) | 256 people, 2 unseen sources | recall 0.67 (umpire 0.92); roles end to end 0.59 |
 | Optional fine-tuned role detector (`--det weights/role_det.pt`) | same | recall 0.73, roles end to end 0.67, but umpire recall 0.71 |
 

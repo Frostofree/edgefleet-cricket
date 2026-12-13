@@ -32,7 +32,7 @@ def striker_by_rule(bats, keepers, W, H):
         return np.array([b[0] * W, (b[1] + b[3] / 2) * H])
     if keepers:
         k = ctr(keepers[0])
-        d = [np.linalg.norm(ctr(b) - k) / max(b[3] * H, 1) for b in bats]
+        d = [np.linalg.norm(ctr(b) - k) for b in bats]
         return int(np.argmin(d))
     return int(np.argmin([b[3] for b in bats]))
 
