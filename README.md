@@ -20,7 +20,8 @@ frames ──► YOLOv8s-pose + ByteTrack ──► per-person boxes, track IDs,
                      ─► sliding-window smoothing ─► events ─► delivery outcome
 ```
 
-Full details, design decisions and limitations: [`docs/REPORT.md`](docs/REPORT.md).
+**Why it is built this way (scarce data, CPU-only compute):** [`docs/DESIGN_DECISIONS.md`](docs/DESIGN_DECISIONS.md).
+Full details, results and limitations: [`docs/REPORT.md`](docs/REPORT.md).
 Data sources and annotation method: [`docs/DATA.md`](docs/DATA.md).
 
 ## Results (held-out data, 95% bootstrap CIs)
