@@ -4,83 +4,148 @@
   "frames_processed": 195,
   "delivery_outcome": {
     "label": "OUT",
-    "confidence": 0.9828,
-    "share_of_signal_evidence": 0.374,
+    "confidence": 0.9896,
+    "share_of_signal_evidence": 0.387,
     "frames": [
-      25,
+      22,
       194
     ],
     "label_scores": {
-      "NO BALL": 0.289,
-      "OUT": 2.074,
-      "WIDE": 1.197,
-      "BOUNDARY - FOUR": 0.86,
-      "BOUNDARY - SIX": 1.13
+      "BOUNDARY - FOUR": 2.837,
+      "NO BALL": 0.638,
+      "OUT": 4.174,
+      "WIDE": 1.299,
+      "BOUNDARY - SIX": 1.398,
+      "LEG BYE": 0.436
     }
   },
   "events": [
     {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4962,
+      "start_frame": 2,
+      "end_frame": 6,
+      "start_s": 0.17,
+      "end_s": 0.5
+    },
+    {
       "label": "NO BALL",
-      "confidence": 0.5783,
-      "start_frame": 17,
-      "end_frame": 22,
-      "start_s": 1.42,
-      "end_s": 1.83
+      "confidence": 0.5956,
+      "start_frame": 10,
+      "end_frame": 21,
+      "start_s": 0.83,
+      "end_s": 1.75
     },
     {
       "label": "OUT",
-      "confidence": 0.6076,
-      "start_frame": 25,
-      "end_frame": 32,
-      "start_s": 2.08,
-      "end_s": 2.67
+      "confidence": 0.9812,
+      "start_frame": 22,
+      "end_frame": 38,
+      "start_s": 1.83,
+      "end_s": 3.17
     },
     {
       "label": "WIDE",
-      "confidence": 0.9973,
-      "start_frame": 44,
-      "end_frame": 55,
-      "start_s": 3.67,
-      "end_s": 4.58
+      "confidence": 0.9993,
+      "start_frame": 39,
+      "end_frame": 51,
+      "start_s": 3.25,
+      "end_s": 4.25
     },
     {
       "label": "BOUNDARY - FOUR",
-      "confidence": 0.5112,
-      "start_frame": 76,
-      "end_frame": 78,
-      "start_s": 6.33,
-      "end_s": 6.5
+      "confidence": 0.7025,
+      "start_frame": 63,
+      "end_frame": 66,
+      "start_s": 5.25,
+      "end_s": 5.5
+    },
+    {
+      "label": "NO BALL",
+      "confidence": 0.5087,
+      "start_frame": 68,
+      "end_frame": 68,
+      "start_s": 5.67,
+      "end_s": 5.67
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.6516,
+      "start_frame": 69,
+      "end_frame": 76,
+      "start_s": 5.75,
+      "end_s": 6.33
     },
     {
       "label": "BOUNDARY - SIX",
-      "confidence": 0.8693,
-      "start_frame": 91,
-      "end_frame": 103,
-      "start_s": 7.58,
-      "end_s": 8.58
+      "confidence": 0.9987,
+      "start_frame": 87,
+      "end_frame": 96,
+      "start_s": 7.25,
+      "end_s": 8.0
     },
     {
       "label": "OUT",
-      "confidence": 0.6149,
-      "start_frame": 118,
+      "confidence": 0.4915,
+      "start_frame": 97,
+      "end_frame": 97,
+      "start_s": 8.08,
+      "end_s": 8.08
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.9988,
+      "start_frame": 98,
+      "end_frame": 101,
+      "start_s": 8.17,
+      "end_s": 8.42
+    },
+    {
+      "label": "OUT",
+      "confidence": 0.9375,
+      "start_frame": 111,
       "end_frame": 124,
-      "start_s": 9.83,
+      "start_s": 9.25,
       "end_s": 10.33
     },
     {
+      "label": "LEG BYE",
+      "confidence": 0.3523,
+      "start_frame": 134,
+      "end_frame": 134,
+      "start_s": 11.17,
+      "end_s": 11.17
+    },
+    {
       "label": "BOUNDARY - FOUR",
-      "confidence": 0.6425,
-      "start_frame": 166,
-      "end_frame": 176,
-      "start_s": 13.83,
-      "end_s": 14.67
+      "confidence": 0.5241,
+      "start_frame": 143,
+      "end_frame": 152,
+      "start_s": 11.92,
+      "end_s": 12.67
+    },
+    {
+      "label": "LEG BYE",
+      "confidence": 0.6688,
+      "start_frame": 153,
+      "end_frame": 158,
+      "start_s": 12.75,
+      "end_s": 13.17
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.7892,
+      "start_frame": 159,
+      "end_frame": 174,
+      "start_s": 13.25,
+      "end_s": 14.5
     },
     {
       "label": "OUT",
-      "confidence": 0.9828,
-      "start_frame": 179,
+      "confidence": 0.9896,
+      "start_frame": 175,
       "end_frame": 194,
-      "start_s": 14.92,
+      "start_s": 14.58,
       "end_s": 16.17
     }
   ]

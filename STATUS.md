@@ -13,7 +13,8 @@ Deadline: **today, Sun 13 Dec 2026, 23:59**. Submission = public GitHub repo + v
 - [x] Real detector measured end to end on unseen matches: recall 0.67 (umpire 0.92),
       roles 0.59. Fine-tuned role detector available as an option (roles 0.67, umpire 0.71).
 - [x] External test on 6 never-seen club-match clips (protocol fixed in advance): 2/6 clean (v4);
-      2 clips have no umpire signal on camera at all. See REPORT 4.5.
+      final settings 5/6 but optimistic (clips reused; 2 hits on clips with no visible signal).
+      See REPORT 4.5.
 - [x] Smoothing tuned on a validation video: held-out instructional video now detects
       7/8 signal segments incl. LEG BYE and FOUR (were 0).
 - [x] Pixel (appearance) baseline trained and rejected on validation; caption-shortcut probe done.

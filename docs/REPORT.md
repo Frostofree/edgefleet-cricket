@@ -222,30 +222,34 @@ model as its person detector.
 Protocol (`configs/external_test.json`): six CC BY-SA club-match clips from
 Wikimedia Commons, labelled from their titles/descriptions *before* any output
 was inspected, code frozen by checksum (`configs/external_test_frozen_md5.txt`),
-scored once with v4. The match clip used during development (Pimlico) is excluded.
+scored once with v4. The development match clip (Pimlico) is excluded.
 
-| clip | expected | umpire signal visible on camera? | v4 (first, clean scoring) | v6 (re-scoring, optimistic) |
-|---|---|---|---|---|
-| `wide_northmiddx_106` | WIDE | yes (arms out, clearly) | BOUNDARY - FOUR | WIDE |
-| `wide_bohemians_153` | WIDE | unverified | BOUNDARY - FOUR | OUT |
-| `four_hatfield_v2_pull` | BOUNDARY | unverified | BOUNDARY - FOUR | LEG BYE |
-| `four_bohemians_65_hook` | BOUNDARY | unverified | BOUNDARY - FOUR | BOUNDARY - FOUR |
-| `four_hatfield_v6_drive` | BOUNDARY | **no** (camera behind batter) | NO SIGNAL DETECTED | NO SIGNAL DETECTED |
-| `six_aythorpe_v4` | BOUNDARY | **no** (bowler's-end official never signals on camera) | NO BALL | NO SIGNAL DETECTED |
+| clip | expected | umpire signal visible? | v4 (clean, first scoring) | v6 + one-video smoothing | **final** (v6 + OOF smoothing) |
+|---|---|---|---|---|---|
+| `wide_northmiddx_106` | WIDE | yes (clearly) | BOUNDARY - FOUR | WIDE | WIDE (1.00) |
+| `wide_bohemians_153` | WIDE | unverified | BOUNDARY - FOUR | OUT | LEG BYE (0.55) |
+| `four_hatfield_v2_pull` | BOUNDARY | unverified | BOUNDARY - FOUR | LEG BYE | BOUNDARY - FOUR (0.72) |
+| `four_bohemians_65_hook` | BOUNDARY | unverified | BOUNDARY - FOUR | BOUNDARY - FOUR | BOUNDARY - FOUR (0.96) |
+| `four_hatfield_v6_drive` | BOUNDARY | **no** | NO SIGNAL DETECTED | NO SIGNAL DETECTED | BOUNDARY - FOUR (0.44) |
+| `six_aythorpe_v4` | BOUNDARY | **no** | NO BALL | NO SIGNAL DETECTED | BOUNDARY - SIX (0.99) |
 
-* **Clean result (v4): 2/6.** v6 re-scoring: 2/6 (different clips right). The v6
-  number is optimistic because the hard-negative idea came from analysing v4's
-  failures on these clips.
-* **Two clips cannot be solved by this design:** the camera never shows an umpire
-  signalling (checked by sampling frames after scoring). "No signal detected" is
-  the correct output for an umpire-signal system there; a ball-trajectory or
-  scoreboard branch would be needed.
-* On the one clip where a signal is clearly visible and verified, v6 is correct
-  (WIDE, 0.999); v4 was not (FOUR).
-* **Takeaway:** crop-level accuracy (0.75) overstates clip-level performance on
-  amateur footage with distant, often back-turned umpires. This is the most
-  important limitation to fix next (more match-play training data, a temporal
-  model over whole tracks).
+* **Clean, untouched result: 2/6 (v4).** This is the only fully out-of-sample
+  clip-level number.
+* **Final settings: 5/6, expected scenario fired in 6/6, but read this with care.**
+  (1) The clips were reused after analysing v4's failures (the hard-negative idea
+  came from them), although every later choice was made on OOF/validation data.
+  (2) Two of the five hits are on clips where **no umpire signal is on camera**
+  (checked by sampling frames); with the lower final thresholds several signal
+  types fire in every clip, so those two are probably right for the wrong reason
+  (e.g. a bowler's raised arm read as *six*). (3) On the one clip with a clearly
+  visible, verified signal, the final model is correct (WIDE, 0.999).
+* A credible summary: the clip with a verified signal is right; both four clips
+  with possibly visible signals are now right; the other wide clip is wrong
+  (LEG BYE, 0.55); the two signal-less clips are not meaningful tests of this
+  design.
+* **Takeaway:** lower thresholds trade precision for recall; more short false
+  events now fire per clip. Crop-level accuracy (0.75) still overstates
+  reliability on amateur footage with distant, often back-turned umpires.
 
 ## 5. Video-level results
 

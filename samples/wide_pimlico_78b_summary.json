@@ -4,40 +4,179 @@
   "frames_processed": 402,
   "delivery_outcome": {
     "label": "WIDE",
-    "confidence": 0.999,
-    "share_of_signal_evidence": 1.0,
+    "confidence": 0.9994,
+    "share_of_signal_evidence": 0.852,
     "frames": [
-      168,
-      766
+      146,
+      746
     ],
     "label_scores": {
-      "WIDE": 11.981
+      "BOUNDARY - FOUR": 1.751,
+      "WIDE": 10.282,
+      "NO BALL": 0.025,
+      "LEG BYE": 0.013
     }
   },
   "events": [
     {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4016,
+      "start_frame": 6,
+      "end_frame": 6,
+      "start_s": 0.1,
+      "end_s": 0.1
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4963,
+      "start_frame": 48,
+      "end_frame": 68,
+      "start_s": 0.8,
+      "end_s": 1.13
+    },
+    {
       "label": "WIDE",
-      "confidence": 0.999,
-      "start_frame": 168,
-      "end_frame": 276,
-      "start_s": 2.8,
-      "end_s": 4.6
+      "confidence": 0.9994,
+      "start_frame": 146,
+      "end_frame": 254,
+      "start_s": 2.44,
+      "end_s": 4.24
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4029,
+      "start_frame": 266,
+      "end_frame": 266,
+      "start_s": 4.44,
+      "end_s": 4.44
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.8088,
+      "start_frame": 286,
+      "end_frame": 288,
+      "start_s": 4.77,
+      "end_s": 4.8
+    },
+    {
+      "label": "WIDE",
+      "confidence": 0.9993,
+      "start_frame": 294,
+      "end_frame": 352,
+      "start_s": 4.9,
+      "end_s": 5.87
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.9529,
+      "start_frame": 354,
+      "end_frame": 360,
+      "start_s": 5.91,
+      "end_s": 6.01
+    },
+    {
+      "label": "WIDE",
+      "confidence": 0.9981,
+      "start_frame": 362,
+      "end_frame": 364,
+      "start_s": 6.04,
+      "end_s": 6.07
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.8469,
+      "start_frame": 366,
+      "end_frame": 368,
+      "start_s": 6.11,
+      "end_s": 6.14
+    },
+    {
+      "label": "WIDE",
+      "confidence": 0.9855,
+      "start_frame": 370,
+      "end_frame": 370,
+      "start_s": 6.17,
+      "end_s": 6.17
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.5792,
+      "start_frame": 372,
+      "end_frame": 378,
+      "start_s": 6.21,
+      "end_s": 6.31
+    },
+    {
+      "label": "NO BALL",
+      "confidence": 0.4946,
+      "start_frame": 380,
+      "end_frame": 382,
+      "start_s": 6.34,
+      "end_s": 6.37
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4509,
+      "start_frame": 384,
+      "end_frame": 400,
+      "start_s": 6.41,
+      "end_s": 6.67
+    },
+    {
+      "label": "WIDE",
+      "confidence": 0.9991,
+      "start_frame": 402,
+      "end_frame": 636,
+      "start_s": 6.71,
+      "end_s": 10.61
+    },
+    {
+      "label": "LEG BYE",
+      "confidence": 0.3266,
+      "start_frame": 638,
+      "end_frame": 638,
+      "start_s": 10.64,
+      "end_s": 10.64
     },
     {
       "label": "WIDE",
       "confidence": 0.9987,
-      "start_frame": 322,
-      "end_frame": 380,
-      "start_s": 5.37,
-      "end_s": 6.34
+      "start_frame": 640,
+      "end_frame": 640,
+      "start_s": 10.68,
+      "end_s": 10.68
     },
     {
       "label": "WIDE",
-      "confidence": 0.9988,
-      "start_frame": 428,
-      "end_frame": 766,
-      "start_s": 7.14,
-      "end_s": 12.78
+      "confidence": 0.9991,
+      "start_frame": 660,
+      "end_frame": 746,
+      "start_s": 11.01,
+      "end_s": 12.45
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4374,
+      "start_frame": 752,
+      "end_frame": 772,
+      "start_s": 12.55,
+      "end_s": 12.88
+    },
+    {
+      "label": "LEG BYE",
+      "confidence": 0.3043,
+      "start_frame": 774,
+      "end_frame": 774,
+      "start_s": 12.91,
+      "end_s": 12.91
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4978,
+      "start_frame": 782,
+      "end_frame": 796,
+      "start_s": 13.05,
+      "end_s": 13.28
     }
   ]
 }

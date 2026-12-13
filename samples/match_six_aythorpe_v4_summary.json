@@ -3,8 +3,148 @@
   "fps": 25.0,
   "frames_processed": 126,
   "delivery_outcome": {
-    "label": "NO SIGNAL DETECTED",
-    "confidence": null
+    "label": "BOUNDARY - SIX",
+    "confidence": 0.9871,
+    "share_of_signal_evidence": 0.546,
+    "frames": [
+      140,
+      234
+    ],
+    "label_scores": {
+      "NO BALL": 0.402,
+      "BOUNDARY - FOUR": 0.267,
+      "OUT": 0.558,
+      "BOUNDARY - SIX": 1.475
+    }
   },
-  "events": []
+  "events": [
+    {
+      "label": "NO BALL",
+      "confidence": 0.4589,
+      "start_frame": 8,
+      "end_frame": 12,
+      "start_s": 0.32,
+      "end_s": 0.48
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.668,
+      "start_frame": 34,
+      "end_frame": 36,
+      "start_s": 1.36,
+      "end_s": 1.44
+    },
+    {
+      "label": "OUT",
+      "confidence": 0.5431,
+      "start_frame": 50,
+      "end_frame": 56,
+      "start_s": 2.0,
+      "end_s": 2.24
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.439,
+      "start_frame": 58,
+      "end_frame": 62,
+      "start_s": 2.32,
+      "end_s": 2.48
+    },
+    {
+      "label": "NO BALL",
+      "confidence": 0.4565,
+      "start_frame": 76,
+      "end_frame": 92,
+      "start_s": 3.04,
+      "end_s": 3.68
+    },
+    {
+      "label": "OUT",
+      "confidence": 0.413,
+      "start_frame": 100,
+      "end_frame": 106,
+      "start_s": 4.0,
+      "end_s": 4.24
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.5864,
+      "start_frame": 140,
+      "end_frame": 142,
+      "start_s": 5.6,
+      "end_s": 5.68
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.5175,
+      "start_frame": 144,
+      "end_frame": 144,
+      "start_s": 5.76,
+      "end_s": 5.76
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.577,
+      "start_frame": 148,
+      "end_frame": 172,
+      "start_s": 5.92,
+      "end_s": 6.88
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.6727,
+      "start_frame": 188,
+      "end_frame": 188,
+      "start_s": 7.52,
+      "end_s": 7.52
+    },
+    {
+      "label": "OUT",
+      "confidence": 0.7484,
+      "start_frame": 200,
+      "end_frame": 208,
+      "start_s": 8.0,
+      "end_s": 8.32
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4124,
+      "start_frame": 218,
+      "end_frame": 218,
+      "start_s": 8.72,
+      "end_s": 8.72
+    },
+    {
+      "label": "OUT",
+      "confidence": 0.5189,
+      "start_frame": 220,
+      "end_frame": 220,
+      "start_s": 8.8,
+      "end_s": 8.8
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.9871,
+      "start_frame": 222,
+      "end_frame": 222,
+      "start_s": 8.88,
+      "end_s": 8.88
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4359,
+      "start_frame": 224,
+      "end_frame": 224,
+      "start_s": 8.96,
+      "end_s": 8.96
+    },
+    {
+      "label": "BOUNDARY - SIX",
+      "confidence": 0.4135,
+      "start_frame": 234,
+      "end_frame": 234,
+      "start_s": 9.36,
+      "end_s": 9.36
+    }
+  ]
 }

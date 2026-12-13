@@ -3,8 +3,25 @@
   "fps": 25.0,
   "frames_processed": 67,
   "delivery_outcome": {
-    "label": "NO SIGNAL DETECTED",
-    "confidence": null
+    "label": "BOUNDARY - FOUR",
+    "confidence": 0.4444,
+    "share_of_signal_evidence": 1.0,
+    "frames": [
+      114,
+      114
+    ],
+    "label_scores": {
+      "BOUNDARY - FOUR": 0.021
+    }
   },
-  "events": []
+  "events": [
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4444,
+      "start_frame": 114,
+      "end_frame": 114,
+      "start_s": 4.56,
+      "end_s": 4.56
+    }
+  ]
 }

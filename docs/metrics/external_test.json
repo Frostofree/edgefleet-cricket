@@ -148,5 +148,86 @@
   "clip_accuracy": "2/6",
   "expected_event_fired": "2/6",
   "caveat": "external clips reused: v6's hard-negative idea came from analysing v4's failures on them; optimistic"
+ },
+ "final_rescoring": {
+  "clips": [
+   {
+    "clip": "wide_northmiddx_106",
+    "expected": "WIDE",
+    "predicted": "WIDE",
+    "confidence": 0.9992,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR",
+     "BOUNDARY - SIX",
+     "LEG BYE",
+     "WIDE"
+    ]
+   },
+   {
+    "clip": "wide_bohemians_153",
+    "expected": "WIDE",
+    "predicted": "LEG BYE",
+    "confidence": 0.5533,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR",
+     "BOUNDARY - SIX",
+     "LEG BYE",
+     "NO BALL",
+     "OUT",
+     "WIDE"
+    ]
+   },
+   {
+    "clip": "four_hatfield_v2_pull",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.7235,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR",
+     "LEG BYE"
+    ]
+   },
+   {
+    "clip": "four_bohemians_65_hook",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.9559,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR",
+     "LEG BYE",
+     "OUT"
+    ]
+   },
+   {
+    "clip": "four_hatfield_v6_drive",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - FOUR",
+    "confidence": 0.4444,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR"
+    ]
+   },
+   {
+    "clip": "six_aythorpe_v4",
+    "expected": "BOUNDARY",
+    "predicted": "BOUNDARY - SIX",
+    "confidence": 0.9871,
+    "expected_event_fired": true,
+    "events": [
+     "BOUNDARY - FOUR",
+     "BOUNDARY - SIX",
+     "NO BALL",
+     "OUT"
+    ]
+   }
+  ],
+  "clip_accuracy": "5/6",
+  "expected_event_fired": "6/6",
+  "caveat": "clips reused after v4 failure analysis; settings chosen on OOF/val only; optimistic"
  }
 }

@@ -3,25 +3,82 @@
   "fps": 25.0,
   "frames_processed": 163,
   "delivery_outcome": {
-    "label": "LEG BYE",
-    "confidence": 0.5253,
-    "share_of_signal_evidence": 1.0,
+    "label": "BOUNDARY - FOUR",
+    "confidence": 0.7235,
+    "share_of_signal_evidence": 0.719,
     "frames": [
-      232,
-      234
+      16,
+      318
     ],
     "label_scores": {
-      "LEG BYE": 0.076
+      "BOUNDARY - FOUR": 0.771,
+      "LEG BYE": 0.301
     }
   },
   "events": [
     {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.7235,
+      "start_frame": 16,
+      "end_frame": 20,
+      "start_s": 0.64,
+      "end_s": 0.8
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4017,
+      "start_frame": 88,
+      "end_frame": 88,
+      "start_s": 3.52,
+      "end_s": 3.52
+    },
+    {
       "label": "LEG BYE",
-      "confidence": 0.5253,
-      "start_frame": 232,
+      "confidence": 0.4517,
+      "start_frame": 120,
+      "end_frame": 126,
+      "start_s": 4.8,
+      "end_s": 5.04
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.5313,
+      "start_frame": 134,
+      "end_frame": 150,
+      "start_s": 5.36,
+      "end_s": 6.0
+    },
+    {
+      "label": "LEG BYE",
+      "confidence": 0.307,
+      "start_frame": 184,
+      "end_frame": 184,
+      "start_s": 7.36,
+      "end_s": 7.36
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.4725,
+      "start_frame": 190,
+      "end_frame": 194,
+      "start_s": 7.6,
+      "end_s": 7.76
+    },
+    {
+      "label": "LEG BYE",
+      "confidence": 0.5595,
+      "start_frame": 230,
       "end_frame": 234,
-      "start_s": 9.28,
+      "start_s": 9.2,
       "end_s": 9.36
+    },
+    {
+      "label": "BOUNDARY - FOUR",
+      "confidence": 0.6424,
+      "start_frame": 318,
+      "end_frame": 318,
+      "start_s": 12.72,
+      "end_s": 12.72
     }
   ]
 }
